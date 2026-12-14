@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "claims"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "374E51FC1EB7D8E9"
+	images: [ ]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "6D01BBB4F676F03B"
+			rewards: [{
+				id: "3A9BA259D6CB66BD"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "38304614B54B7641"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "70B2D0F629081924"
+			tasks: [{
+				id: "15FFCE73BFBC5AF1"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70B2D0F629081924"]
+			icon: {
+				id: "minecraft:iron_door"
+			}
+			id: "0D744BBC30A2DBDA"
+			tasks: [{
+				id: "2FDDBD352365AABC"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

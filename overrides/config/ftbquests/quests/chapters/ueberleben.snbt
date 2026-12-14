@@ -1,0 +1,56 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ueberleben"
+	group: "20A7AB306EC6F70E"
+	id: "070BE78E82BBE331"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "51B227846128BD2D"
+			rewards: [{
+				id: "5B73F28DCFA5B63B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "13B71CE179955584"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["51B227846128BD2D"]
+			id: "6EB339E760C0A87F"
+			tasks: [{
+				id: "57B148B3F80A8DBF"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6EB339E760C0A87F"]
+			id: "0DF74C3D75955E8F"
+			tasks: [{
+				id: "02F6DC6A71694097"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0DF74C3D75955E8F"]
+			id: "3A9C7E1B5D2F4086"
+			tasks: [{
+				id: "7F2B4A8C1E3D5960"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

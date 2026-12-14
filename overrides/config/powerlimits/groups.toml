@@ -1,0 +1,51 @@
+#Your own skill groups, for example classes or kingdoms. A skill can be in several groups. Their limits are below and
+#work in both modes; a group can also have a price in points.toml (PointCosts.other). (guide.txt section 5)
+[Groups]
+	#One line per group: "name <- skill, skill, @type, #tag". The default puts all magic and all battlewill into one shared group.
+	#Run /powerlimits export list for a file of every skill name to copy from.
+	groups = ["spellcraft <- @magic, @battlewill"]
+	#How many skills of a group a player can have learned: "group=number" or "group=min-max" (grows, see Growth in config.toml).
+	#0 = none allowed, -1 = no limit. Also works for magic and battlewill kinds ("spiritual_magic=4").
+	#These work in both modes. Start a line with sets: or points: for one mode only ("sets:spellcraft=8-16").
+	groupLimits = ["sets:spellcraft=8-16"]
+	#How many skills of a group can be switched on at once, written the same way: "spellcraft=2-4".
+	switchedOn = []
+	#The name players see for a group (in chat, /powerlimits info and the skill menu): "group=Name", for example
+	#"class_tank=Tank" or "fire_magic=Pyromancy". Up to 24 letters. Groups not listed are shown with their own name.
+	#(The menu uses the name for groups with a limit.)
+	names = []
+
+#Modifiers change a player's limits while a condition is true, for example for one race line, a rank, a role or a kingdom.
+#Lines on your own groups and kinds work in both modes. Lines on a skill type (unique, extra...) only work in sets mode;
+#in points mode use "points" (the total) or .cost (a price) instead. (guide.txt section 7)
+[Modifiers]
+	#One line each: "condition|limit=number" (also +number, -number or min-max), or "condition|only=group".
+	#The limit can be a skill type, a kind, one of your groups, points, or ep (the EP cap).
+	#Examples:
+	#  "line:tensura:goblin|extra=8-14"   goblins and everything they evolve into get 8-14 extra skills
+	#  "tag:vip|unique+1"                 players with the tag vip (/tag <player> add vip) get one more unique
+	#  "tag:mage|only=mage"               players tagged mage may only learn skills in your group mage (an "only=" line)
+	#  "truedemonlord|ep=-1"              no EP cap for true demon lords
+	#The conditions are listed in guide.txt.
+	modifiers = []
+	#A new skill outside a player's only= groups: "refuse" (they don't get it; a magic tome or battlewill manual
+	#for a fixed skill can't even be used) or "wait" (it joins their list as a skill they can't finish).
+	outsideGroups = "refuse"
+	#What /powerlimits conform does with a player's skills outside their only= groups (after a role change):
+	#"remove" (taken away; can be learned again if they get that role back), "wait" (back to waiting, mastery kept)
+	#or "lose" (given up for good, like Unlearn with afterUnlearning = "lose").
+	conformAction = "remove"
+	#Whether the unique Tensura rolls at reincarnation is picked only from skills the player's only= groups allow
+	#(and never a banned one). If none fits, they get no unique and the server log says so.
+	uniqueFollowsOnly = true
+
+#Team limits: limits shared by everyone who meets a condition (a kingdom, a team), instead of each player's own.
+#(guide.txt section 7)
+[Teams]
+	#"condition|group=number": each skill in that group can be held by at most that many of the players who meet
+	#the condition. Example: "tag:ember|sins=1" = one of each Sin per Ember player.
+	#Add .total for the whole group together: "tag:ember|sins.total=1" = one Sin among all Ember players.
+	#Or "group.or=group" for one path or the other: "tag:ember|sins.or=virtues" = once any Ember player has a Sin,
+	#no Ember player can learn a Virtue, and the other way round, until none are held.
+	#Players who were set up while offline are remembered; /powerlimits teams lists who holds what.
+	teamLimits = []

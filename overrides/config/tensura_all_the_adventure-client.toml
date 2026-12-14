@@ -1,0 +1,67 @@
+[menu]
+	#Right-side Tensura menu slot used by the Adventurer's Guild tab.
+	#Slot 1 is unavailable because it belongs to Tensura.
+	#Tensura Bestiary normally uses Slot 2, so this defaults to Slot 3.
+	#Allowed values: SLOT_2, SLOT_3, SLOT_4, DISABLED.
+	#Default: SLOT_3
+	#Allowed Values: SLOT_2, SLOT_3, SLOT_4, DISABLED
+	sidebar_slot = "SLOT_3"
+	#What to do when another addon occupies the requested slot.
+	#NEXT_AVAILABLE searches the remaining allowed slots without using Slot 1.
+	#HIDE leaves the Guild accessible through its G keybind.
+	#Default: NEXT_AVAILABLE
+	#Allowed Values: NEXT_AVAILABLE, HIDE
+	conflict_behavior = "NEXT_AVAILABLE"
+
+#Client presentation only. Positions use scaled GUI pixels. H collapses/expands the tracker.
+[quest_tracker]
+	enabled = true
+	start_collapsed = false
+	#Allowed Values: TOP_RIGHT, TOP_LEFT, BOTTOM_RIGHT, BOTTOM_LEFT
+	anchor = "BOTTOM_RIGHT"
+	#Distance from the chosen horizontal screen edge.
+	# Default: 8
+	# Range: 0 ~ 2000
+	offset_x = 8
+	#Distance from the chosen vertical screen edge. Top anchors also respect minimum_top_clearance.
+	# Default: 54
+	# Range: 0 ~ 2000
+	offset_y = 54
+	#Minimum distance from the top edge for TOP_RIGHT and TOP_LEFT anchors, in GUI pixels.
+	#Default 104 leaves room for the minimap and its coordinate line at the reported layout.
+	#Works with existing offset_y settings. Increase for larger minimaps; set 0 to use offset_y alone.
+	#Does not change tracker scale or bottom anchors. Reduced only when the screen cannot fit the header.
+	# Default: 104
+	# Range: 0 ~ 2000
+	minimum_top_clearance = 104
+	#Maximum visible contracts. Automatically fits smaller screens. G opens the complete list.
+	# Default: 8
+	# Range: 1 ~ 8
+	maximum_rows = 8
+	# Default: 0.85
+	# Range: 0.5 ~ 1.5
+	scale = 0.85
+	#Panel strength from 0.1 to 1.0. Backdrop uses 60% of this value; subtle header/card tints share it.
+	#Text stays opaque for readability. Existing 0.82 produces about 49% backdrop opacity.
+	# Default: 0.82
+	# Range: 0.1 ~ 1.0
+	background_opacity = 0.82
+	#Move away from Jade's actual visible tooltip rectangle when it overlaps.
+	avoid_jade = true
+	#Avoid the current Tensura Appraisal, status, resource and ability panel rectangles.
+	avoid_tensura_hud = true
+
+[encounter_cues]
+	#Owner-only outline through terrain plus particles above living generated Guild targets. Outlines work even with particles reduced.
+	visual_markers = true
+	#One positional sound from the nearest owned quest target, per interval. Never one sound per mob.
+	ping_enabled = true
+	# Default: 8
+	# Range: 2 ~ 60
+	ping_interval_seconds = 8
+	# Default: 96
+	# Range: 8 ~ 256
+	range_blocks = 96
+	# Default: 0.65
+	# Range: 0.0 ~ 1.0
+	ping_volume = 0.65

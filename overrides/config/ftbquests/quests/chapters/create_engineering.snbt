@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_engineering"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "0FEDA95779A1326A"
+	images: [ ]
+	order_index: 28
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "722C58C024724A1B"
+			rewards: [{
+				id: "1DFF469243F9468D"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "54CFDD30D9495974"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:redstone"
+			}
+			id: "3A818F2ACD51E36D"
+			tasks: [{
+				id: "17C9DCA29D8A38E2"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A818F2ACD51E36D"]
+			icon: {
+				id: "minecraft:sculk_sensor"
+			}
+			id: "2D59F580BA3BAACE"
+			tasks: [{
+				id: "66708A0A9700602E"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

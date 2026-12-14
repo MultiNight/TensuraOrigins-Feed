@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_attuned_wyrm"
+	group: ""
+	hide_quest_until_deps_complete: true
+	id: "346403C8F6212EF6"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "04609A99B2928377"
+			invisible: true
+			tasks: [{
+				id: "6791DFA3EE4117D4"
+				race: "mysticism:attuned_wyrm"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "1625155CAA02A515"
+			rewards: [{
+				id: "7D61BC278B08BC3F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "17C7B98A84CAFCF6"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
+			id: "36B0889E6419DF6C"
+			tasks: [{
+				id: "4D9A92F901008C33"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

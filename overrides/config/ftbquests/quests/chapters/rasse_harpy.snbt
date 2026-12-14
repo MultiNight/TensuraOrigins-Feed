@@ -1,0 +1,120 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_harpy"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "0C8237C2BEC3A252"
+	images: [ ]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			id: "61B052D621D8BC41"
+			invisible: true
+			tasks: [{
+				id: "2F3EC2177DE25E0D"
+				race: "tensura:harpy"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "20FCA15264D4A454"
+			invisible: true
+			tasks: [{
+				id: "26AD5800F57060D4"
+				race: "tensura:harpy_queen"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "4DAFC10CCC312505"
+			invisible: true
+			tasks: [{
+				id: "6211818FA531AA38"
+				race: "tensura:spirit_bird"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0FD84153463651C9"
+			invisible: true
+			tasks: [{
+				id: "0F2EA6EEE7BBFD9D"
+				race: "tensura:divine_bird"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "357707B0F08C4F01"
+			invisible: true
+			tasks: [{
+				id: "229CC5E08BDEDA76"
+				race: "trorigins:dragon_bird"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"61B052D621D8BC41"
+				"20FCA15264D4A454"
+				"4DAFC10CCC312505"
+				"0FD84153463651C9"
+				"357707B0F08C4F01"
+			]
+			dependency_requirement: "one_completed"
+			id: "74FE64698345CD54"
+			rewards: [{
+				id: "17649AA420FC24CE"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "3E5FD0E58404FB1A"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["74FE64698345CD54"]
+			id: "7457AE46A48558FB"
+			tasks: [{
+				id: "37CACAD73FDBF79F"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["74FE64698345CD54"]
+			id: "595BACB681F3E31B"
+			tasks: [{
+				id: "294CCC912920D48A"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["595BACB681F3E31B"]
+			id: "230FB830DCF6572B"
+			tasks: [{
+				id: "03D904199C8982ED"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

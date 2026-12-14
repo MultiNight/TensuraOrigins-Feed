@@ -1,0 +1,143 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_human"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "1D9939110D35ACA3"
+	images: [ ]
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			id: "459BC07E5BE1CAAC"
+			invisible: true
+			tasks: [{
+				id: "6B1559B23AC1823F"
+				race: "tensura:human"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "638E382428A2112F"
+			invisible: true
+			tasks: [{
+				id: "75D88091F724B5F8"
+				race: "tensura:human_saint"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "2D93417098C967B3"
+			invisible: true
+			tasks: [{
+				id: "7A479B8356F1B070"
+				race: "tensura:divine_human"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6D1A2EC18069E090"
+			invisible: true
+			tasks: [{
+				id: "0E5B17DE789D6D34"
+				race: "tensura:divine_fighter"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "74912643444B9A1F"
+			invisible: true
+			tasks: [{
+				id: "5B24B130119224E8"
+				race: "tensura:hobgoblin_saint"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"459BC07E5BE1CAAC"
+				"638E382428A2112F"
+				"2D93417098C967B3"
+				"6D1A2EC18069E090"
+				"74912643444B9A1F"
+				"068E8C0104949DFD"
+			]
+			dependency_requirement: "one_completed"
+			id: "0F315770D707FAD9"
+			rewards: [{
+				id: "209C74CE2B89E8B6"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "638DB0D1B761FDBD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0F315770D707FAD9"]
+			id: "2AA45490A9E7E5FE"
+			tasks: [{
+				id: "6EA8425359D1A00D"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0F315770D707FAD9"]
+			id: "49E89BA8073E9F87"
+			tasks: [{
+				id: "69C86F19969F43B6"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49E89BA8073E9F87"]
+			id: "1A04C179E0817C95"
+			tasks: [{
+				id: "21A71BE121FFA7B3"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			id: "150D988CD0C769D2"
+			invisible: true
+			tasks: [{
+				id: "5D197A4E4456F2E7"
+				race: "mysticism:restricted_human"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "23ED2AEB4F65A2B9"
+			invisible: true
+			tasks: [{
+				id: "389C5F0A071DC1DA"
+				race: "mysticism:restricted_saint"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+	]
+}

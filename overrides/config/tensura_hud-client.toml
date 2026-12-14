@@ -1,0 +1,128 @@
+#Tempest Interface - client settings.
+[general]
+	#Master switch for every client feature of Tempest Interface: the title screen, the unified menu,
+	#the restyled containers, the HUD and the skill bar. Off: the vanilla and Tensura screens and HUD come back.
+	#Takes effect immediately.
+	enabled = true
+
+#The Tempest Interface HUD: HP orb with SHP ring, Magicule and Aura bars (bottom-left) and the
+#action bar (hotbar, offhand and the 8-slot skill bar, bottom-centre).
+[hud]
+	#Replace the vanilla hotbar, hearts, food, armor, air, XP and mount bars and Tensura's HUD with the
+	#Tempest Interface HUD. Off: vanilla and Tensura draw their own HUD again. Takes effect immediately.
+	enabled = true
+	#Hide Tensura's own HUD pieces (status panel, magicule/aura bars, ability strip, decorations, and the
+	#addon strips/meters drawn through them). Tensura's Analysis panel and full-screen effect overlays stay.
+	#Set false to bring Tensura's HUD back on top of ours.
+	hide_tensura_hud = true
+	#Show the 8-slot skill bar above the hotbar.
+	skill_bar = true
+	#Show the 3-slot deep/weapon mini bar next to the skill bar while an addon's deep slots are active.
+	deep_bar = true
+	#Raise Gui.leftHeight/rightHeight to the top of the action bar, so HUD pieces of other mods that stack
+	#above the hotbar (Iron's mana bar, Malum, the selected-item name, the action-bar message) sit above it.
+	raise_other_huds = true
+	#Move the (unfocused) chat up so it clears the HP orb and, on narrow screens, the action bar.
+	move_chat = true
+	#How big numbers are shortened: COMPACT = 3 significant digits (12.3K, 1.24M, 5.60B);
+	#TENSURA = Tensura's own RenderHelper.getShortenedNumber (whole numbers below 1M, then 1.24M / 5.6B).
+	#Allowed Values: COMPACT, TENSURA
+	number_format = "COMPACT"
+	#The HUD type. TEMPEST = the original: the HP orb with its Magicule and Aura tubes beside the gold action block.
+	#SLIME, DEMON_LORD, TRUE_HERO, STORM_DRAGON, PREDATOR, GREAT_SAGE = the themed types, each with its own artwork
+	#(an emblem and three bars bottom-left, the skills round the preset over the hotbar). SLIME_DOME, DEMON_LORD_CREST,
+	#DEMON_LORD_OCTAGRAM, TRUE_HERO_SWORD, GREAT_SAGE_RETICLE = their alternative layouts. A themed type needs a HUD of
+	#640 px or more, else the Tempest layout is drawn. Changed in game under Options > User Interface. Immediate.
+	#Allowed Values: TEMPEST, SLIME, DEMON_LORD, TRUE_HERO, STORM_DRAGON, PREDATOR, GREAT_SAGE, SLIME_DOME, DEMON_LORD_CREST, DEMON_LORD_OCTAGRAM, TRUE_HERO_SWORD, GREAT_SAGE_RETICLE, VERDANT_PACT, SAGEFRAME, CRIMSON_REIGN, EVERBLOOM, LUNAR_SILK, ARGENT_OATH, IRON_IMPACT, CLASSIC
+	style = "TEMPEST"
+	#Where the player dragged the HUD's parts (Options > User Interface > Customise layout): one entry per moved part,
+	#"<hud type>.<part>=<dx>,<dy>" in HUD px from where the type puts it, e.g. "astral_dock.vitals=12,-30".
+	#Parts: vitals, status, skills, action. Empty = every part where its type puts it.
+	piece_offsets = []
+	#Per-part width and height multipliers saved by the HUD editor's drag grips.
+	#Format: <hud type>.<part>=<width>,<height>, e.g. astral_dock.vitals=1.25,0.85. Range 0.5 to 3.0.
+	#Corner grips scale both dimensions; side grips change width or height. Empty uses authored sizes.
+	piece_sizes = []
+	#Internal: authored HUD layout migration. New custom positions are retained after the initial update.
+	# Default: 0
+	# Range: 0 ~ 4
+	refined_layout_version = 4
+	#Alignment grid in Customise layout: ODD has a square at the screen centre, EVEN has crossing lines there,
+	#OFF hides the grid and disables snapping. Only visible while editing the interface.
+	#Allowed Values: ODD, EVEN, OFF
+	editor_grid = "ODD"
+	#Snap HUD parts to the editor grid. Off allows free placement.
+	editor_snapping = false
+	#Legacy minimap layout data; JourneyMap controls its own placement.
+	# Default: 6
+	# Range: 0 ~ 8192
+	minimap_offset_x = 6
+	#Legacy minimap layout data; JourneyMap controls its own placement.
+	# Default: 0
+	# Range: 0 ~ 8192
+	minimap_offset_y = 0
+	#Legacy minimap layout data; JourneyMap controls its own scale.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	minimap_scale = 1.0
+	#The HP orb pulses below this fraction of max HP. 0 turns the pulse off.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	low_hp_warning = 0.25
+	#Legacy setting, retained for compatibility. Minimap integration has been removed.
+	move_minimap = false
+	#Legacy migration marker. Minimap integration has been removed.
+	minimap_moved = false
+	#HUD scale (spec 12.3): 1.0, 1.25, 1.5 or 2.0 (other numbers from 1 to 2, e.g. 2 or 1.3, snap to the nearest step).
+	#A value is used only when GUI scale x HUD scale is a whole number (crisp pixels) and the scaled HUD still has at least
+	#320x240 GUI pixels; otherwise the next smaller preset that passes both is used, else 1.0. The vitals scale around the
+	#bottom-left corner, the action block around the bottom centre; the width tier is chosen from the scaled width.
+	# Default: 1.0
+	# Range: 1.0 ~ 2.0
+	hud_scale = 1.0
+	#Show the Magicule / Aura values on the tubes (spec 12.3 'bar numbers', on by default).
+	bar_numbers = true
+	#Colour-blind patterns (spec 12.3): 45-degree stripes on the Magicule tube and dots on the Aura tube. The SHP ring is
+	#always segmented.
+	cvd_patterns = false
+	#Show the key labels on the skill slots (spec 12.3 'key caps').
+	keycaps = true
+	#Fit the FTB Quests tracker to the HUD tier on GUI resize.
+	tier_sync = true
+	#Move Tensura's Analysis panel under the status effects at the top right when its placement is at its defaults.
+	move_analysis = true
+	#Legacy migration marker. Minimap integration has been removed.
+	migrated_ftbchunks_v1 = false
+	#Set to true by the mod after the one-time FTB Quests tracker migration (spec 7.11: bottom-right above the minimap,
+	#inset x 2, scale 0.75). Set false to apply it again on the next world join.
+	migrated_ftbquests_v1 = true
+	#Set to true by the mod after the one-time re-anchor of other mods' HUD pieces (spec 7.12: Iron's, Ars Nouveau,
+	#Spartan, EliteTensura, Malum, Simply Swords, Farmer's Delight). Only values still at their old defaults are
+	#changed. Set false to run it again on the next world join.
+	migrated_anchors_v1 = true
+	#Legacy minimap migration data, retained for compatibility; no longer applied.
+	tier_sync_undo = []
+
+#The Tempest Interface look (shared by the HUD, the unified menu and the restyled containers).
+[ui]
+	#TEMPEST = the lacquer-and-gold art. PLACEHOLDER = the flat engine placeholders (a debug / A-B switch).
+	#The HUD switches at once, the menu on its next open.
+	#Allowed Values: TEMPEST, PLACEHOLDER
+	skin = "TEMPEST"
+	#The typeface of the game's text - menus, chat, tooltips, the HUD, signs: SMOOTH = a smooth sans (Roboto
+	#Condensed), ENGRAVED = engraved capitals (Cinzel Bold), CINZEL = the home menu's lighter capitals (Cinzel
+	#Medium), GARAMOND = Cormorant Garamond, BASKERVILLE = Libre Baskerville, PIXEL = the game's own pixel font.
+	#Changed in game under Options > User Interface > Font options. Immediate.
+	#Allowed Values: SMOOTH, ENGRAVED, CINZEL, GARAMOND, BASKERVILLE, PIXEL
+	font = "SMOOTH"
+	#Shared button design. Live previews under Options > Custom Interface > Buttons.
+	#Allowed Values: CLASSIC, CRYSTAL, OBSIDIAN, RUNIC, SCROLL, FORGED, DEMON, HERO, VERDANT, DWARVEN, STORM, ABYSS, OBSIDIAN_GLASS
+	button_design = "OBSIDIAN_GLASS"
+	#Reduced motion: no looping animation (orb waves, shimmer, rotating circles, pulses, running lights);
+	#the Great Sage line appears at once instead of typing; transitions switch instantly. Cooldowns still update.
+	reduced_motion = false
+	#High contrast: muted labels become ivory, the window lacquer is fully opaque, the menu backdrop darker.
+	high_contrast = false
+	#The Great Sage line in the menu types notices (evolution ready, rewards, new skills, hints).
+	#Off: the line shows only the tab's hint.
+	sage_line = true

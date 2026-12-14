@@ -1,0 +1,120 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_beastfolk"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "00083A6BF3C85AE6"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "201E6FD60EEB1008"
+			invisible: true
+			tasks: [{
+				id: "6C2E791958B55FB5"
+				race: "tensura:beastfolk"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7BEC1BBC6446CD48"
+			invisible: true
+			tasks: [{
+				id: "31FFFCD398ADC461"
+				race: "tensura:beast_lord"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "236617D15D41A983"
+			invisible: true
+			tasks: [{
+				id: "648418BEA66F60C3"
+				race: "tensura:spirit_beast"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "119FC9227D1D9AEE"
+			invisible: true
+			tasks: [{
+				id: "3AF7D5BCDA20DE2D"
+				race: "tensura:divine_beast"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0E17D5B139FD4097"
+			invisible: true
+			tasks: [{
+				id: "58F5606234AD16C1"
+				race: "trorigins:dragon_beast"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"201E6FD60EEB1008"
+				"7BEC1BBC6446CD48"
+				"236617D15D41A983"
+				"119FC9227D1D9AEE"
+				"0E17D5B139FD4097"
+			]
+			dependency_requirement: "one_completed"
+			id: "2B2C0DFC38DEA5AD"
+			rewards: [{
+				id: "23B52AC1BD23FE8B"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "4D23AD61981CFB2A"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B2C0DFC38DEA5AD"]
+			id: "07EDA0CD800AEF43"
+			tasks: [{
+				id: "074D42A614A639F3"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B2C0DFC38DEA5AD"]
+			id: "7EBF5140BC60D01F"
+			tasks: [{
+				id: "63BEDB125D0F577C"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7EBF5140BC60D01F"]
+			id: "0063C1F3EFE325AC"
+			tasks: [{
+				id: "508FC48F75D8572E"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

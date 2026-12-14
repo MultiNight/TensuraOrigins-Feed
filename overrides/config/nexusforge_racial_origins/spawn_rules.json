@@ -1,0 +1,935 @@
+{
+  "schema": 1,
+  "general": {
+    "searchRadius": 3200,
+    "magiculeCeiling": 900.0,
+    "magiculeCapacityMultiplier": 4.0,
+    "magiculeResistSkills": [
+      "tensura:magicule_resistance",
+      "tensura:poison_resistance"
+    ],
+    "magiculeNullifySkills": [
+      "tensura:magicule_nullification"
+    ],
+    "hostileCheckRadius": 16,
+    "maxDrop": 6,
+    "lavaCheckRadius": 3,
+    "lavaCheckDepth": 6,
+    "arrivalProtectionSeconds": 0,
+    "resolveDelayTicks": 20,
+    "maxRetriesPerLogin": 3,
+    "notifyPlayer": true,
+    "debugLogging": false,
+    "biomeCallTimeoutMs": 1500,
+    "biomeStageBudgetMs": 9000
+  },
+  "rules": [
+    {
+      "racePatterns": [
+        "tensura:goblin*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Goblins of the Great Jura Forest",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "canonical:jura_goblin_village",
+      "structures": [
+        "tensura:villages/goblin_village/oak",
+        "tensura:villages/goblin_village/birch"
+      ],
+      "homeBiomes": [
+        "#c:is_forest"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:orc*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Orc settlements",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "canonical:jura_orc_village",
+      "structures": [
+        "tensura:villages/orc_village"
+      ],
+      "homeBiomes": [
+        "#c:is_plains",
+        "minecraft:savanna"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:lizardman*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Lizardman marshlands",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "canonical:jura_lizardman_village",
+      "structures": [
+        "tensura:villages/lizardman_village"
+      ],
+      "homeBiomes": [
+        "#c:is_swamp",
+        "minecraft:swamp"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": true,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:elf*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Elven settlements",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [
+        "tensura:villages/elf_village"
+      ],
+      "homeBiomes": [
+        "#c:is_forest",
+        "#c:is_magical"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:ogre*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Ogre villages",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "canonical:jura_goblin_village",
+      "structures": [
+        "tensura:villages/ogre_village"
+      ],
+      "homeBiomes": [
+        "#c:is_forest",
+        "#c:is_mountain"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:dwarf*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Dwarven settlements",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "canonical:dwargon_dwarf_village",
+      "structures": [
+        "tensura:villages/dwarf_village"
+      ],
+      "homeBiomes": [
+        "#c:is_mountain",
+        "#c:is_hill"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:beastfolk*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Beastfolk settlements",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [
+        "tensura:villages/beastfolk_village"
+      ],
+      "homeBiomes": [
+        "#c:is_forest",
+        "#c:is_plains"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:human*",
+        "mysticism:restricted_human",
+        "trnightmare:scholar"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Human settlements",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "canonical:west_warp_pad",
+      "structures": [
+        "minecraft:village_plains",
+        "minecraft:village_savanna",
+        "minecraft:village_taiga",
+        "tensura:villages/human_village"
+      ],
+      "homeBiomes": [
+        "#c:is_plains",
+        "#minecraft:is_forest"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:slime*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Slime caves",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_cave",
+        "minecraft:dripstone_caves",
+        "minecraft:lush_caves"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": true,
+      "allowCave": true,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:demon*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Demon habitats",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "minecraft:basalt_deltas",
+        "minecraft:crimson_forest",
+        "#c:is_nether_wasteland"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:spirit*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Spirit realms",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_magical",
+        "#c:is_forest"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:dragon*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "True Dragon isolation",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_mountain",
+        "minecraft:jagged_peaks"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": true,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "mysticism:attuned_wyrm*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Attuned wyrm highlands",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_mountain",
+        "minecraft:stony_peaks",
+        "minecraft:windswept_hills"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "mysticism:direwolf*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Direwolf taiga packs",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_taiga",
+        "minecraft:old_growth_pine_taiga",
+        "minecraft:snowy_taiga"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "mysticism:dragonoid*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Dragonoid peaks",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_mountain",
+        "minecraft:jagged_peaks",
+        "minecraft:stony_peaks"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "mysticism:forgotten*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Forgotten deep caves",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_cave",
+        "minecraft:dripstone_caves",
+        "minecraft:lush_caves"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": true,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "mysticism:insect*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Insect jungle canopy",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_jungle",
+        "minecraft:jungle",
+        "minecraft:bamboo_jungle"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "mysticism:lesser_angel*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Lesser angel meadows",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "minecraft:meadow",
+        "#c:is_mountain",
+        "minecraft:cherry_grove"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "mysticism:lesser_elemental*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Lesser elemental caves",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_cave",
+        "minecraft:lush_caves",
+        "minecraft:dripstone_caves"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": true,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "mysticism:phantom*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Phantom deep caves",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_cave",
+        "minecraft:dripstone_caves"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": true,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "mysticism:sculk_worm*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Sculk worm deep dark",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "minecraft:deep_dark",
+        "#c:is_cave"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": true,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "trnightmare:lesser_chimera*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Lesser chimera wilds",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_mountain",
+        "#c:is_forest"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "trnightmare:lower_class_demon*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Lower class demon caves",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_cave",
+        "minecraft:dripstone_caves"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": true,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "trnightmare:lesser_fairy*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Lesser fairy flower forests",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "minecraft:flower_forest",
+        "#c:is_forest",
+        "minecraft:cherry_grove"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "trnightmare:lesser_giant*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Lesser giant highlands",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_mountain",
+        "minecraft:windswept_hills",
+        "minecraft:stony_peaks"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "trnightmare:lesser_goddess*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Lesser goddess meadows",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "minecraft:meadow",
+        "minecraft:cherry_grove",
+        "#c:is_mountain"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "trnightmare:body_double*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Body double plains",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_plains",
+        "#c:is_forest"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "trnightmare:axolotl*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Axolotl lush waters",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "minecraft:lush_caves",
+        "minecraft:river"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": true,
+      "allowCave": true,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "trnightmare:lesser_dragon*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Lesser dragon peaks",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_mountain",
+        "minecraft:jagged_peaks",
+        "minecraft:stony_peaks"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "trnightmare:lesser_mystic_fox*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Lesser mystic fox taiga",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_taiga",
+        "minecraft:old_growth_spruce_taiga",
+        "#c:is_forest"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": true,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100,
+      "racePatterns": [
+        "tensurahorizons:arachnid*"
+      ],
+      "label": "Arachnid deep caves",
+      "homeBiomes": [
+        "#c:is_cave"
+      ]
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100,
+      "racePatterns": [
+        "tensurahorizons:chimeran*"
+      ],
+      "label": "Chimeran wild jungles",
+      "homeBiomes": [
+        "#c:is_jungle"
+      ]
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100,
+      "racePatterns": [
+        "tensurahorizons:serpentfolk*"
+      ],
+      "label": "Serpentfolk swamps",
+      "homeBiomes": [
+        "#c:is_swamp",
+        "#c:is_jungle"
+      ]
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100,
+      "racePatterns": [
+        "tensurahorizons:lesser_wyvern*"
+      ],
+      "label": "Wyvern mountain peaks",
+      "homeBiomes": [
+        "#c:is_mountain"
+      ]
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100,
+      "racePatterns": [
+        "tensurahorizons:lesser_phoenix*"
+      ],
+      "label": "Phoenix hot badlands",
+      "homeBiomes": [
+        "#c:is_badlands"
+      ]
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100,
+      "racePatterns": [
+        "tensurahorizons:sproutling*"
+      ],
+      "label": "Sproutling forests",
+      "homeBiomes": [
+        "#c:is_forest"
+      ]
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": true,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100,
+      "racePatterns": [
+        "tensurahorizons:clay_golem*"
+      ],
+      "label": "Clay golem caves",
+      "homeBiomes": [
+        "#c:is_cave"
+      ]
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100,
+      "racePatterns": [
+        "tensura_olympus:promethean*"
+      ],
+      "label": "Promethean plains",
+      "homeBiomes": [
+        "#c:is_plains"
+      ]
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": true,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100,
+      "racePatterns": [
+        "traddon:shardling*"
+      ],
+      "label": "Shardling crystal caves",
+      "homeBiomes": [
+        "#c:is_cave"
+      ]
+    },
+    {
+      "racePatterns": [
+        "*:*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Unmapped race fallback",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_plains",
+        "#c:is_forest"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowCave": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 1000
+    }
+  ]
+}

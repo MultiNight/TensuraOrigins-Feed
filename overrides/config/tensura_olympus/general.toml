@@ -1,0 +1,3 @@
+[General]
+	#Put the Olympus unique skills in the reincarnation roll. Our ids get written into tensura/reincarnation_config.toml on server start, turning this off takes them back out on the next start.
+	joinReincarnationPool = true

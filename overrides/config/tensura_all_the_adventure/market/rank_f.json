@@ -1,0 +1,14 @@
+{
+  "offers": [
+    {"id":"monster_leather_d","item":"tensura:monster_leather_d","minimum_quantity":1,"maximum_quantity":3,"unit_price":10,"currency":"bronze","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"iron_ingot","item":"minecraft:iron_ingot","minimum_quantity":3,"maximum_quantity":8,"unit_price":25,"currency":"bronze","weight":100,"purchase_limit":1},
+    {"id":"water_bucket","item":"minecraft:water_bucket","minimum_quantity":1,"maximum_quantity":1,"unit_price":50,"currency":"bronze","weight":100,"purchase_limit":1},
+    {"id":"lava_bucket","item":"minecraft:lava_bucket","minimum_quantity":1,"maximum_quantity":1,"unit_price":55,"currency":"bronze","weight":100,"purchase_limit":1},
+    {"id":"smithing_bench","item":"tensura:smithing_bench","minimum_quantity":1,"maximum_quantity":1,"unit_price":1,"currency":"silver","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"string","item":"minecraft:string","minimum_quantity":1,"maximum_quantity":5,"unit_price":5,"currency":"bronze","weight":100,"purchase_limit":1},
+    {"id":"leather","item":"minecraft:leather","minimum_quantity":5,"maximum_quantity":12,"unit_price":5,"currency":"bronze","weight":100,"purchase_limit":1},
+    {"id":"experience_bottle_f","item":"minecraft:experience_bottle","minimum_quantity":3,"maximum_quantity":6,"unit_price":10,"currency":"bronze","weight":100,"purchase_limit":1},
+    {"id":"silver_ingot","item":"tensura:silver_ingot","minimum_quantity":3,"maximum_quantity":8,"unit_price":30,"currency":"bronze","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"bone_meal","item":"minecraft:bone_meal","minimum_quantity":16,"maximum_quantity":32,"unit_price":20,"currency":"bronze","weight":100,"purchase_limit":1}
+  ]
+}

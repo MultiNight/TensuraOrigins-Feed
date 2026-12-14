@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_clay_golem"
+	group: ""
+	hide_quest_until_deps_complete: true
+	id: "7A899E33169A5383"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5D9B48EFD309160C"
+			invisible: true
+			tasks: [{
+				id: "1934DAF38B18FE01"
+				race: "tensurahorizons:clay_golem"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "317FAD6BAA7726BD"
+			rewards: [{
+				id: "7EB74B0A3F497DF0"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3BE75B545D8D8ADD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
+			id: "13AAAC542F6E436C"
+			tasks: [{
+				id: "182BDE8B5B84DF43"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

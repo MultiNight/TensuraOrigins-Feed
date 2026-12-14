@@ -1,0 +1,156 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_daemon"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "35DD6CAB350026D3"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "70E3D69E73A0C57E"
+			invisible: true
+			tasks: [{
+				id: "1734D445048C2308"
+				race: "tensura:lesser_daemon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "4E3840FEC4FFEE30"
+			invisible: true
+			tasks: [{
+				id: "0CB7E840900E6EE5"
+				race: "tensura:greater_daemon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "331FAA18D4641AFC"
+			invisible: true
+			tasks: [{
+				id: "7984F9020056332A"
+				race: "tensura:arch_daemon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "69C1313D2A691526"
+			invisible: true
+			tasks: [{
+				id: "3AC57D6C265075C8"
+				race: "tensura:daemon_lord"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3F34BE70BB7C5DE9"
+			invisible: true
+			tasks: [{
+				id: "540DF5E96E0EE175"
+				race: "tensura:devil_lord"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "48C0FC3D4B02FA74"
+			invisible: true
+			tasks: [{
+				id: "3EC6399D3EE35178"
+				race: "trorigins:primordial_arch_daemon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "4DC8E24E637BFA34"
+			invisible: true
+			tasks: [{
+				id: "43C39EE98D08FAF4"
+				race: "trorigins:primordial_daemon_lord"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "2A7C301DDA163DE2"
+			invisible: true
+			tasks: [{
+				id: "3D3C69BC39C707D4"
+				race: "trorigins:primordial_devil_lord"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"70E3D69E73A0C57E"
+				"4E3840FEC4FFEE30"
+				"331FAA18D4641AFC"
+				"69C1313D2A691526"
+				"3F34BE70BB7C5DE9"
+				"48C0FC3D4B02FA74"
+				"4DC8E24E637BFA34"
+				"2A7C301DDA163DE2"
+			]
+			dependency_requirement: "one_completed"
+			id: "091A4363E980D68B"
+			rewards: [{
+				id: "272E2CE56E62D3ED"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "2C040B495D56FAF7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["091A4363E980D68B"]
+			id: "11EE20742CD6F423"
+			tasks: [{
+				id: "0651DD394BE76E15"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["091A4363E980D68B"]
+			id: "1ED621B6FD03DD84"
+			tasks: [{
+				id: "246A4493246153A2"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1ED621B6FD03DD84"]
+			id: "2BF7C553FF2DEC50"
+			tasks: [{
+				id: "55F9E1446B3A2F26"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,56 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_lesser_wyvern"
+	group: ""
+	hide_quest_until_deps_complete: true
+	id: "790C356C98B8B678"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2D58159FBCCF2508"
+			invisible: true
+			tasks: [{
+				id: "4DAE2969E8FC073F"
+				race: "tensurahorizons:lesser_wyvern"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2D58159FBCCF2508"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "4BD2C2C1C388FFAD"
+			rewards: [{
+				id: "0E77ADEB30239508"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "6402B58FF758F471"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
+			id: "569A6E0231078BFC"
+			tasks: [{
+				id: "1A2138F4853ACCEB"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,15 @@
+#Tempest Interface - common settings (both sides).
+[general]
+	#Master switch for the common (server-side) behaviour of Tempest Interface.
+	#Off: the mod's server-side handlers step aside. The expanded ability-preset size is NOT affected
+	#(it is a storage shape, not a toggle). Numeric packet safety bounds also remain enforced.
+	enabled = true
+
+#8 skill slots per preset (Tensura presets are stored 11 wide: slots 1-3 = indices 0-2,
+#slots 4-8 = indices 6-10; indices 3-5 are reserved for the nightmare addons' deep slots).
+[skill_slots]
+	#When a preset is loaded, empty the reserved storage indices 3-5, and refuse client requests that
+	#write to them, so nothing can hide there. Only acts when NEITHER nightmareutils NOR trnightmare is
+	#installed (both keep their deep slots at indices 3-5, and clearing them would destroy that data).
+	#Off: indices 3-5 are left as saved and stay writable.
+	clear_reserved_slots = true

@@ -1,0 +1,14 @@
+{
+  "known": [
+    "tensura:danger_sense",
+    "tensura:magic_sense",
+    "tensura:self_regeneration",
+    "tensura:strength",
+    "tensura:ultraspeed_regeneration",
+    "tensura:wind_manipulation"
+  ],
+  "viewed": [
+    "tensura:danger_sense",
+    "tensura:wind_manipulation"
+  ]
+}

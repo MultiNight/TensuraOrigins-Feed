@@ -1,0 +1,288 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_angel"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "71E3A572D98349BB"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "07470C01B2024D5C"
+			invisible: true
+			tasks: [{
+				id: "4B0C50073AAEDF3F"
+				race: "mysticism:arch_angel"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "295C2205C5564607"
+			invisible: true
+			tasks: [{
+				id: "292950F035ABBE89"
+				race: "mysticism:cherub"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "616CDD17345278D7"
+			invisible: true
+			tasks: [{
+				id: "58F6BACE24A9343E"
+				race: "mysticism:fallen_arch_angel"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "4314E1FBF437952C"
+			invisible: true
+			tasks: [{
+				id: "29FE10DF65F8E074"
+				race: "mysticism:fallen_cherub"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "5ABA5F67A92D8E38"
+			invisible: true
+			tasks: [{
+				id: "1881DE4D1B4557A2"
+				race: "mysticism:fallen_greater_angel"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "512499AA2DCB728A"
+			invisible: true
+			tasks: [{
+				id: "09B332E7023625C7"
+				race: "mysticism:fallen_lesser_angel"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6031C937589AAE04"
+			invisible: true
+			tasks: [{
+				id: "1CCE81BF39F66677"
+				race: "mysticism:fallen_seraph"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "28201B56D3FA9B1A"
+			invisible: true
+			tasks: [{
+				id: "663C5A187E8C69DB"
+				race: "mysticism:greater_angel"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "70AD0608CB3B501D"
+			invisible: true
+			tasks: [{
+				id: "4EC3C2D36D7BD889"
+				race: "mysticism:lesser_angel"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "043D7A0336EAEFDE"
+			invisible: true
+			tasks: [{
+				id: "5BD22CB28D337AA9"
+				race: "mysticism:mystic_angel"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7B0F2560B09E8FF8"
+			invisible: true
+			tasks: [{
+				id: "67CC132B59CF0519"
+				race: "mysticism:seraph"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "31E4F44765FCEA64"
+			invisible: true
+			tasks: [{
+				id: "4158E57800047335"
+				race: "trorigins:angel_dragon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "13F471B16306D833"
+			invisible: true
+			tasks: [{
+				id: "45268BDB5F20B35D"
+				race: "trorigins:cherub_of_origin"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0F1CA20DF74ADF6E"
+			invisible: true
+			tasks: [{
+				id: "0AD822CB6DCC9B6D"
+				race: "trorigins:fallen_cherub_of_origin"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "1FF2431BB11612EB"
+			invisible: true
+			tasks: [{
+				id: "48C286F8F8C58D92"
+				race: "trorigins:fallen_origin_arch_angel"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "27FF34616B3890E9"
+			invisible: true
+			tasks: [{
+				id: "2A5B75AA5CE2BEAF"
+				race: "trorigins:fallen_seraph_of_origin"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "72969B25AC04F5AB"
+			invisible: true
+			tasks: [{
+				id: "194725C1BA792FE8"
+				race: "trorigins:mystic_angel_of_origin"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3407C523A900B941"
+			invisible: true
+			tasks: [{
+				id: "1DDEECDBC742864B"
+				race: "trorigins:origin_arch_angel"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "00DAA175367F8FB2"
+			invisible: true
+			tasks: [{
+				id: "10DA038249FA1B20"
+				race: "trorigins:seraph_of_origin"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"07470C01B2024D5C"
+				"295C2205C5564607"
+				"616CDD17345278D7"
+				"4314E1FBF437952C"
+				"5ABA5F67A92D8E38"
+				"512499AA2DCB728A"
+				"6031C937589AAE04"
+				"28201B56D3FA9B1A"
+				"70AD0608CB3B501D"
+				"043D7A0336EAEFDE"
+				"7B0F2560B09E8FF8"
+				"31E4F44765FCEA64"
+				"13F471B16306D833"
+				"0F1CA20DF74ADF6E"
+				"1FF2431BB11612EB"
+				"27FF34616B3890E9"
+				"72969B25AC04F5AB"
+				"3407C523A900B941"
+				"00DAA175367F8FB2"
+			]
+			dependency_requirement: "one_completed"
+			id: "55AC13369F564EF4"
+			rewards: [{
+				id: "489921BE3C08BC60"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "2D7387016CA7696E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55AC13369F564EF4"]
+			id: "697CDBF7086A986E"
+			tasks: [{
+				id: "4F3882EA8BF14D95"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55AC13369F564EF4"]
+			id: "406401E7B056354D"
+			tasks: [{
+				id: "0C2FABE551B44045"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["406401E7B056354D"]
+			id: "4A627443FD18895B"
+			tasks: [{
+				id: "4CA2287893810A04"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

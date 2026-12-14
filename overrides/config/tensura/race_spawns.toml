@@ -1,0 +1,36 @@
+[settings]
+    # Max horizontal search radius in blocks. Used for structures and biome sampling.
+    spawnRadius=6400
+    # You should use it if Async Locator Refined is installed as it prevents server from
+    # lagging during spawn location search.
+    # If the mod is missing or fails, synchronous vanilla locating is used automatically.
+    # So just keep it "true" unless unexpected shit happens.
+    useAsyncLocator=true
+
+[Races]
+    # Core Tensura races can be configured by path name: [Races.slime], [Races.human], etc.
+    # Addon races should normally be quoted full registry ids: [Races."addonid:race_name"].
+    # Entries beginning with # in spawnBiome/spawnStructure are treated as registry tags.
+    [Races.human]
+        spawnDimension="minecraft:overworld"
+        # You can use tags in biomes, ex. "#minecraft:is_overworld"
+        spawnBiome=[]
+        # And in structures too.
+        spawnStructure=[]
+        # Means that it will be only starting location and will be resetted after spawnpoint
+        # is changed
+        onlyInitial=true
+        # If set to true, provided structure or biome will be assigned to the first player that
+        # will be spawned in. No one will be able to spawn in biome / structure before the
+        # assigned player's world spawn changed once again
+        assignedToPlayer=false
+
+    # All the spawn* fields can be empty. That means they will be ignored during search and
+    # default values will be used. If no biome or structure is specified, race will just use a
+    # default world spawn
+    [Races.slime]
+        spawnDimension=""
+        spawnBiome=[]
+        spawnStructure=[]
+        onlyInitial=true
+        assignedToPlayer=false

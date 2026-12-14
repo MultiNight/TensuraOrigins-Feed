@@ -1,0 +1,31 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gemeinschaft"
+	group: "20A7AB306EC6F70E"
+	id: "396BAA37EDAC5609"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "402DF3047D6E2B1B"
+			tasks: [{
+				id: "1687BBA0C92225E1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["402DF3047D6E2B1B"]
+			id: "365E95EE59C0613A"
+			tasks: [{
+				id: "235D89EB10055C0E"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

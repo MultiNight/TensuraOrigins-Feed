@@ -1,0 +1,33 @@
+[primordial_spawns]
+	#Replace TR Nightmare's six-way Primordial roll with the separated Hell/Tempest rules below.
+	overrideNightmarePrimordials = true
+	#1 in X chance for Bleu or Vert to replace a naturally spawning daemon in a Tensura Hell biome.
+	# Default: 1000
+	# Range: > 1
+	hellPrimordialRarity = 1000
+	#Runtime value applied to TR Nightmare's Guy Crimson spawn rarity. 1 in X daemon spawns in Hell.
+	# Default: 5000
+	# Range: > 1
+	guyCrimsonRarity = 5000
+	#1 in X chance for Noir, Blanc, Jaune or Violet to replace a natural hostile spawn inside Rimuru Arena (Tempest City).
+	# Default: 500
+	# Range: > 1
+	tempestPrimordialRarity = 500
+	#Radius used to prevent another copy of a Primordial from spawning nearby.
+	# Default: 500
+	# Range: 16 ~ 2048
+	sameBossRadius = 500
+	#Shared local cooldown after an addon Primordial spawns. 3600 ticks equals 3 minutes.
+	# Default: 3600
+	# Range: 20 ~ 72000
+	spawnCooldownTicks = 3600
+
+[skill_uniqueness]
+	#Allow only one player in this world to own each Unique Skill.
+	uniqueSkillsAreGlobal = true
+	#Allow only one player in this world to own each Ultimate Skill.
+	ultimateSkillsAreGlobal = true
+	#How often each online player is checked for skill acquisitions that bypass normal unlock events.
+	# Default: 20
+	# Range: 1 ~ 1200
+	auditIntervalTicks = 20

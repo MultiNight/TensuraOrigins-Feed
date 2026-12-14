@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#trnightmare:demon_hell_spawn",
+  "spawners": {
+    "type": "trnightmare:red_demon",
+    "maxCount": 2,
+    "minCount": 1,
+    "weight": 3
+  }
+}

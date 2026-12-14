@@ -1,0 +1,13 @@
+{
+  "offers": [
+    {"id":"totem_of_undying","item":"minecraft:totem_of_undying","minimum_quantity":1,"maximum_quantity":1,"unit_price":7,"currency":"gold","weight":100,"purchase_limit":1},
+    {"id":"magic_ore","item":"tensura:magic_ore_shard","minimum_quantity":3,"maximum_quantity":5,"unit_price":50,"currency":"silver","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"daemon_essence","item":"tensura:daemon_essence","minimum_quantity":1,"maximum_quantity":3,"unit_price":1,"currency":"gold","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"zane_blood","item":"tensura:zane_blood","minimum_quantity":1,"maximum_quantity":3,"unit_price":1,"currency":"gold","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"royal_blood","item":"tensura:royal_blood","minimum_quantity":1,"maximum_quantity":3,"unit_price":1,"currency":"gold","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"elemental_essence","item":"tensura:elemental_essence","minimum_quantity":1,"maximum_quantity":3,"unit_price":1,"currency":"gold","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"dragon_essence","item":"tensura:dragon_essence","minimum_quantity":1,"maximum_quantity":3,"unit_price":1,"currency":"gold","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"hipokute_flower","item":"tensura:hipokute_flower","minimum_quantity":1,"maximum_quantity":5,"unit_price":50,"currency":"silver","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"battlewill_manual","item":"tensura:battlewill_manual","minimum_quantity":1,"maximum_quantity":2,"unit_price":50,"currency":"silver","weight":100,"purchase_limit":1,"required_mods":["tensura"]}
+  ]
+}

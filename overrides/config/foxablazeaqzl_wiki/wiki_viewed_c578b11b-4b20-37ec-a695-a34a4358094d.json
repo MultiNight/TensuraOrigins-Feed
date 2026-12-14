@@ -1,0 +1,26 @@
+{
+  "known": [
+    "tensura:absolute_severance",
+    "tensura:all_seeing_eye",
+    "tensura:analytical_appraisal",
+    "tensura:coercion",
+    "tensura:danger_sense",
+    "tensura:farsight",
+    "tensura:gravity_field",
+    "tensura:gravity_flight",
+    "tensura:magic_wind_transform",
+    "tensura:steel_strength",
+    "tensura:strength",
+    "tensura:strengthen_body",
+    "tensura:telepathy",
+    "tensura:thought_acceleration",
+    "tensura:water_current_control",
+    "tensura:wind_manipulation",
+    "trnightmare:demonic_power",
+    "trnightmare:lock",
+    "trnightmare:magic_regeneration"
+  ],
+  "viewed": [
+    "tensura:danger_sense"
+  ]
+}

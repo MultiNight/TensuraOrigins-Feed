@@ -1,0 +1,19 @@
+{
+  "known": [
+    "tensura:all_seeing_eye",
+    "tensura:coercion",
+    "tensura:danger_sense",
+    "tensura:farsight",
+    "tensura:gourmand",
+    "tensura:musician",
+    "tensura:scale_armor",
+    "tensura:self_regeneration",
+    "tensura:strength",
+    "tensura:telepathy",
+    "tensura:water_current_control",
+    "trnightmare:lock"
+  ],
+  "viewed": [
+    "tensura:danger_sense"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "kingdom_building"
+	group: ""
+	id: "702863DAAE9600CB"
+	images: [ ]
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "minecolonies:town_hall"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "77972003024961BA"
+			rewards: [{
+				id: "751B943E5C5953CF"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [{
+				id: "465DDEA9DB4656A8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["77972003024961BA"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "minecolonies:residence"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "14EA0B532C4E46AF"
+			rewards: [{
+				id: "2B166C5FC560E998"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "0EA15C67FF3EDC58"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 8.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "minecolonies:builder_guild"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "523F72124F73A01D"
+			rewards: [{
+				id: "2A2ED3C618342BFC"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "415C6342A682D339"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "24CFED4C2C73163A"
+			rewards: [{
+				id: "117E21DD6DD735DF"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "77F13CD9A42A2FDD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 9.5d
+		}
+	]
+}

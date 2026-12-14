@@ -1,0 +1,88 @@
+#Tempest Interface - client settings.
+[general]
+	#Master switch for Tensura MainMenu presentation. Does not disable separate HUD or GUI mods.
+	#Menu sections below can be disabled independently. Reopen the affected menu after a change.
+	enabled = true
+
+#Choose which menus Tensura MainMenu styles. True = custom; false = native Minecraft/NeoForge screen.
+#All sections default to true. Reopen the affected menu after editing; no game restart is required.
+#Options > Custom Interface > Menu Sections edits these same values with Apply/Cancel.
+#The global font preference and loading screens have their own settings.
+[menus]
+	#Home/title screen: lake, logo and circular navigation.
+	#False restores the native layout and controls; menu actions remain available.
+	title = true
+	#Singleplayer world selection, creation, editing and related dialogs.
+	#False restores the native layout and controls; menu actions remain available.
+	singleplayer = true
+	#Multiplayer server list, add/edit server and connection dialogs.
+	#False restores the native layout and controls; menu actions remain available.
+	multiplayer = true
+	#Minecraft Realms menus and notices.
+	#False restores the native layout and controls; menu actions remain available.
+	realms = true
+	#NeoForge Mods list and its mod configuration pages.
+	#False restores the native layout and controls; menu actions remain available.
+	mods = true
+	#Options and settings subpages while no world is loaded.
+	#False restores the native layout and controls; menu actions remain available.
+	title_options = true
+	#Options and settings subpages while playing, independently of the Esc menu.
+	#False restores the native layout and controls; menu actions remain available.
+	ingame_options = true
+	#Esc pause menu: custom seal, button layout and low-spec shortcut.
+	#False restores the native layout and controls; menu actions remain available.
+	pause = true
+
+[hud]
+	#Allowed Values: ODD, EVEN, OFF
+	editor_grid = "ODD"
+	editor_snapping = true
+
+#The Tempest Interface look (shared by the HUD, the unified menu and the restyled containers).
+[ui]
+	#TEMPEST = the lacquer-and-gold art. PLACEHOLDER = the flat engine placeholders (a debug / A-B switch).
+	#The HUD switches at once, the menu on its next open.
+	#Allowed Values: TEMPEST, PLACEHOLDER
+	skin = "TEMPEST"
+	#The typeface of the game's text - menus, chat, tooltips, the HUD, signs: SMOOTH = a smooth sans (Roboto
+	#Condensed), ENGRAVED = engraved capitals (Cinzel Bold), CINZEL = the home menu's lighter capitals (Cinzel
+	#Medium), GARAMOND = Cormorant Garamond, BASKERVILLE = Libre Baskerville, PIXEL = the game's own pixel font.
+	#Changed in game under Options > User Interface > Font options. Immediate.
+	#Allowed Values: SMOOTH, ENGRAVED, CINZEL, GARAMOND, BASKERVILLE, PIXEL
+	font = "SMOOTH"
+	#Shared button design. Live previews under Options > Custom Interface > Buttons.
+	#Allowed Values: CLASSIC, CRYSTAL, OBSIDIAN, RUNIC, SCROLL, FORGED, DEMON, HERO, VERDANT, DWARVEN, STORM, ABYSS, OBSIDIAN_GLASS
+	button_design = "OBSIDIAN_GLASS"
+	#Multiplayer scenery: 1 Tempest Gate, 2 Summoning Causeway, 3 Pact Stones.
+	# Default: 1
+	# Range: 1 ~ 3
+	title_multiplayer_scene = 1
+	#Realms scenery: 1 Labyrinth Threshold, 2 Sealed Cavern, 3 Spirit Grove.
+	# Default: 1
+	# Range: 1 ~ 3
+	title_realms_scene = 1
+	#Mods scenery: 1 Sage Archive, 2 Magicule Reliquary, 3 Runic Assembly Bench.
+	# Default: 1
+	# Range: 1 ~ 3
+	title_mods_scene = 1
+	#Options scenery: 1 Attunement Dial, 2 Magicule Regulator, 3 Sage Control Slab.
+	# Default: 1
+	# Range: 1 ~ 3
+	title_options_scene = 1
+	#Disable decorative animation across all custom Tensura menus and HUDs. Toggle from the main menu or ESC; gameplay cooldowns still update.
+	low_spec = true
+	#Reduced motion: no looping animation (orb waves, shimmer, rotating circles, pulses, running lights);
+	#the Great Sage line appears at once instead of typing; transitions switch instantly. Cooldowns still update.
+	reduced_motion = false
+	#High contrast: muted labels become ivory, the window lacquer is fully opaque, the menu backdrop darker.
+	high_contrast = false
+	#The Great Sage line in the menu types notices (evolution ready, rewards, new skills, hints).
+	#Off: the line shows only the tab's hint.
+	sage_line = true
+
+#The animated Tensura crystal during initial modpack and Minecraft resource loading.
+[startup]
+	#Show the startup crystal, magicule rings and completion shatter. Changes take effect next launch.
+	#The animation follows real resource progress; it never delays startup. Respects reduced_motion.
+	archive = true

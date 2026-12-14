@@ -1,0 +1,41 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "zivilisation"
+	group: "20A7AB306EC6F70E"
+	id: "3FC2A0916A9DDCA9"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "55B18684664E8840"
+			tasks: [{
+				id: "5621BDF26EAEFD39"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55B18684664E8840"]
+			id: "653D2C82B2FD49E0"
+			tasks: [{
+				id: "3184DE47B587108A"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["653D2C82B2FD49E0"]
+			id: "2A04A07EABD2893F"
+			tasks: [{
+				id: "4996D2A2DCE2554B"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

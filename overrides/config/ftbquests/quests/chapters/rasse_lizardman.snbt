@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_lizardman"
+	group: ""
+	hide_quest_until_deps_complete: true
+	id: "7E15E9994BEBA5EF"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5AF2087D3AA91E37"
+			invisible: true
+			tasks: [{
+				id: "30033A4E38A02387"
+				race: "tensura:lizardman"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "3960A5D7FBDBDD82"
+			rewards: [{
+				id: "534105A5D67A6A44"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "20059014B5FDF949"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
+			id: "1D1A7FDA0077B730"
+			tasks: [{
+				id: "070A5C1B390AE719"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

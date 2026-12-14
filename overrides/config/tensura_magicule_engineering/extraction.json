@@ -1,0 +1,49 @@
+{
+  "_comment": [
+    "What the Magicule Extractor can break down for magicule.",
+    "Edit the 'extraction' array below, then run /tme reload (or restart).",
+    "'id' is just a label used in the log and in JEI.",
+    "'count' is optional and defaults to 1. 'time' is in ticks (20 = 1s) and defaults to 100.",
+    "'magicule' is what one craft yields, before extractorEfficiency in config.json.",
+    "Any registered item id works. Unknown ids are skipped with a warning in the log.",
+    "Yields default to about 70% of what the matching infusion recipe costs."
+  ],
+  "extraction": [
+    {
+      "id": "infused_low_quality_magic_crystal",
+      "input": { "item": "tensura_magicule_engineering:infused_low_quality_magic_crystal", "count": 1 },
+      "magicule": 25000,
+      "time": 100
+    },
+    {
+      "id": "infused_medium_quality_magic_crystal",
+      "input": { "item": "tensura_magicule_engineering:infused_medium_quality_magic_crystal", "count": 1 },
+      "magicule": 125000,
+      "time": 160
+    },
+    {
+      "id": "infused_high_quality_magic_crystal",
+      "input": { "item": "tensura_magicule_engineering:infused_high_quality_magic_crystal", "count": 1 },
+      "magicule": 500000,
+      "time": 240
+    },
+    {
+      "id": "low_quality_magic_crystal",
+      "input": { "item": "tensura:low_quality_magic_crystal", "count": 1 },
+      "magicule": 1000,
+      "time": 80
+    },
+    {
+      "id": "medium_quality_magic_crystal",
+      "input": { "item": "tensura:medium_quality_magic_crystal", "count": 1 },
+      "magicule": 6000,
+      "time": 120
+    },
+    {
+      "id": "high_quality_magic_crystal",
+      "input": { "item": "tensura:high_quality_magic_crystal", "count": 1 },
+      "magicule": 25000,
+      "time": 180
+    }
+  ]
+}

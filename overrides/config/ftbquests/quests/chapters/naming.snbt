@@ -1,0 +1,67 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "naming"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "15D6B6F0B5688B69"
+	images: [ ]
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:name_tag"
+			}
+			id: "43199255F8965E1D"
+			rewards: [{
+				id: "59454770D8D056EF"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "068E8C0104949DFD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["43199255F8965E1D"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "33CF41F46B381CB9"
+			tasks: [{
+				id: "15AF3236DA3864A3"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "17F55CDAD3C0D39E"
+			tasks: [{
+				id: "333BC0C2FBAF4D71"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "20ED6E26DD836156"
+			tasks: [{
+				id: "139162949DB6A0FD"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

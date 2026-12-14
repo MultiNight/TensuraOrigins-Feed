@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "values": [
+    "tensura:slime",
+    "tensura:metal_slime",
+    "tensura:demon_slime",
+    "tensura:god_slime"
+  ]
+}

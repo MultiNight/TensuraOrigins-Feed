@@ -1,0 +1,54 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "player_dungeon"
+	group: ""
+	hide_quest_until_deps_complete: true
+	id: "40BF4E4B72FB3FD8"
+	images: [ ]
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "tensura:dungeon_portal"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "4637A4F02AAC09B4"
+			rewards: [{
+				id: "4E7BBC698263FC84"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "08B088ADBEBD00D2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4637A4F02AAC09B4"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "tensura:dungeon_core"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "493BD9C28BEE6330"
+			rewards: [{
+				id: "5DC2148DDE359603"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [{
+				id: "485760BF940DAF3D"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+	]
+}

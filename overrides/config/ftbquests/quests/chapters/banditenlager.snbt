@@ -1,0 +1,87 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "banditenlager"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "0E0F93DDA9B9257C"
+	images: [ ]
+	order_index: 31
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:iron_axe"
+			}
+			id: "51A54C7BA11D06D4"
+			tasks: [{
+				id: "2576CEC562B3E5D2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "02DC9C9D0E19C62F"
+			tasks: [{
+				id: "7D61F97A27211A02"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["02DC9C9D0E19C62F"]
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "32C16F37CB10B8CC"
+			tasks: [{
+				id: "4AB3F0D3FA85874A"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["32C16F37CB10B8CC"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "2D6DFBE65555B874"
+			tasks: [{
+				id: "55404A424DBB4119"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecolonies:supplycampdeployer"
+			}
+			id: "562A3901E9102CA4"
+			tasks: [{
+				id: "0B275FF00A671D6B"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "49EDC1E0A2B70569"
+			tasks: [{
+				id: "3D95114B16A99EBA"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+}

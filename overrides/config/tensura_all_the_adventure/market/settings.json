@@ -1,0 +1,10 @@
+{
+  "_comment": "These defaults are copied to config/tensura_all_the_adventure/market on first launch. Run /tata market reload after editing.",
+  "minimum_offers": 6,
+  "maximum_offers": 9,
+  "price_variation_percent": 10,
+  "ss_discount_percent": 15,
+  "offer_count_mode": "RANK_SCALED",
+  "fixed_offers": 12,
+  "_offer_count_help": "RANK_SCALED uses min(maximum_offers, minimum_offers + rank index / 2). FIXED uses fixed_offers. Counts support 1-128 and cannot exceed eligible unique listings."
+}

@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#trnightmare:has_structure/spirit_shrine_darkness",
+  "spawners": {
+    "type": "trnightmare:spirit_owl",
+    "weight": 3,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

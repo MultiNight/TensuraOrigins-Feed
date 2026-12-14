@@ -1,0 +1,67 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tensura_grundlagen"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "54E994B0EA2AA202"
+	images: [ ]
+	order_index: 30
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:slime_ball"
+			}
+			id: "6B40F8AAB236343A"
+			rewards: [{
+				id: "7E94843EA823CD76"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "692300304AAD49A1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:fire_charge"
+			}
+			id: "21DF53717ECB8BAA"
+			tasks: [{
+				id: "7566BC3D3A4328C5"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:respawn_anchor"
+			}
+			id: "4230DD582314A0D2"
+			tasks: [{
+				id: "1B09062F9D42580B"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4230DD582314A0D2"]
+			icon: {
+				id: "minecraft:netherite_ingot"
+			}
+			id: "551E339C564B9B0A"
+			tasks: [{
+				id: "0824BCF4F54B0FF6"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

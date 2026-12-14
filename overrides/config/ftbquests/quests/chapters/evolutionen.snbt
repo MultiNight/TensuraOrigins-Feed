@@ -1,0 +1,41 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "evolutionen"
+	group: "20A7AB306EC6F70E"
+	id: "66D125519719BAB3"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "65A21ECC1376CD79"
+			tasks: [{
+				id: "7428526B05B61DEC"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["65A21ECC1376CD79"]
+			id: "3FFADA55180BC529"
+			tasks: [{
+				id: "27FF54E15A9D06B3"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -0.8d
+		}
+		{
+			dependencies: ["3FFADA55180BC529"]
+			id: "09FD078B7834244D"
+			tasks: [{
+				id: "550199B21E12ABBB"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

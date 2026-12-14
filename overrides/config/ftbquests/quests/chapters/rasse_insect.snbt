@@ -1,0 +1,420 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_insect"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "762B128C605C12A3"
+	images: [ ]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			id: "222AA5FC65737AEE"
+			invisible: true
+			tasks: [{
+				id: "3214F3C6001C9485"
+				race: "mysticism:army_wasp"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "526A320B68527B42"
+			invisible: true
+			tasks: [{
+				id: "622DC3C6878FD7C5"
+				race: "mysticism:army_wasp_insectar"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "35BA201A7CE0DA3B"
+			invisible: true
+			tasks: [{
+				id: "05038FB610A05F5C"
+				race: "mysticism:army_wasp_savant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0E28F3DA63B46FCD"
+			invisible: true
+			tasks: [{
+				id: "5AA0678A094173DA"
+				race: "mysticism:blue_centipede_savant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7E048A28A7A8070E"
+			invisible: true
+			tasks: [{
+				id: "42AE691F354C81F8"
+				race: "mysticism:divine_army_wasp"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "79C777C1882EB6E0"
+			invisible: true
+			tasks: [{
+				id: "7C8E14021026EFAD"
+				race: "mysticism:divine_blue_centipede"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "53AC535B5873D742"
+			invisible: true
+			tasks: [{
+				id: "116B7D03E23C2D32"
+				race: "mysticism:divine_drone_beetle"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7095D50561AB1787"
+			invisible: true
+			tasks: [{
+				id: "08EB996569D34D3C"
+				race: "mysticism:divine_fire_ant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "1917DC8FC535F797"
+			invisible: true
+			tasks: [{
+				id: "0F12F31DA7F196E2"
+				race: "mysticism:divine_hardshell_ant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "264B7EEA3AB34DFB"
+			invisible: true
+			tasks: [{
+				id: "0735BA2260C75CFD"
+				race: "mysticism:divine_lixivant_mantis"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7EECB10A4AD376E8"
+			invisible: true
+			tasks: [{
+				id: "32F7094C26168BFD"
+				race: "mysticism:divine_loxodrome_scorpion"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "4B0DECDD0DBDEC34"
+			invisible: true
+			tasks: [{
+				id: "4B78D8095BD9DDFD"
+				race: "mysticism:divine_preying_mantis"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0A10A3ABAB69339D"
+			invisible: true
+			tasks: [{
+				id: "549C8BFBF486ADB3"
+				race: "mysticism:divine_purple_centipede"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "1030BC2B77E6315B"
+			invisible: true
+			tasks: [{
+				id: "3E28BFC1A16C72F1"
+				race: "mysticism:divine_queen_wasp"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "2B9BAE848F00508B"
+			invisible: true
+			tasks: [{
+				id: "7658E52AEE6E209B"
+				race: "mysticism:divine_singularity_scorpion"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "46F26FE311E09DE6"
+			invisible: true
+			tasks: [{
+				id: "08DB4F666F869F6F"
+				race: "mysticism:divine_stag_beetle"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0DD7382FC678F807"
+			invisible: true
+			tasks: [{
+				id: "4D4890D00F580224"
+				race: "mysticism:divine_yellow_centipede"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "4F1DC5B5C7173770"
+			invisible: true
+			tasks: [{
+				id: "6EF30FE7BA19A4D5"
+				race: "mysticism:drone_beetle"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "44966C18686E3C2D"
+			invisible: true
+			tasks: [{
+				id: "1C503C912C69EB53"
+				race: "mysticism:drone_beetle_insectar"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "47BDE347FFEBABC2"
+			invisible: true
+			tasks: [{
+				id: "1FC9DBC180ABE489"
+				race: "mysticism:drone_beetle_savant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "5585A8DD134E10CF"
+			invisible: true
+			tasks: [{
+				id: "6C8ECCA74A73C19F"
+				race: "mysticism:fire_ant_savant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "50D71785D24D9031"
+			invisible: true
+			tasks: [{
+				id: "2CA1E16B85535AFA"
+				race: "mysticism:hardshell_ant_savant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6F8C5F885435A6B8"
+			invisible: true
+			tasks: [{
+				id: "0B5EBF480C742571"
+				race: "mysticism:purple_centipede_savant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "4D3B82967770D292"
+			invisible: true
+			tasks: [{
+				id: "40DDD42866934A8E"
+				race: "mysticism:queen_wasp"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "20BEE193226CAA74"
+			invisible: true
+			tasks: [{
+				id: "44103B8EF75F3F04"
+				race: "mysticism:queen_wasp_insectar"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7E73FD39C58A7B74"
+			invisible: true
+			tasks: [{
+				id: "29D40CAD66DFE3B4"
+				race: "mysticism:queen_wasp_savant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "36D050C114E1E3BA"
+			invisible: true
+			tasks: [{
+				id: "03AF1F0A2AAF2D6E"
+				race: "mysticism:stag_beetle_savant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "730B4234DDF0A3CF"
+			invisible: true
+			tasks: [{
+				id: "1EA72CB309758243"
+				race: "mysticism:wasp"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "34E4E6FCDAC6C139"
+			invisible: true
+			tasks: [{
+				id: "33F5D750BC9B3931"
+				race: "mysticism:yellow_centipede_savant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"222AA5FC65737AEE"
+				"526A320B68527B42"
+				"35BA201A7CE0DA3B"
+				"0E28F3DA63B46FCD"
+				"7E048A28A7A8070E"
+				"79C777C1882EB6E0"
+				"53AC535B5873D742"
+				"7095D50561AB1787"
+				"1917DC8FC535F797"
+				"264B7EEA3AB34DFB"
+				"7EECB10A4AD376E8"
+				"4B0DECDD0DBDEC34"
+				"0A10A3ABAB69339D"
+				"1030BC2B77E6315B"
+				"2B9BAE848F00508B"
+				"46F26FE311E09DE6"
+				"0DD7382FC678F807"
+				"4F1DC5B5C7173770"
+				"44966C18686E3C2D"
+				"47BDE347FFEBABC2"
+				"5585A8DD134E10CF"
+				"50D71785D24D9031"
+				"6F8C5F885435A6B8"
+				"4D3B82967770D292"
+				"20BEE193226CAA74"
+				"7E73FD39C58A7B74"
+				"36D050C114E1E3BA"
+				"730B4234DDF0A3CF"
+				"34E4E6FCDAC6C139"
+				"74413826686DA02F"
+			]
+			dependency_requirement: "one_completed"
+			id: "41896F16D075EE2F"
+			rewards: [{
+				id: "5B3D29410F642035"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "226EA1D25D50BA6B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["41896F16D075EE2F"]
+			id: "49C585CF1586F9E1"
+			tasks: [{
+				id: "0F5D1058D627764B"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["41896F16D075EE2F"]
+			id: "528A304859B01573"
+			tasks: [{
+				id: "5D6267DD26431700"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["528A304859B01573"]
+			id: "3F1D84876B080C4D"
+			tasks: [{
+				id: "7E37CDB12130DC5E"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			id: "052757CB753491F3"
+			invisible: true
+			tasks: [{
+				id: "10148DE2DB02D252"
+				race: "mysticism:insect"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,58 @@
+#Anti-Skill rework - answers doc section 4.2 (a)-(d) and 4.4 (e)-(f).
+[anti_skill]
+	#(e) Bug fix: the drain immunity protected the holder from their own costs whenever a skill charges
+	#them as 'drain myself' with no attacker. About 60 trnightmare skills do this.
+	fixSelfDrainImmunity = true
+
+#Fixes for addon skills that have no config lever of their own.
+[addon_fixes]
+	#A2-18. better_subs' Provide refuses when the GIVER is in #tensura:no_skill_plunder, and 1.1.0 put
+	#players in that tag to stop PvP skill theft. This makes the giver check ignore the tag; the tag
+	#still blocks every path that plunders FROM a player.
+	provideFix = true
+	#P2-85. trnightmare Scavenger writes max aura and max magicule directly when it devours an item,
+	#skipping the gain attributes and the maxApGain / maxMpGain gamerules. This routes it through
+	#EnergyHelper.gainAura / gainMagicule instead.
+	scavengerRouteThroughGain = true
+	#P2-87. trnightmare's Lord of Magewolves (Assimilation) and Imitator copy skills without checking
+	#the plunder tags. Imitator gets the #tensura:no_skill_plunder check on its target; Assimilation
+	#gets the #tensura:no_plundering check on each copied skill (its target is not reachable from the
+	#one patchable call site).
+	plunderTagFix = true
+	#BP4-17. Magic Sense adds Presence Sense at the 'press' level (0.5) while unmastered but its
+	#toggle-off only ever removes the 'mastered' level (1.0), and the remover compares amounts, so
+	#the modifier is never removed. An unmastered holder who runs out of magicule keeps Presence
+	#Sense permanently. This also removes the press-level modifier on toggle-off.
+	magicSenseToggleOffFix = true
+	#BP4-18. Six trnightmare skills (Ban, Camael, Arjuna A, Judicator, Reticence, Snatch) all pass
+	#the same attribute-modifier id, trnightmare:infinity_thought_acceleration, to Thought
+	#Acceleration's shared movement/attack-speed helper. Toggling any one of them off strips the
+	#bonus from all the others that are still on, and whichever toggled on first fixes the amount.
+	#This gives each skill its own id, which is what every other mod in the pack already does.
+	#Pre-1.3.0 saves that hold the old shared modifier are cleaned up on the next toggle-off.
+	thoughtAccelerationIdFix = true
+	#BP4-19. Flame Domination's breath never clears the stale 'BreathEntity' id that Flame
+	#Manipulation, Water Domination and Wind Domination all clear on press, so the first tick of
+	#every breath after the first is spent resetting instead of breathing - and after a server
+	#restart a recycled entity id can keep the breath from spawning at all.
+	flameDominationBreathReset = true
+	#BP4-28. tensuramoreskills' ExploiterHandler.isXrayOn dereferences its own RegistrySupplier
+	#before it checks whether the player owns Exploiter, and Tensura's XrayHelper calls it for
+	#every client, every 20 ticks, from the render thread with no try/catch. If the skill is
+	#missing from ManasCore's registry the result is a hard client crash a second after joining.
+	#That happened in 1 of 4 identical test-client launches: a startup race drops whole addons'
+	#skill registrations silently (216 skills from mysticism and tensuramoreskills went missing).
+	#This does NOT fix the race - it stops the race from being a crash. When the Exploiter skill
+	#is absent from the registry, X-ray is reported off and the session stays playable.
+	#Client-side only; no effect at all when the registry is intact.
+	exploiterXrayGuard = true
+	#1.3.1. nightmareutils strips tensura:fatal_poison and tensura:magicule_poison off EVERY mob in the
+	#world every two ticks, so no mob can stay poisoned with either (Taratect Venom, Bloody Bite,
+	#Spider Dagger, Lethal Poison). This limits the strip to the NPCs it was written for - mobs
+	#holding the hidden nightmareutils:sentient skill (trnightmare's sentient bosses).
+	nightmareutilsPoisonStripSentientOnly = true
+	#1.3.1. The same nightmareutils service also tries to refill every mob's aura and magicule to
+	#maximum every two ticks. With Tensura 2.0.1.3 that half fails silently - it looks the maxima up
+	#by method names Tensura does not have (verified live) - so today this changes nothing. It is a
+	#guard for later: if an update makes the refill work, it stays limited to the sentient NPCs.
+	nightmareutilsEnergyRefillSentientOnly = true

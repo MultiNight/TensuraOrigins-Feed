@@ -1,0 +1,3 @@
+#Show TR: Nightmare looks for races whose race file allows them (tr_nightmare_model).
+#false shows the Tensura creature or MCA model instead. Takes effect at once.
+nightmare_models = true

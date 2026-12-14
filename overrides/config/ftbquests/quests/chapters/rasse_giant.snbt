@@ -1,0 +1,129 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_giant"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "5BD181D33E7C630B"
+	images: [ ]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			id: "477F94B15C365216"
+			invisible: true
+			tasks: [{
+				id: "03679A69F9C4EDA7"
+				race: "tensura:divine_giant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3818F6B13E254194"
+			invisible: true
+			tasks: [{
+				id: "2B645B89DD976DFB"
+				race: "trorigins:dragon_giant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"477F94B15C365216"
+				"3818F6B13E254194"
+				"4E598E41713394F7"
+			]
+			dependency_requirement: "one_completed"
+			id: "76A8301D088248B5"
+			rewards: [{
+				id: "39F885352DCA370D"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "6FFD94D7E2FC53F2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["76A8301D088248B5"]
+			id: "188D02E96D1165AC"
+			tasks: [{
+				id: "12519A1DA2FE0F1C"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["76A8301D088248B5"]
+			id: "3ABC13574D9E0040"
+			tasks: [{
+				id: "2990BD92F52416C4"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3ABC13574D9E0040"]
+			id: "0005A19BAD7C234F"
+			tasks: [{
+				id: "0F9EA453547FDA35"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			id: "2FF2922649BEFA91"
+			invisible: true
+			tasks: [{
+				id: "33B7BB02AB7279C1"
+				race: "tensura:giant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "2F8A71CBD4256A96"
+			invisible: true
+			tasks: [{
+				id: "793B6D1BAA338CF6"
+				race: "tensura:ancient_giant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "69B0661D8A0DD797"
+			invisible: true
+			tasks: [{
+				id: "408861B312272A37"
+				race: "tensurahorizons:greater_giant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0394BBD5012D5F92"
+			invisible: true
+			tasks: [{
+				id: "7ACC45978257CC88"
+				race: "tensurahorizons:titan"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+	]
+}

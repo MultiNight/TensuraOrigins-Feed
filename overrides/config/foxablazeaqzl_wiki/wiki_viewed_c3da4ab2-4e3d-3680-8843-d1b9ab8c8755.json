@@ -1,0 +1,16 @@
+{
+  "known": [
+    "mysticism:light_manipulation",
+    "mysticism:repeater",
+    "tensura:danger_sense",
+    "tensura:earth_manipulation",
+    "tensura:possession",
+    "tensura:strength",
+    "tensura:telepathy",
+    "tno_tensura_extras:time_traveler"
+  ],
+  "viewed": [
+    "tensura:danger_sense",
+    "tensura:earth_manipulation"
+  ]
+}

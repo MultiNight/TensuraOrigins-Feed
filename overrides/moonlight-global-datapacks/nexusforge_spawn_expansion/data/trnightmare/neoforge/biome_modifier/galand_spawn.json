@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [],
+  "spawners": {
+    "type": "trnightmare:galand",
+    "maxCount": 1,
+    "minCount": 1,
+    "weight": 1
+  }
+}

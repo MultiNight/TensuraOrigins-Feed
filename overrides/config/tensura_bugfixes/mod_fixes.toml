@@ -1,0 +1,45 @@
+# Tensura Bug Fixes 1.2.8 — NF-Modul-Matrix (§36-Audit)
+# OFF = Ziel-Mod nicht installiert. ON = installiert, Fixes aktiv.
+# Braucht Server-Restart bei Änderung.
+[mods]
+	ancient_artifacts = false
+	apotheosis = false
+	apothic_enchanting = false
+	archaion = false
+	architectury = true
+	ascension = false
+	blensura = false
+	block_factorys_bosses = false
+	c2me = false
+	cataclysm = false
+	elitetensura = true
+	foxablazeultimate = false
+	greatsage = true
+	irons_spellbooks = false
+	kingsandmonsters = false
+	lootr = false
+	manascore = true
+	minecraft = true
+	mortal_cultivation = false
+	mowziesmobs = false
+	mysticism = true
+	nightmareutils = true
+	overlapless = false
+	placebo = true
+	stextras = false
+	tennogamenolife = false
+	tensura = true
+	tensura_better_subs = true
+	tensura_ep_scaling = false
+	tensura_kumodesu = false
+	tensura_skill_books = true
+	tensurabarriers = false
+	tensuraenigmatic = false
+	tensuramoreoverlord = false
+	tensuramoreskills = false
+	tr_unique_monsters = true
+	traddon = true
+	trnightmare = true
+	trorigins = true
+	trstarlight = false
+	world_preview = false

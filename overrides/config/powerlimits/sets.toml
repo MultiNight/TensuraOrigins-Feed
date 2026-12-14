@@ -1,0 +1,29 @@
+#SETS MODE. Used in sets mode (config.toml General.mode). Points mode ignores this file. (guide.txt section 3)
+#Limits for your own groups and for magic and battlewill kinds are in groups.toml (they work in both modes).
+#How many skills of each type a player can have learned: a number (fixed), "min-max" in quotes (grows as the player
+#does, see Growth in config.toml), 0 = none, -1 = no limit.
+[Limits]
+	#Unique skills a player can learn.
+	unique = 2
+	#Ultimate skills a player can learn (Tensura has no ultimate skills yet; this is for addons and later versions).
+	ultimate = 1
+	#Extra skills a player can learn.
+	extra = "6-12"
+	#Common skills a player can learn.
+	common = "4-6"
+	#Intrinsic skills a player can learn (the ones given by a player's own race are free, see Advanced.freeRaceSkills in config.toml).
+	intrinsic = 3
+	#Resistance skills a player can learn.
+	resistance = "6-10"
+	#Nullification skills a player can learn. "shared" = they count toward the Resistance limit, and a nullification counts once together with its resistance.
+	nullification = "shared"
+	#Magics a player can learn. -1 here, because by default the spellcraft group in groups.toml limits magic and battlewill together (8-16).
+	magic = -1
+	#Battlewills a player can learn. -1 here, because by default the spellcraft group in groups.toml limits magic and battlewill together (8-16).
+	battlewill = -1
+
+#How many skills can be switched on at the same time (sets mode only; points mode has no switched-on limits).
+[SwitchedOn]
+	#One line per skill type: "resistance=4-6", "extra=3" (a number or min-max, as above). Types not listed have no limit.
+	#Your own groups and kinds: groups.toml Groups.switchedOn.
+	limits = ["resistance=4-6"]

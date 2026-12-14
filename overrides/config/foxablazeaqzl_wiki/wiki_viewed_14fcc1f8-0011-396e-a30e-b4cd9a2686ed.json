@@ -1,0 +1,31 @@
+{
+  "known": [
+    "tensura:all_seeing_eye",
+    "tensura:analytical_appraisal",
+    "tensura:body_double",
+    "tensura:coercion",
+    "tensura:danger_sense",
+    "tensura:earth_manipulation",
+    "tensura:farsight",
+    "tensura:gravity_field",
+    "tensura:gravity_flight",
+    "tensura:magic_earth_transform",
+    "tensura:ranged_barrier",
+    "tensura:steel_strength",
+    "tensura:strength",
+    "tensura:strengthen_body",
+    "tensura:telepathy",
+    "tensura:thought_acceleration",
+    "tensura:water_current_control",
+    "trnightmare:demonic_power",
+    "trnightmare:friendship",
+    "trnightmare:inner_world",
+    "trnightmare:lock",
+    "trnightmare:magic_regeneration",
+    "trnightmare:title_manager"
+  ],
+  "viewed": [
+    "tensura:danger_sense",
+    "tensura:earth_manipulation"
+  ]
+}

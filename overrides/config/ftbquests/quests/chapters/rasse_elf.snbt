@@ -1,0 +1,96 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_elf"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "757850CD39DB9311"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "16A6FE152850F063"
+			invisible: true
+			tasks: [{
+				id: "220D8FCB13986D15"
+				race: "tensura:elf"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3AED333282D04BFE"
+			invisible: true
+			tasks: [{
+				id: "67F47819434CA7EF"
+				race: "tensura:elf_saint"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0CAFD5F1841D3676"
+			invisible: true
+			tasks: [{
+				id: "4DFEB4130D9C86C2"
+				race: "tensura:divine_elf"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"16A6FE152850F063"
+				"3AED333282D04BFE"
+				"0CAFD5F1841D3676"
+			]
+			dependency_requirement: "one_completed"
+			id: "152FE8E385460481"
+			rewards: [{
+				id: "6554D16737A1738D"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "63F2DE9C29D49F73"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["152FE8E385460481"]
+			id: "649C2781EC465041"
+			tasks: [{
+				id: "57F3E966071EBB17"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["152FE8E385460481"]
+			id: "54080868B2BBA00E"
+			tasks: [{
+				id: "537E6044895CE0E9"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["54080868B2BBA00E"]
+			id: "50D7D0AFA7482143"
+			tasks: [{
+				id: "19E333763C646A13"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

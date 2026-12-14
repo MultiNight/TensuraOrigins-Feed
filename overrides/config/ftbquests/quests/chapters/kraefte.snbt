@@ -1,0 +1,73 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "kraefte"
+	group: "20A7AB306EC6F70E"
+	id: "166146265DFFE8B6"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5FD9FD71F9367977"
+			rewards: [{
+				id: "1F2786F4B1C42475"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "63A4007AA178F86B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5FD9FD71F9367977"]
+			id: "71A11F0FD880F044"
+			rewards: [{
+				id: "14439CDFCF036B1B"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				amount: 1000.0d
+				id: "664C0602ED951655"
+				mode: "total"
+				type: "nexusforge_tensura:ep"
+			}]
+			x: 1.5d
+			y: -0.8d
+		}
+		{
+			dependencies: ["5FD9FD71F9367977"]
+			id: "6DBDC08695D40473"
+			tasks: [{
+				id: "0ACEABBBB1416177"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.8d
+		}
+		{
+			dependencies: ["6DBDC08695D40473"]
+			id: "5998CB59A4C7DE21"
+			tasks: [{
+				id: "6E4F111DED6069D1"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5998CB59A4C7DE21"]
+			id: "7C51E3C8FEF0A715"
+			tasks: [{
+				id: "0AAD9FAF3268A13B"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

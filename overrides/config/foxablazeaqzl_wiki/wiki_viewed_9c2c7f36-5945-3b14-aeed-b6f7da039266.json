@@ -1,0 +1,31 @@
+{
+  "known": [
+    "mysticism:cultivator",
+    "tensura:all_seeing_eye",
+    "tensura:analytical_appraisal",
+    "tensura:coercion",
+    "tensura:danger_sense",
+    "tensura:earth_manipulation",
+    "tensura:falsifier",
+    "tensura:farsight",
+    "tensura:gravity_field",
+    "tensura:gravity_flight",
+    "tensura:magic_water_transform",
+    "tensura:steel_strength",
+    "tensura:strength",
+    "tensura:strengthen_body",
+    "tensura:telepathy",
+    "tensura:thought_acceleration",
+    "tensura:water_current_control",
+    "tensura:water_manipulation",
+    "trnightmare:demonic_power",
+    "trnightmare:friendship",
+    "trnightmare:inner_world",
+    "trnightmare:lock",
+    "trnightmare:magic_regeneration"
+  ],
+  "viewed": [
+    "tensura:danger_sense",
+    "tensura:earth_manipulation"
+  ]
+}

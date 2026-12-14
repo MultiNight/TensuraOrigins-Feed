@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_orc"
+	group: ""
+	hide_quest_until_deps_complete: true
+	id: "20C0F1A935DE421B"
+	images: [ ]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			id: "58F1A252420A5976"
+			invisible: true
+			tasks: [{
+				id: "06F1C58D26817E23"
+				race: "tensura:orc"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "1471B01E5505E2FC"
+			rewards: [{
+				id: "12B29F1A99FBD4C5"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2A6B71F3FE3591FA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
+			id: "2D3FD7DA3A349ADB"
+			tasks: [{
+				id: "4D1F089B8B643CC6"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,1123 @@
+[dialogue]
+	#Chance (0-100) to send each routine boss chat line, including combat, phase and death lines. 0 disables them. Audio clips and music are unaffected.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	chatChance = 0.0
+	#Chance (0-100) to send each boss awakening chat line, independently of chatChance. 0 disables awakening chat too. Audio clips and music are unaffected.
+	# Default: 100.0
+	# Range: 0.0 ~ 100.0
+	awakeningChatChance = 100.0
+
+[observer]
+	#Lower-tier Observer health. Seer has 1.25x this and preserves wounds.
+	# Default: 800.0
+	# Range: 1.0 ~ 1.0E7
+	maxHealth = 800.0
+	#All palms, sightline and forecast damage. No resistance or barrier bypass.
+	# Default: 1.0
+	# Range: 0.0 ~ 1000.0
+	damageMultiplier = 1.0
+	#Post-defense hit cap, including stagger amplification. Administrative damage bypasses it. 1 disables it outside stagger.
+	# Default: 0.25
+	# Range: 0.001 ~ 1.0
+	maxDamagePerHit = 0.25
+	#Player kill chance to learn retained Observer and awakened Seer.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	skillDropChance = 0.0
+	# Default: 8.0
+	# Range: 0.0 ~ 32.0
+	huntRadius = 8.0
+	#Visible combat ticks studying the same opponent before awakening below half HP. Losing sight for over 60 ticks resets progress.
+	# Default: 400
+	# Range: 20 ~ 100000
+	awakenStudyTicks = 400
+
+	[observer.spawning]
+		#Enable natural spawning. Spawn eggs, commands and spawners are unaffected.
+		enabled = true
+		#Allowed dimension IDs. Empty means every dimension.
+		dimensions = ["minecraft:overworld"]
+		#Base spawn locations: biome IDs or #biome_tags. Empty disables base biome spawns.
+		biomes = ["minecraft:plains", "minecraft:sunflower_plains", "minecraft:meadow"]
+		#Relative weight in base biomes, compared to other monsters. 0 disables base spawns.
+		# Default: 1
+		# Range: 0 ~ 10000
+		weight = 1
+		#Additional favored biome IDs or #biome_tags; independent of the base biome list.
+		preferredBiomes = ["minecraft:meadow"]
+		#Relative weight in preferred biomes. 0 disables this bonus.
+		# Default: 3
+		# Range: 0 ~ 10000
+		preferredBiomeWeight = 3
+		#Relative weight near inhabited villages, independent of biome lists. 0 disables village spawns.
+		#Overlapping base, preferred biome and village weights use the highest weight, without stacking.
+		# Default: 2
+		# Range: 0 ~ 10000
+		villageWeight = 2
+		#Village proximity in 16-block sections, using occupied villager POIs. Includes player-built villages.
+		# Default: 2
+		# Range: 0 ~ 6
+		villageRadiusSections = 2
+		#One in this many eligible placement checks succeeds, in addition to relative spawn weight. 1 disables this roll.
+		# Default: 60
+		# Range: 1 ~ 1000000
+		rarity = 120
+		# Default: 1
+		# Range: 1 ~ 64
+		minGroupSize = 1
+		#Maximum pack size (also limited by maxNearby). If lower than minGroupSize, minGroupSize is used.
+		# Default: 1
+		# Range: 1 ~ 64
+		maxGroupSize = 1
+		#Inclusive minimum spawn height. An inverted height range prevents spawning.
+		# Default: -64
+		# Range: -2048 ~ 2048
+		minY = -64
+		# Default: 320
+		# Range: -2048 ~ 2048
+		maxY = 320
+		#Inclusive raw brightness range (block light and sky light, 0-15). Inverted range prevents spawning.
+		# Default: 0
+		# Range: 0 ~ 15
+		minLight = 0
+		# Default: 15
+		# Range: 0 ~ 15
+		maxLight = 15
+		#Require an unobstructed view of the sky (surface spawns).
+		requiresSky = true
+		#Allowed time of day: ANY, DAY, NIGHT. DAY/NIGHT use the level's daylight state.
+		#Allowed Values: ANY, DAY, NIGHT
+		time = "DAY"
+		#Maximum living bosses of this type in the nearby radius, including manually spawned ones. 0 disables the local cap.
+		# Default: 1
+		# Range: 0 ~ 10000
+		maxNearby = 1
+		#Radius in blocks of the local population check (a box around the spawn position; loaded entities only).
+		# Default: 128.0
+		# Range: 1.0 ~ 1024.0
+		nearbyRadius = 128.0
+		#Keep naturally spawned bosses from despawning when players leave. Manually spawned bosses remain persistent.
+		persistent = false
+
+[sniper]
+	#Base Sniper health. Deadeye has 2x this and refills on awakening.
+	# Default: 2400.0
+	# Range: 1.0 ~ 1.0E7
+	maxHealth = 2400.0
+	#All rifle, warp, spear, shove and grenade damage. No resistance or barrier bypass.
+	# Default: 1.0
+	# Range: 0.0 ~ 1000.0
+	damageMultiplier = 1.0
+	#Post-defense hit cap as a fraction of max health, applied after reload amplification. Administrative damage bypasses it.
+	# Default: 0.06
+	# Range: 0.001 ~ 1.0
+	maxDamagePerHit = 0.06
+	#Player kill chance to learn retained Thrower and awakened Sniper.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	skillDropChance = 0.0
+	#Survival players within this many blocks are hunted.
+	# Default: 32.0
+	# Range: 0.0 ~ 64.0
+	huntRadius = 32.0
+	#Consecutive rifle/warp hits without taking damage that awaken Deadeye.
+	# Default: 8
+	# Range: 1 ~ 10000
+	awakenConsecutiveHits = 8
+	#A kill from at least this many blocks also awakens Deadeye.
+	# Default: 40.0
+	# Range: 1.0 ~ 256.0
+	awakenKillDistance = 40.0
+	#Incoming damage multiplier during the Focus-break reload, before the per-hit cap.
+	# Default: 1.35
+	# Range: 1.0 ~ 10.0
+	reloadDamageMultiplier = 1.35
+	#An enemy this close makes the Sniper use smoke, grapple or caltrop escapes. Air Shove keeps its own 3-block priority.
+	# Default: 8.0
+	# Range: 0.0 ~ 20.0
+	escapeDistance = 8.0
+	#Smoke bomb cloud lifetime in ticks. Mobs locked on to the Sniper lose that lock during the first 40 ticks.
+	# Default: 80
+	# Range: 20 ~ 400
+	smokeTicks = 80
+
+	[sniper.spawning]
+		#Enable natural spawning. Spawn eggs, commands and spawners are unaffected.
+		enabled = true
+		#Allowed dimension IDs. Empty means every dimension.
+		dimensions = ["minecraft:overworld"]
+		#Base spawn locations: biome IDs or #biome_tags. Empty disables base biome spawns.
+		biomes = ["#minecraft:is_taiga", "minecraft:wooded_badlands"]
+		#Relative weight in base biomes, compared to other monsters. 0 disables base spawns.
+		# Default: 1
+		# Range: 0 ~ 10000
+		weight = 1
+		#Additional favored biome IDs or #biome_tags; independent of the base biome list.
+		preferredBiomes = ["minecraft:old_growth_pine_taiga"]
+		#Relative weight in preferred biomes. 0 disables this bonus.
+		# Default: 4
+		# Range: 0 ~ 10000
+		preferredBiomeWeight = 4
+		#Relative weight near inhabited villages, independent of biome lists. 0 disables village spawns.
+		#Overlapping base, preferred biome and village weights use the highest weight, without stacking.
+		# Default: 0
+		# Range: 0 ~ 10000
+		villageWeight = 0
+		#Village proximity in 16-block sections, using occupied villager POIs. Includes player-built villages.
+		# Default: 2
+		# Range: 0 ~ 6
+		villageRadiusSections = 2
+		#One in this many eligible placement checks succeeds, in addition to relative spawn weight. 1 disables this roll.
+		# Default: 80
+		# Range: 1 ~ 1000000
+		rarity = 160
+		# Default: 1
+		# Range: 1 ~ 64
+		minGroupSize = 1
+		#Maximum pack size (also limited by maxNearby). If lower than minGroupSize, minGroupSize is used.
+		# Default: 1
+		# Range: 1 ~ 64
+		maxGroupSize = 1
+		#Inclusive minimum spawn height. An inverted height range prevents spawning.
+		# Default: -64
+		# Range: -2048 ~ 2048
+		minY = -64
+		# Default: 320
+		# Range: -2048 ~ 2048
+		maxY = 320
+		#Inclusive raw brightness range (block light and sky light, 0-15). Inverted range prevents spawning.
+		# Default: 0
+		# Range: 0 ~ 15
+		minLight = 0
+		# Default: 15
+		# Range: 0 ~ 15
+		maxLight = 15
+		#Require an unobstructed view of the sky (surface spawns).
+		requiresSky = true
+		#Allowed time of day: ANY, DAY, NIGHT. DAY/NIGHT use the level's daylight state.
+		#Allowed Values: ANY, DAY, NIGHT
+		time = "ANY"
+		#Maximum living bosses of this type in the nearby radius, including manually spawned ones. 0 disables the local cap.
+		# Default: 1
+		# Range: 0 ~ 10000
+		maxNearby = 1
+		#Radius in blocks of the local population check (a box around the spawn position; loaded entities only).
+		# Default: 128.0
+		# Range: 1.0 ~ 1024.0
+		nearbyRadius = 128.0
+		#Keep naturally spawned bosses from despawning when players leave. Manually spawned bosses remain persistent.
+		persistent = false
+
+[martialMaster]
+	#Lower-tier unarmed boss HP. Fighter has 1.25x this and preserves wounds.
+	# Default: 1200.0
+	# Range: 1.0 ~ 1.0E7
+	maxHealth = 1200.0
+	#All melee and real Battlewill damage. Physical nullifications remain effective.
+	# Default: 1.0
+	# Range: 0.0 ~ 1000.0
+	damageMultiplier = 1.0
+	#Post-defense physical hit cap. Administrative damage bypasses it. 1 disables the cap.
+	# Default: 0.2
+	# Range: 0.001 ~ 1.0
+	maxDamagePerHit = 0.2
+	#Player kill chance to learn retained Martial Master and awakened Fighter.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	skillDropChance = 0.0
+	# Default: 10.0
+	# Range: 0.0 ~ 32.0
+	huntRadius = 10.0
+	#Successful physical strikes required to awaken while fighting below half HP.
+	# Default: 24
+	# Range: 1 ~ 10000
+	awakenHits = 24
+
+	[martialMaster.spawning]
+		#Enable natural spawning. Spawn eggs, commands and spawners are unaffected.
+		enabled = true
+		#Allowed dimension IDs. Empty means every dimension.
+		dimensions = ["minecraft:overworld"]
+		#Base spawn locations: biome IDs or #biome_tags. Empty disables base biome spawns.
+		biomes = ["minecraft:plains", "#minecraft:is_savanna", "minecraft:meadow"]
+		#Relative weight in base biomes, compared to other monsters. 0 disables base spawns.
+		# Default: 1
+		# Range: 0 ~ 10000
+		weight = 1
+		#Additional favored biome IDs or #biome_tags; independent of the base biome list.
+		preferredBiomes = ["minecraft:meadow"]
+		#Relative weight in preferred biomes. 0 disables this bonus.
+		# Default: 3
+		# Range: 0 ~ 10000
+		preferredBiomeWeight = 3
+		#Relative weight near inhabited villages, independent of biome lists. 0 disables village spawns.
+		#Overlapping base, preferred biome and village weights use the highest weight, without stacking.
+		# Default: 4
+		# Range: 0 ~ 10000
+		villageWeight = 4
+		#Village proximity in 16-block sections, using occupied villager POIs. Includes player-built villages.
+		# Default: 2
+		# Range: 0 ~ 6
+		villageRadiusSections = 2
+		#One in this many eligible placement checks succeeds, in addition to relative spawn weight. 1 disables this roll.
+		# Default: 60
+		# Range: 1 ~ 1000000
+		rarity = 120
+		# Default: 1
+		# Range: 1 ~ 64
+		minGroupSize = 1
+		#Maximum pack size (also limited by maxNearby). If lower than minGroupSize, minGroupSize is used.
+		# Default: 1
+		# Range: 1 ~ 64
+		maxGroupSize = 1
+		#Inclusive minimum spawn height. An inverted height range prevents spawning.
+		# Default: -64
+		# Range: -2048 ~ 2048
+		minY = -64
+		# Default: 320
+		# Range: -2048 ~ 2048
+		maxY = 320
+		#Inclusive raw brightness range (block light and sky light, 0-15). Inverted range prevents spawning.
+		# Default: 0
+		# Range: 0 ~ 15
+		minLight = 0
+		# Default: 15
+		# Range: 0 ~ 15
+		maxLight = 15
+		#Require an unobstructed view of the sky (surface spawns).
+		requiresSky = true
+		#Allowed time of day: ANY, DAY, NIGHT. DAY/NIGHT use the level's daylight state.
+		#Allowed Values: ANY, DAY, NIGHT
+		time = "DAY"
+		#Maximum living bosses of this type in the nearby radius, including manually spawned ones. 0 disables the local cap.
+		# Default: 1
+		# Range: 0 ~ 10000
+		maxNearby = 1
+		#Radius in blocks of the local population check (a box around the spawn position; loaded entities only).
+		# Default: 128.0
+		# Range: 1.0 ~ 1024.0
+		nearbyRadius = 128.0
+		#Keep naturally spawned bosses from despawning when players leave. Manually spawned bosses remain persistent.
+		persistent = false
+
+[changeling]
+	#Health before copying. Shapeshifting copies the attacker's maximum health and preserves the current percentage. Awakened adds 25%.
+	# Default: 1600.0
+	# Range: 1.0 ~ 1.0E7
+	maxHealth = 1600.0
+	#All mirrored melee, native skills, special boss attacks and Tensura spell damage.
+	# Default: 1.0
+	# Range: 0.0 ~ 1000.0
+	damageMultiplier = 1.0
+	#Largest single physical hit after defenses, as a fraction of max health. Administrative damage bypasses the cap.
+	# Default: 0.12
+	# Range: 0.001 ~ 1.0
+	maxDamagePerHit = 0.12
+	#Player kill chance to learn retained Reflector and, after awakening, Reverser. Copied skills and equipment never drop.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	skillDropChance = 0.0
+	#Maximum simultaneous one-hit copies. Clones cannot summon more clones.
+	# Default: 3
+	# Range: 1 ~ 6
+	cloneLimit = 3
+	#Clone lifetime in ticks, also ended by owner death or removal.
+	# Default: 240
+	# Range: 20 ~ 1200
+	cloneLifetime = 240
+
+	[changeling.spawning]
+		#Enable natural spawning. Spawn eggs, commands and spawners are unaffected.
+		enabled = true
+		#Allowed dimension IDs. Empty means every dimension.
+		dimensions = ["minecraft:overworld"]
+		#Base spawn locations: biome IDs or #biome_tags. Empty disables base biome spawns.
+		biomes = ["#minecraft:is_forest", "minecraft:swamp", "minecraft:mangrove_swamp"]
+		#Relative weight in base biomes, compared to other monsters. 0 disables base spawns.
+		# Default: 1
+		# Range: 0 ~ 10000
+		weight = 1
+		#Additional favored biome IDs or #biome_tags; independent of the base biome list.
+		preferredBiomes = ["minecraft:dark_forest"]
+		#Relative weight in preferred biomes. 0 disables this bonus.
+		# Default: 4
+		# Range: 0 ~ 10000
+		preferredBiomeWeight = 4
+		#Relative weight near inhabited villages, independent of biome lists. 0 disables village spawns.
+		#Overlapping base, preferred biome and village weights use the highest weight, without stacking.
+		# Default: 0
+		# Range: 0 ~ 10000
+		villageWeight = 0
+		#Village proximity in 16-block sections, using occupied villager POIs. Includes player-built villages.
+		# Default: 2
+		# Range: 0 ~ 6
+		villageRadiusSections = 2
+		#One in this many eligible placement checks succeeds, in addition to relative spawn weight. 1 disables this roll.
+		# Default: 100
+		# Range: 1 ~ 1000000
+		rarity = 200
+		# Default: 1
+		# Range: 1 ~ 64
+		minGroupSize = 1
+		#Maximum pack size (also limited by maxNearby). If lower than minGroupSize, minGroupSize is used.
+		# Default: 1
+		# Range: 1 ~ 64
+		maxGroupSize = 1
+		#Inclusive minimum spawn height. An inverted height range prevents spawning.
+		# Default: -64
+		# Range: -2048 ~ 2048
+		minY = -64
+		# Default: 320
+		# Range: -2048 ~ 2048
+		maxY = 320
+		#Inclusive raw brightness range (block light and sky light, 0-15). Inverted range prevents spawning.
+		# Default: 0
+		# Range: 0 ~ 15
+		minLight = 0
+		# Default: 15
+		# Range: 0 ~ 15
+		maxLight = 15
+		#Require an unobstructed view of the sky (surface spawns).
+		requiresSky = true
+		#Allowed time of day: ANY, DAY, NIGHT. DAY/NIGHT use the level's daylight state.
+		#Allowed Values: ANY, DAY, NIGHT
+		time = "NIGHT"
+		#Maximum living bosses of this type in the nearby radius, including manually spawned ones. 0 disables the local cap.
+		# Default: 1
+		# Range: 0 ~ 10000
+		maxNearby = 1
+		#Radius in blocks of the local population check (a box around the spawn position; loaded entities only).
+		# Default: 128.0
+		# Range: 1.0 ~ 1024.0
+		nearbyRadius = 128.0
+		#Keep naturally spawned bosses from despawning when players leave. Manually spawned bosses remain persistent.
+		persistent = false
+
+[chosenOne]
+	#Base health; awakened form has 1.8x this.
+	# Default: 4200.0
+	# Range: 1.0 ~ 1.0E7
+	maxHealth = 4200.0
+	#All sword, rite and Tensura spell damage.
+	# Default: 1.0
+	# Range: 0.0 ~ 1000.0
+	damageMultiplier = 1.0
+	#Hit cap after guard/stagger adjustment. Administrative damage bypasses it.
+	# Default: 0.08
+	# Range: 0.001 ~ 1.0
+	maxDamagePerHit = 0.08
+	#Player kill chance to learn retained Chosen One and awakened Guardian.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	skillDropChance = 0.0
+	#Extra damage to Tensura majin alignment, including players.
+	# Default: 1.75
+	# Range: 1.0 ~ 100.0
+	majinDamageMultiplier = 1.75
+	#Legacy master switch. Both this and spawning.enabled must be true for natural spawns.
+	naturalSpawn = true
+	#Pillagers personally killed in the same victorious raid to awaken nearby. Loss/expiry clears progress.
+	# Default: 3
+	# Range: 1 ~ 10000
+	raidKills = 3
+
+	[chosenOne.spawning]
+		#Enable natural spawning. Spawn eggs, commands and spawners are unaffected.
+		enabled = true
+		#Allowed dimension IDs. Empty means every dimension.
+		dimensions = ["minecraft:overworld"]
+		#Base spawn locations: biome IDs or #biome_tags. Empty disables base biome spawns.
+		biomes = []
+		#Relative weight in base biomes, compared to other monsters. 0 disables base spawns.
+		# Default: 1
+		# Range: 0 ~ 10000
+		weight = 1
+		#Additional favored biome IDs or #biome_tags; independent of the base biome list.
+		preferredBiomes = []
+		#Relative weight in preferred biomes. 0 disables this bonus.
+		# Default: 0
+		# Range: 0 ~ 10000
+		preferredBiomeWeight = 0
+		#Relative weight near inhabited villages, independent of biome lists. 0 disables village spawns.
+		#Overlapping base, preferred biome and village weights use the highest weight, without stacking.
+		# Default: 1
+		# Range: 0 ~ 10000
+		villageWeight = 1
+		#Village proximity in 16-block sections, using occupied villager POIs. Includes player-built villages.
+		# Default: 2
+		# Range: 0 ~ 6
+		villageRadiusSections = 2
+		#One in this many eligible placement checks succeeds, in addition to relative spawn weight. 1 disables this roll.
+		# Default: 80
+		# Range: 1 ~ 1000000
+		rarity = 160
+		# Default: 1
+		# Range: 1 ~ 64
+		minGroupSize = 1
+		#Maximum pack size (also limited by maxNearby). If lower than minGroupSize, minGroupSize is used.
+		# Default: 1
+		# Range: 1 ~ 64
+		maxGroupSize = 1
+		#Inclusive minimum spawn height. An inverted height range prevents spawning.
+		# Default: -64
+		# Range: -2048 ~ 2048
+		minY = -64
+		# Default: 320
+		# Range: -2048 ~ 2048
+		maxY = 320
+		#Inclusive raw brightness range (block light and sky light, 0-15). Inverted range prevents spawning.
+		# Default: 0
+		# Range: 0 ~ 15
+		minLight = 0
+		# Default: 15
+		# Range: 0 ~ 15
+		maxLight = 15
+		#Require an unobstructed view of the sky (surface spawns).
+		requiresSky = true
+		#Allowed time of day: ANY, DAY, NIGHT. DAY/NIGHT use the level's daylight state.
+		#Allowed Values: ANY, DAY, NIGHT
+		time = "DAY"
+		#Maximum living bosses of this type in the nearby radius, including manually spawned ones. 0 disables the local cap.
+		# Default: 1
+		# Range: 0 ~ 10000
+		maxNearby = 1
+		#Radius in blocks of the local population check (a box around the spawn position; loaded entities only).
+		# Default: 128.0
+		# Range: 1.0 ~ 1024.0
+		nearbyRadius = 128.0
+		#Keep naturally spawned bosses from despawning when players leave. Manually spawned bosses remain persistent.
+		persistent = false
+
+[berserk]
+	#Berserker's base health. Evolved form has 1.5x this, preserving the health percentage.
+	# Default: 6000.0
+	# Range: 1.0 ~ 1.0E7
+	maxHealth = 6000.0
+	#Multiplier for all physical attacks, including health-share damage.
+	# Default: 1.0
+	# Range: 0.0 ~ 1000.0
+	damageMultiplier = 1.0
+	#Largest single hit as a fraction of max health, applied after recovery vulnerability. 1 disables the cap.
+	# Default: 0.12
+	# Range: 0.001 ~ 1.0
+	maxDamagePerHit = 0.12
+	#Chance (0-100) to learn retained Berserk and, when evolved, Berserker on a player kill.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	skillDropChance = 0.0
+	#Radius in which survival players provoke the brute.
+	# Default: 20.0
+	# Range: 0.0 ~ 48.0
+	huntRadius = 20.0
+	#Maximum wounded base-form size. Evolved form is another 0.35 larger. Full-health base size is 1.45.
+	# Default: 2.8
+	# Range: 1.45 ~ 5.0
+	maxScale = 2.8
+	#Continuous combat ticks at or below 25% health needed to evolve and gain Berserker.
+	# Default: 200
+	# Range: 20 ~ 72000
+	awakenRageTicks = 200
+
+	[berserk.spawning]
+		#Enable natural spawning. Spawn eggs, commands and spawners are unaffected.
+		enabled = true
+		#Allowed dimension IDs. Empty means every dimension.
+		dimensions = ["minecraft:overworld"]
+		#Base spawn locations: biome IDs or #biome_tags. Empty disables base biome spawns.
+		biomes = ["#minecraft:is_badlands", "#minecraft:is_savanna"]
+		#Relative weight in base biomes, compared to other monsters. 0 disables base spawns.
+		# Default: 1
+		# Range: 0 ~ 10000
+		weight = 1
+		#Additional favored biome IDs or #biome_tags; independent of the base biome list.
+		preferredBiomes = ["minecraft:eroded_badlands"]
+		#Relative weight in preferred biomes. 0 disables this bonus.
+		# Default: 4
+		# Range: 0 ~ 10000
+		preferredBiomeWeight = 4
+		#Relative weight near inhabited villages, independent of biome lists. 0 disables village spawns.
+		#Overlapping base, preferred biome and village weights use the highest weight, without stacking.
+		# Default: 0
+		# Range: 0 ~ 10000
+		villageWeight = 0
+		#Village proximity in 16-block sections, using occupied villager POIs. Includes player-built villages.
+		# Default: 2
+		# Range: 0 ~ 6
+		villageRadiusSections = 2
+		#One in this many eligible placement checks succeeds, in addition to relative spawn weight. 1 disables this roll.
+		# Default: 120
+		# Range: 1 ~ 1000000
+		rarity = 240
+		# Default: 1
+		# Range: 1 ~ 64
+		minGroupSize = 1
+		#Maximum pack size (also limited by maxNearby). If lower than minGroupSize, minGroupSize is used.
+		# Default: 1
+		# Range: 1 ~ 64
+		maxGroupSize = 1
+		#Inclusive minimum spawn height. An inverted height range prevents spawning.
+		# Default: -64
+		# Range: -2048 ~ 2048
+		minY = -64
+		# Default: 320
+		# Range: -2048 ~ 2048
+		maxY = 320
+		#Inclusive raw brightness range (block light and sky light, 0-15). Inverted range prevents spawning.
+		# Default: 0
+		# Range: 0 ~ 15
+		minLight = 0
+		# Default: 15
+		# Range: 0 ~ 15
+		maxLight = 15
+		#Require an unobstructed view of the sky (surface spawns).
+		requiresSky = true
+		#Allowed time of day: ANY, DAY, NIGHT. DAY/NIGHT use the level's daylight state.
+		#Allowed Values: ANY, DAY, NIGHT
+		time = "ANY"
+		#Maximum living bosses of this type in the nearby radius, including manually spawned ones. 0 disables the local cap.
+		# Default: 1
+		# Range: 0 ~ 10000
+		maxNearby = 1
+		#Radius in blocks of the local population check (a box around the spawn position; loaded entities only).
+		# Default: 128.0
+		# Range: 1.0 ~ 1024.0
+		nearbyRadius = 128.0
+		#Keep naturally spawned bosses from despawning when players leave. Manually spawned bosses remain persistent.
+		persistent = false
+
+[analyst]
+	#Analyst's base health. Awakened Analyst has 1.25x this.
+	# Default: 1000.0
+	# Range: 1.0 ~ 1.0E7
+	maxHealth = 1000.0
+	#Multiplier for Analyst's Tensura spell damage.
+	# Default: 0.65
+	# Range: 0.0 ~ 1000.0
+	damageMultiplier = 0.65
+	#Largest single hit as a fraction of max health. 1 disables the cap.
+	# Default: 0.12
+	# Range: 0.001 ~ 1.0
+	maxDamagePerHit = 0.12
+	#Chance (0-100) to learn Analyst after killing this boss, if it still holds the unique skill.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	skillDropChance = 0.0
+
+	[analyst.spawning]
+		#Enable natural spawning. Spawn eggs, commands and spawners are unaffected.
+		enabled = true
+		#Allowed dimension IDs. Empty means every dimension.
+		dimensions = ["minecraft:overworld"]
+		#Base spawn locations: biome IDs or #biome_tags. Empty disables base biome spawns.
+		biomes = ["#minecraft:is_forest"]
+		#Relative weight in base biomes, compared to other monsters. 0 disables base spawns.
+		# Default: 1
+		# Range: 0 ~ 10000
+		weight = 1
+		#Additional favored biome IDs or #biome_tags; independent of the base biome list.
+		preferredBiomes = ["minecraft:dark_forest"]
+		#Relative weight in preferred biomes. 0 disables this bonus.
+		# Default: 4
+		# Range: 0 ~ 10000
+		preferredBiomeWeight = 4
+		#Relative weight near inhabited villages, independent of biome lists. 0 disables village spawns.
+		#Overlapping base, preferred biome and village weights use the highest weight, without stacking.
+		# Default: 0
+		# Range: 0 ~ 10000
+		villageWeight = 0
+		#Village proximity in 16-block sections, using occupied villager POIs. Includes player-built villages.
+		# Default: 2
+		# Range: 0 ~ 6
+		villageRadiusSections = 2
+		#One in this many eligible placement checks succeeds, in addition to relative spawn weight. 1 disables this roll.
+		# Default: 80
+		# Range: 1 ~ 1000000
+		rarity = 160
+		# Default: 1
+		# Range: 1 ~ 64
+		minGroupSize = 1
+		#Maximum pack size (also limited by maxNearby). If lower than minGroupSize, minGroupSize is used.
+		# Default: 1
+		# Range: 1 ~ 64
+		maxGroupSize = 1
+		#Inclusive minimum spawn height. An inverted height range prevents spawning.
+		# Default: -64
+		# Range: -2048 ~ 2048
+		minY = -64
+		# Default: 320
+		# Range: -2048 ~ 2048
+		maxY = 320
+		#Inclusive raw brightness range (block light and sky light, 0-15). Inverted range prevents spawning.
+		# Default: 0
+		# Range: 0 ~ 15
+		minLight = 0
+		# Default: 15
+		# Range: 0 ~ 15
+		maxLight = 15
+		#Require an unobstructed view of the sky (surface spawns).
+		requiresSky = true
+		#Allowed time of day: ANY, DAY, NIGHT. DAY/NIGHT use the level's daylight state.
+		#Allowed Values: ANY, DAY, NIGHT
+		time = "ANY"
+		#Maximum living bosses of this type in the nearby radius, including manually spawned ones. 0 disables the local cap.
+		# Default: 1
+		# Range: 0 ~ 10000
+		maxNearby = 1
+		#Radius in blocks of the local population check (a box around the spawn position; loaded entities only).
+		# Default: 128.0
+		# Range: 1.0 ~ 1024.0
+		nearbyRadius = 128.0
+		#Keep naturally spawned bosses from despawning when players leave. Manually spawned bosses remain persistent.
+		persistent = false
+
+[setsuna]
+	#Max health of Setsuna, the Absolute Severer.
+	# Default: 2400.0
+	# Range: 1.0 ~ 1.0E7
+	maxHealth = 2400.0
+	#Multiplier applied to every attack Setsuna makes (slashes, dashes, domain).
+	# Default: 1.0
+	# Range: 0.0 ~ 1000.0
+	damageMultiplier = 1.0
+	#The most a single hit can take off Setsuna, as a fraction of max health. Keeps the fight from ending in one blow.
+	#1.0 disables the cap.
+	# Default: 0.06
+	# Range: 0.001 ~ 1.0
+	maxDamagePerHit = 0.06
+	#Chance (0-100) that the player who kills Setsuna learns Absolute Severance, if Setsuna still holds it.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	skillDropChance = 0.0
+	#Legacy master switch. Both this and spawning.enabled must be true for natural spawns.
+	naturalSpawn = true
+	#Players closer than this get noticed and attacked. Players further away are ignored unless they strike first.
+	# Default: 12.0
+	# Range: 0.0 ~ 64.0
+	provokeRadius = 12.0
+	#Whether Setsuna hunts non-humanoid NPCs along with every other mob. Humanoids, villagers included, are always hunted.
+	huntsVillagers = false
+	#Whether Setsuna's slashes cut through soft blocks (leaves, plants, dirt, wood). Also requires BossBlockDamage and mobGriefing.
+	cutsTerrain = false
+
+	[setsuna.spawning]
+		#Enable natural spawning. Spawn eggs, commands and spawners are unaffected.
+		enabled = true
+		#Allowed dimension IDs. Empty means every dimension.
+		dimensions = ["minecraft:overworld"]
+		#Base spawn locations: biome IDs or #biome_tags. Empty disables base biome spawns.
+		biomes = ["#tensura:otherworlder_spawn"]
+		#Relative weight in base biomes, compared to other monsters. 0 disables base spawns.
+		# Default: 1
+		# Range: 0 ~ 10000
+		weight = 1
+		#Additional favored biome IDs or #biome_tags; independent of the base biome list.
+		preferredBiomes = ["minecraft:cherry_grove", "minecraft:bamboo_jungle"]
+		#Relative weight in preferred biomes. 0 disables this bonus.
+		# Default: 3
+		# Range: 0 ~ 10000
+		preferredBiomeWeight = 3
+		#Relative weight near inhabited villages, independent of biome lists. 0 disables village spawns.
+		#Overlapping base, preferred biome and village weights use the highest weight, without stacking.
+		# Default: 0
+		# Range: 0 ~ 10000
+		villageWeight = 0
+		#Village proximity in 16-block sections, using occupied villager POIs. Includes player-built villages.
+		# Default: 2
+		# Range: 0 ~ 6
+		villageRadiusSections = 2
+		#One in this many eligible placement checks succeeds, in addition to relative spawn weight. 1 disables this roll.
+		# Default: 100
+		# Range: 1 ~ 1000000
+		rarity = 200
+		# Default: 1
+		# Range: 1 ~ 64
+		minGroupSize = 1
+		#Maximum pack size (also limited by maxNearby). If lower than minGroupSize, minGroupSize is used.
+		# Default: 1
+		# Range: 1 ~ 64
+		maxGroupSize = 1
+		#Inclusive minimum spawn height. An inverted height range prevents spawning.
+		# Default: -64
+		# Range: -2048 ~ 2048
+		minY = -64
+		# Default: 320
+		# Range: -2048 ~ 2048
+		maxY = 320
+		#Inclusive raw brightness range (block light and sky light, 0-15). Inverted range prevents spawning.
+		# Default: 0
+		# Range: 0 ~ 15
+		minLight = 0
+		# Default: 15
+		# Range: 0 ~ 15
+		maxLight = 15
+		#Require an unobstructed view of the sky (surface spawns).
+		requiresSky = true
+		#Allowed time of day: ANY, DAY, NIGHT. DAY/NIGHT use the level's daylight state.
+		#Allowed Values: ANY, DAY, NIGHT
+		time = "ANY"
+		#Maximum living bosses of this type in the nearby radius, including manually spawned ones. 0 disables the local cap.
+		# Default: 1
+		# Range: 0 ~ 10000
+		maxNearby = 1
+		#Radius in blocks of the local population check (a box around the spawn position; loaded entities only).
+		# Default: 128.0
+		# Range: 1.0 ~ 1024.0
+		nearbyRadius = 128.0
+		#Keep naturally spawned bosses from despawning when players leave. Manually spawned bosses remain persistent.
+		persistent = false
+
+[noelle]
+	#Max health of Noelle. The Frozen Icemage form has 1.5x this.
+	# Default: 1600.0
+	# Range: 1.0 ~ 1.0E7
+	maxHealth = 1600.0
+	#Multiplier applied to Noelle's own ice attacks (spikes, rings, hail, the pillar). Tensura spells she casts are unaffected.
+	# Default: 1.0
+	# Range: 0.0 ~ 1000.0
+	damageMultiplier = 1.0
+	#The most a single hit can take off Noelle, as a fraction of max health. 1.0 disables the cap.
+	# Default: 0.07
+	# Range: 0.001 ~ 1.0
+	maxDamagePerHit = 0.07
+	#Chance (0-100) that the player who kills Noelle learns Snowgrave.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	skillDropChance = 0.0
+
+	[noelle.spawning]
+		#Enable natural spawning. Spawn eggs, commands and spawners are unaffected.
+		enabled = true
+		#Allowed dimension IDs. Empty means every dimension.
+		dimensions = ["minecraft:overworld"]
+		#Base spawn locations: biome IDs or #biome_tags. Empty disables base biome spawns.
+		biomes = ["minecraft:snowy_plains", "minecraft:snowy_taiga", "minecraft:ice_spikes", "minecraft:frozen_peaks"]
+		#Relative weight in base biomes, compared to other monsters. 0 disables base spawns.
+		# Default: 1
+		# Range: 0 ~ 10000
+		weight = 1
+		#Additional favored biome IDs or #biome_tags; independent of the base biome list.
+		preferredBiomes = ["minecraft:ice_spikes"]
+		#Relative weight in preferred biomes. 0 disables this bonus.
+		# Default: 4
+		# Range: 0 ~ 10000
+		preferredBiomeWeight = 4
+		#Relative weight near inhabited villages, independent of biome lists. 0 disables village spawns.
+		#Overlapping base, preferred biome and village weights use the highest weight, without stacking.
+		# Default: 0
+		# Range: 0 ~ 10000
+		villageWeight = 0
+		#Village proximity in 16-block sections, using occupied villager POIs. Includes player-built villages.
+		# Default: 2
+		# Range: 0 ~ 6
+		villageRadiusSections = 2
+		#One in this many eligible placement checks succeeds, in addition to relative spawn weight. 1 disables this roll.
+		# Default: 80
+		# Range: 1 ~ 1000000
+		rarity = 160
+		# Default: 1
+		# Range: 1 ~ 64
+		minGroupSize = 1
+		#Maximum pack size (also limited by maxNearby). If lower than minGroupSize, minGroupSize is used.
+		# Default: 1
+		# Range: 1 ~ 64
+		maxGroupSize = 1
+		#Inclusive minimum spawn height. An inverted height range prevents spawning.
+		# Default: -64
+		# Range: -2048 ~ 2048
+		minY = -64
+		# Default: 320
+		# Range: -2048 ~ 2048
+		maxY = 320
+		#Inclusive raw brightness range (block light and sky light, 0-15). Inverted range prevents spawning.
+		# Default: 0
+		# Range: 0 ~ 15
+		minLight = 0
+		# Default: 15
+		# Range: 0 ~ 15
+		maxLight = 15
+		#Require an unobstructed view of the sky (surface spawns).
+		requiresSky = true
+		#Allowed time of day: ANY, DAY, NIGHT. DAY/NIGHT use the level's daylight state.
+		#Allowed Values: ANY, DAY, NIGHT
+		time = "ANY"
+		#Maximum living bosses of this type in the nearby radius, including manually spawned ones. 0 disables the local cap.
+		# Default: 1
+		# Range: 0 ~ 10000
+		maxNearby = 1
+		#Radius in blocks of the local population check (a box around the spawn position; loaded entities only).
+		# Default: 128.0
+		# Range: 1.0 ~ 1024.0
+		nearbyRadius = 128.0
+		#Keep naturally spawned bosses from despawning when players leave. Manually spawned bosses remain persistent.
+		persistent = false
+
+[flowery]
+	#Max health of Flowery.
+	# Default: 6000.0
+	# Range: 1.0 ~ 1.0E7
+	maxHealth = 6000.0
+	#Multiplier applied to Flowery's punches, souls, and lasers. Tensura spells they cast are unaffected.
+	# Default: 1.0
+	# Range: 0.0 ~ 1000.0
+	damageMultiplier = 1.0
+	#The most a single hit can take off Flowery, as a fraction of max health. 1.0 disables the cap.
+	# Default: 0.05
+	# Range: 0.001 ~ 1.0
+	maxDamagePerHit = 0.05
+	#Chance (0-100) that the player who kills Flowery learns each of Falsifier and Unyielding.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	skillDropChance = 0.0
+
+	[flowery.spawning]
+		#Enable natural spawning. Spawn eggs, commands and spawners are unaffected.
+		enabled = true
+		#Allowed dimension IDs. Empty means every dimension.
+		dimensions = ["minecraft:overworld"]
+		#Base spawn locations: biome IDs or #biome_tags. Empty disables base biome spawns.
+		biomes = ["#minecraft:is_overworld"]
+		#Relative weight in base biomes, compared to other monsters. 0 disables base spawns.
+		# Default: 1
+		# Range: 0 ~ 10000
+		weight = 1
+		#Additional favored biome IDs or #biome_tags; independent of the base biome list.
+		preferredBiomes = ["minecraft:flower_forest"]
+		#Relative weight in preferred biomes. 0 disables this bonus.
+		# Default: 8
+		# Range: 0 ~ 10000
+		preferredBiomeWeight = 8
+		#Relative weight near inhabited villages, independent of biome lists. 0 disables village spawns.
+		#Overlapping base, preferred biome and village weights use the highest weight, without stacking.
+		# Default: 8
+		# Range: 0 ~ 10000
+		villageWeight = 8
+		#Village proximity in 16-block sections, using occupied villager POIs. Includes player-built villages.
+		# Default: 2
+		# Range: 0 ~ 6
+		villageRadiusSections = 2
+		#One in this many eligible placement checks succeeds, in addition to relative spawn weight. 1 disables this roll.
+		# Default: 80
+		# Range: 1 ~ 1000000
+		rarity = 160
+		# Default: 1
+		# Range: 1 ~ 64
+		minGroupSize = 1
+		#Maximum pack size (also limited by maxNearby). If lower than minGroupSize, minGroupSize is used.
+		# Default: 1
+		# Range: 1 ~ 64
+		maxGroupSize = 1
+		#Inclusive minimum spawn height. An inverted height range prevents spawning.
+		# Default: -64
+		# Range: -2048 ~ 2048
+		minY = -64
+		# Default: 320
+		# Range: -2048 ~ 2048
+		maxY = 320
+		#Inclusive raw brightness range (block light and sky light, 0-15). Inverted range prevents spawning.
+		# Default: 0
+		# Range: 0 ~ 15
+		minLight = 0
+		# Default: 15
+		# Range: 0 ~ 15
+		maxLight = 15
+		#Require an unobstructed view of the sky (surface spawns).
+		requiresSky = true
+		#Allowed time of day: ANY, DAY, NIGHT. DAY/NIGHT use the level's daylight state.
+		#Allowed Values: ANY, DAY, NIGHT
+		time = "ANY"
+		#Maximum living bosses of this type in the nearby radius, including manually spawned ones. 0 disables the local cap.
+		# Default: 1
+		# Range: 0 ~ 10000
+		maxNearby = 1
+		#Radius in blocks of the local population check (a box around the spawn position; loaded entities only).
+		# Default: 128.0
+		# Range: 1.0 ~ 1024.0
+		nearbyRadius = 128.0
+		#Keep naturally spawned bosses from despawning when players leave. Manually spawned bosses remain persistent.
+		persistent = false
+
+[oppressor]
+	#Max health of the Oppressor. The awakened form has 1.25x this.
+	# Default: 5000.0
+	# Range: 1.0 ~ 1.0E7
+	maxHealth = 5000.0
+	#Multiplier applied to the Oppressor's techniques (Repel, Blue, Red, throws and wall impacts, wells, Hollow Purple). Tensura spells he casts are unaffected.
+	# Default: 1.0
+	# Range: 0.0 ~ 1000.0
+	damageMultiplier = 1.0
+	#The most a single hit can take off the Oppressor, as a fraction of max health. 1.0 disables the cap.
+	# Default: 0.05
+	# Range: 0.001 ~ 1.0
+	maxDamagePerHit = 0.05
+	#Chance (0-100) that the player who kills the Oppressor learns the Oppressor unique skill.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	skillDropChance = 0.0
+	#How far he looks for things to hunt on sight: monsters, majins (players included), and Setsuna.
+	#Everything else, ordinary players included, is only fought once it strikes him.
+	# Default: 24.0
+	# Range: 0.0 ~ 64.0
+	huntRadius = 24.0
+	#Whether bodies he throws into walls and floors break soft blocks around the impact. Also requires BossBlockDamage and mobGriefing.
+	impactCraters = false
+
+	[oppressor.spawning]
+		#Enable natural spawning. Spawn eggs, commands and spawners are unaffected.
+		enabled = true
+		#Allowed dimension IDs. Empty means every dimension.
+		dimensions = ["minecraft:overworld"]
+		#Base spawn locations: biome IDs or #biome_tags. Empty disables base biome spawns.
+		biomes = ["#minecraft:is_mountain"]
+		#Relative weight in base biomes, compared to other monsters. 0 disables base spawns.
+		# Default: 1
+		# Range: 0 ~ 10000
+		weight = 1
+		#Additional favored biome IDs or #biome_tags; independent of the base biome list.
+		preferredBiomes = ["minecraft:stony_peaks"]
+		#Relative weight in preferred biomes. 0 disables this bonus.
+		# Default: 4
+		# Range: 0 ~ 10000
+		preferredBiomeWeight = 4
+		#Relative weight near inhabited villages, independent of biome lists. 0 disables village spawns.
+		#Overlapping base, preferred biome and village weights use the highest weight, without stacking.
+		# Default: 0
+		# Range: 0 ~ 10000
+		villageWeight = 0
+		#Village proximity in 16-block sections, using occupied villager POIs. Includes player-built villages.
+		# Default: 2
+		# Range: 0 ~ 6
+		villageRadiusSections = 2
+		#One in this many eligible placement checks succeeds, in addition to relative spawn weight. 1 disables this roll.
+		# Default: 100
+		# Range: 1 ~ 1000000
+		rarity = 200
+		# Default: 1
+		# Range: 1 ~ 64
+		minGroupSize = 1
+		#Maximum pack size (also limited by maxNearby). If lower than minGroupSize, minGroupSize is used.
+		# Default: 1
+		# Range: 1 ~ 64
+		maxGroupSize = 1
+		#Inclusive minimum spawn height. An inverted height range prevents spawning.
+		# Default: -64
+		# Range: -2048 ~ 2048
+		minY = -64
+		# Default: 320
+		# Range: -2048 ~ 2048
+		maxY = 320
+		#Inclusive raw brightness range (block light and sky light, 0-15). Inverted range prevents spawning.
+		# Default: 0
+		# Range: 0 ~ 15
+		minLight = 0
+		# Default: 15
+		# Range: 0 ~ 15
+		maxLight = 15
+		#Require an unobstructed view of the sky (surface spawns).
+		requiresSky = true
+		#Allowed time of day: ANY, DAY, NIGHT. DAY/NIGHT use the level's daylight state.
+		#Allowed Values: ANY, DAY, NIGHT
+		time = "ANY"
+		#Maximum living bosses of this type in the nearby radius, including manually spawned ones. 0 disables the local cap.
+		# Default: 1
+		# Range: 0 ~ 10000
+		maxNearby = 1
+		#Radius in blocks of the local population check (a box around the spawn position; loaded entities only).
+		# Default: 128.0
+		# Range: 1.0 ~ 1024.0
+		nearbyRadius = 128.0
+		#Keep naturally spawned bosses from despawning when players leave. Manually spawned bosses remain persistent.
+		persistent = false
+
+[murderer]
+	#Base max health. Awakened Murderer has twice this.
+	# Default: 2200.0
+	# Range: 1.0 ~ 1.0E7
+	maxHealth = 2200.0
+	#Multiplier for knives, backstabs, lunges, and clone attacks.
+	# Default: 1.0
+	# Range: 0.0 ~ 1000.0
+	damageMultiplier = 1.0
+	#Largest single hit as a fraction of max health. 1 disables the cap.
+	# Default: 0.07
+	# Range: 0.001 ~ 1.0
+	maxDamagePerHit = 0.07
+	#Chance (0-100) to learn Murderer when killing the real boss, if it still holds the skill.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	skillDropChance = 0.0
+	#Distance at which Murderer hunts survival players on sight.
+	# Default: 16.0
+	# Range: 0.0 ~ 48.0
+	huntRadius = 16.0
+	#Player, villager or illager kills needed to awaken while alive. Health and death never trigger awakening.
+	# Default: 30
+	# Range: 1 ~ 100000
+	awakenKills = 30
+
+	[murderer.spawning]
+		#Enable natural spawning. Spawn eggs, commands and spawners are unaffected.
+		enabled = true
+		#Allowed dimension IDs. Empty means every dimension.
+		dimensions = ["minecraft:overworld"]
+		#Base spawn locations: biome IDs or #biome_tags. Empty disables base biome spawns.
+		biomes = ["minecraft:dark_forest", "minecraft:swamp", "minecraft:mangrove_swamp"]
+		#Relative weight in base biomes, compared to other monsters. 0 disables base spawns.
+		# Default: 1
+		# Range: 0 ~ 10000
+		weight = 1
+		#Additional favored biome IDs or #biome_tags; independent of the base biome list.
+		preferredBiomes = ["minecraft:dark_forest"]
+		#Relative weight in preferred biomes. 0 disables this bonus.
+		# Default: 4
+		# Range: 0 ~ 10000
+		preferredBiomeWeight = 4
+		#Relative weight near inhabited villages, independent of biome lists. 0 disables village spawns.
+		#Overlapping base, preferred biome and village weights use the highest weight, without stacking.
+		# Default: 2
+		# Range: 0 ~ 10000
+		villageWeight = 2
+		#Village proximity in 16-block sections, using occupied villager POIs. Includes player-built villages.
+		# Default: 2
+		# Range: 0 ~ 6
+		villageRadiusSections = 2
+		#One in this many eligible placement checks succeeds, in addition to relative spawn weight. 1 disables this roll.
+		# Default: 120
+		# Range: 1 ~ 1000000
+		rarity = 240
+		# Default: 1
+		# Range: 1 ~ 64
+		minGroupSize = 1
+		#Maximum pack size (also limited by maxNearby). If lower than minGroupSize, minGroupSize is used.
+		# Default: 1
+		# Range: 1 ~ 64
+		maxGroupSize = 1
+		#Inclusive minimum spawn height. An inverted height range prevents spawning.
+		# Default: -64
+		# Range: -2048 ~ 2048
+		minY = -64
+		# Default: 320
+		# Range: -2048 ~ 2048
+		maxY = 320
+		#Inclusive raw brightness range (block light and sky light, 0-15). Inverted range prevents spawning.
+		# Default: 0
+		# Range: 0 ~ 15
+		minLight = 0
+		# Default: 15
+		# Range: 0 ~ 15
+		maxLight = 15
+		#Require an unobstructed view of the sky (surface spawns).
+		requiresSky = true
+		#Allowed time of day: ANY, DAY, NIGHT. DAY/NIGHT use the level's daylight state.
+		#Allowed Values: ANY, DAY, NIGHT
+		time = "NIGHT"
+		#Maximum living bosses of this type in the nearby radius, including manually spawned ones. 0 disables the local cap.
+		# Default: 1
+		# Range: 0 ~ 10000
+		maxNearby = 1
+		#Radius in blocks of the local population check (a box around the spawn position; loaded entities only).
+		# Default: 128.0
+		# Range: 1.0 ~ 1024.0
+		nearbyRadius = 128.0
+		#Keep naturally spawned bosses from despawning when players leave. Manually spawned bosses remain persistent.
+		persistent = false

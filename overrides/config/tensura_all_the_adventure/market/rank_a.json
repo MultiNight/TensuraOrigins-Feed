@@ -1,0 +1,9 @@
+{
+  "offers": [
+    {"id":"netherite_ingot","item":"minecraft:netherite_ingot","minimum_quantity":1,"maximum_quantity":2,"unit_price":3,"currency":"gold","weight":100,"purchase_limit":1},
+    {"id":"random_elemental_core","items":["tensura:element_core_empty","tensura:element_core_space","tensura:element_core_fire","tensura:element_core_water","tensura:element_core_wind","tensura:element_core_earth"],"minimum_quantity":1,"maximum_quantity":1,"unit_price":15,"currency":"gold","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"warp_core","item":"tensura:warp_core","minimum_quantity":1,"maximum_quantity":1,"unit_price":12,"currency":"gold","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"pure_magisteel_ingot","item":"tensura:pure_magisteel_ingot","minimum_quantity":1,"maximum_quantity":3,"unit_price":5,"currency":"gold","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"marionette_heart","item":"tensura:marionette_heart","minimum_quantity":1,"maximum_quantity":1,"unit_price":7,"currency":"gold","weight":100,"purchase_limit":1,"required_mods":["tensura"]}
+  ]
+}

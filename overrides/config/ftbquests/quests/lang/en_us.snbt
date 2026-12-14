@@ -1,0 +1,1784 @@
+{
+	chapter.00083A6BF3C85AE6.title: "Beastfolk"
+	chapter.012ADBC3287EF451.title: "Storage"
+	chapter.0258645033A8996C.title: "Sproutlings"
+	chapter.033826F6BF8D63AF.title: "Lesser elementals"
+	chapter.0491331602ECD0B7.title: "Vampires"
+	chapter.05A898182EDB3302.title: "Backpacks (Sophisticated Backpacks)"
+	chapter.05C56E51EEFFD145.title: "Summoning contracts"
+	chapter.05ECEBC53DBDB508.title: "Wights"
+	chapter.070BE78E82BBE331.title: "Survival"
+	chapter.0A348BDFE0D2DF65.title: "Build Your Own Village"
+	chapter.0B08C3FF48266A21.title: "Spirit beings"
+	chapter.0C8237C2BEC3A252.title: "Harpies and birdfolk"
+	chapter.0CCC32124BD8AB01.title: "Mystic foxes"
+	chapter.0E0F93DDA9B9257C.title: "Bandit camps and the guild"
+	chapter.0EA09EF85507AC9B.title: "Ogres"
+	chapter.0F2A7E8FBCA3D77B.title: "Wyverns"
+	chapter.0FEDA95779A1326A.title: "Create engineering"
+	chapter.10D7A63EF7AABD5C.title: "The world"
+	chapter.136BF0168682BD6D.title: "Skill books"
+	chapter.15D6B6F0B5688B69.title: "Naming and summoning"
+	chapter.166146265DFFE8B6.title: "Powers"
+	chapter.17E100D2A2A325DE.title: "Lizardmen and dragon-blooded"
+	chapter.18D5EF783CFEE0E3.title: "Welcome"
+	chapter.19F41573AC9703BF.title: "Dragonoids"
+	chapter.19FDD0F9DD776156.title: "Serpents and wyrms"
+	chapter.1A3AEF518BFBA7A0.title: "Skill mastery"
+	chapter.1A64CB0FA364A55F.title: "Evolution: demon lord"
+	chapter.1C07575C47E25ABC.title: "Technology and magic"
+	chapter.1C636F4162FDF89D.title: "Summoning and naming"
+	chapter.1CEE1BA61EFBEDE8.title: "Direwolves"
+	chapter.1D0171C6217D3878.title: "Aberrations"
+	chapter.1D9939110D35ACA3.title: "Humans"
+	chapter.1F320F73FAEDBB12.title: "Dimensions and travel"
+	chapter.1FDEE60C1B9AB0EF.title: "Tensura addons"
+	chapter.20C0F1A935DE421B.title: "Orcs"
+	chapter.21990CAAFEA8CBBF.title: "Wolf lines"
+	chapter.25B22E2B578972C8.title: "Arachnids"
+	chapter.264B87B19E9A076F.title: "Trade"
+	chapter.281BB12BDE17E0D0.title: "Oni line"
+	chapter.2A31ABE5913D9EE4.title: "Great Sage"
+	chapter.2B3B77185C80EC4A.title: "Reincarnation"
+	chapter.2BFD79DE32755BEA.title: "Ghouls"
+	chapter.346403C8F6212EF6.title: "Attuned wyrms"
+	chapter.35AC4827773C2207.title: "Predator"
+	chapter.35DD6CAB350026D3.title: "Daemons"
+	chapter.374E51FC1EB7D8E9.title: "Claims and protection"
+	chapter.37A30B55F0B7BF02.title: "Raphael"
+	chapter.380C8B4AE1D7A4DE.title: "World development"
+	chapter.3840F060A096D82E.title: "Tengu"
+	chapter.39225ABA62070974.title: "Settling a colony"
+	chapter.396BAA37EDAC5609.title: "Community"
+	chapter.3AC640D054114023.title: "Lesser angels"
+	chapter.3FC2A0916A9DDCA9.title: "Civilization"
+	chapter.40BF4E4B72FB3FD8.title: "Player labyrinths"
+	chapter.40E7948CE06EC991.title: "Labyrinths"
+	chapter.426A46D88AA15018.title: "Lesser mystic foxes"
+	chapter.43B0C5F10E20C082.title: "Diplomacy"
+	chapter.457E5F34988E3338.title: "Plunder and absorption"
+	chapter.4C8D962CA038E9B3.title: "NPC families"
+	chapter.4CF8F0F450F30113.title: "Ciel"
+	chapter.5490C92B6AF3349C.title: "Primordial demons"
+	chapter.54E994B0EA2AA202.title: "Tensura basics"
+	chapter.55B1D2ED8085B013.title: "Raphael"
+	chapter.55C9BE41AA14D551.title: "Elementals"
+	chapter.55F9E384B7334FA4.title: "Evolution: Ciel"
+	chapter.585571520E850F36.title: "Restricted humans"
+	chapter.5AF78E2E2382BC47.title: "Dragons"
+	chapter.5BD181D33E7C630B.title: "Giants"
+	chapter.5E5EE4C6D3BA0E60.title: "Merfolk"
+	chapter.5F04E99AC8C313D0.title: "Kingdoms"
+	chapter.6081A61A2C5D77AE.title: "Phantoms"
+	chapter.613C037379FD3862.title: "Evolution: true hero"
+	chapter.62C566C1DB22B98E.title: "GraveStone"
+	chapter.63EF180325165F8B.title: "Economy and trade"
+	chapter.65955D4C63D172AC.title: "True dragons"
+	chapter.65CC3E78A64EB6C8.title: "Origin and fallen"
+	chapter.66CF89E11511199D.title: "Slime line"
+	chapter.66D125519719BAB3.title: "Evolutions"
+	chapter.6AD7BB4BE95DE36D.title: "Ramiris' dungeon"
+	chapter.6D4CC4EE5918594C.title: "Dwarves"
+	chapter.6F3B93599B3A3C6F.title: "Boarfolk"
+	chapter.702863DAAE9600CB.title: "Building kingdoms"
+	chapter.71E3A572D98349BB.title: "Angels"
+	chapter.721C85DB8490DE61.title: "Golems"
+	chapter.74EDE3D6A0B2035B.title: "Goblins"
+	chapter.756502DA79699AA2.title: "The demon lord"
+	chapter.757850CD39DB9311.title: "Elves"
+	chapter.762B128C605C12A3.title: "Insect lines"
+	chapter.789708A4D1F60EFC.title: "Undead"
+	chapter.790C356C98B8B678.title: "Lesser wyverns"
+	chapter.79107CCC45553081.title: "Dolls"
+	chapter.7A899E33169A5383.title: "Clay golems"
+	chapter.7A8F711D3F5A2E8C.title: "Soul insects"
+	chapter.7CA1757B9D5D1CCC.title: "Chimerans"
+	chapter.7E15E9994BEBA5EF.title: "Lizardmen"
+	quest.0005A19BAD7C234F.title: "Forms of the line"
+	quest.004C6C8D734E51FF.title: "Mastering the demon lord seed"
+	quest.0052778A99DDBD2B.title: "Discovery: Mystical Blue Fang"
+	quest.00566D3E1B6C5932.title: "Discovery: Frost Wolf"
+	quest.0063C1F3EFE325AC.title: "Forms of the line"
+	quest.00686D502FB37DE8.title: "Discovery: Merfolk"
+	quest.00CFF7BF52A93428.title: "Discovery: Clay Golem"
+	quest.00DAA175367F8FB2.title: "Discovery: Seraph Of Origin"
+	quest.00EB03BF60C336BB.title: "Building the first storage"
+	quest.00F0538D1D865991.title: "Discovery: Enlightened Merfolk"
+	quest.01270EA9DA1AE937.title: "Supply materials"
+	quest.01F32580A1E1951D.title: "Discovery: Vampire Lord"
+	quest.01FA14E9708F6E07.title: "Discovery: Ghoul"
+	quest.02183C91CC257EAA.title: "University research"
+	quest.021B6BBA424565B7.title: "Discovery: Adaptive Chimeran"
+	quest.0235E1AE03D1A4A0.title: "Mastering absorption"
+	quest.0257F44B1D2FB4D4.title: "War"
+	quest.0267312E4D82FCBB.title: "Discovery: Predator Chimera"
+	quest.026FD613CE4487B6.title: "Traits"
+	quest.02D182EF70C39528.title: "Discovery: Greater Elemental"
+	quest.02DC9C9D0E19C62F.title: "Not undead"
+	quest.030C9423C2D3C637.title: "Forms of the line"
+	quest.0364D5B720A0C3FC.title: "Your line"
+	quest.0394BBD5012D5F92.title: "Discovery: Titan"
+	quest.03FBD03AC4D1AB06.title: "Acquiring the Raphael skill"
+	quest.03FD160507271E50.title: "Discovery: Origin Arch Angel"
+	quest.041209AF68EB4D2C.title: "Facing the floor guardians"
+	quest.04339BF837373F52.title: "Uniting the wyvern line"
+	quest.043CD3011700EBBD.title: "Your line"
+	quest.043D7A0336EAEFDE.title: "Discovery: Mystic Angel"
+	quest.04609A99B2928377.title: "Discovery: Attuned Wyrm"
+	quest.04B5B76D4FE69888.title: "Brewing addon potions"
+	quest.052757CB753491F3.title: "Discovery: Insect"
+	quest.05F9C7E845761819.title: "Understanding plunder"
+	quest.06617F6BD945BF98.title: "Completing the golem line"
+	quest.069578AA97641094.title: "Discovery: True Dragonoid"
+	quest.06BB1C1724FA41B4.title: "Your line"
+	quest.06CDF3988AF0E380.title: "Your line"
+	quest.06D707FB80116CEE.title: "Discovery: Purple Fang"
+	quest.06ED3D8767ACFB8B.title: "Discovery: Mystic Dragon"
+	quest.06F234E53C86B0D2.title: "Discovery: Lesser Angel"
+	quest.0720E656EEDC0B6C.title: "Mastery"
+	quest.07470C01B2024D5C.title: "Discovery: Arch Angel"
+	quest.07A113D29AB5D496.title: "Acquiring the Ciel skill"
+	quest.07A670E5BB18965B.title: "Discovery: Elemental Lord"
+	quest.07A768EA6B75954E.title: "Forms of the line"
+	quest.07C60F485BD60BB8.title: "Forms of the line"
+	quest.07EDA0CD800AEF43.title: "Traits"
+	quest.089AA7CD8B3F9A18.title: "Discovery: Black Fang"
+	quest.08B30F1DC1336ED8.title: "Discovery: Ancient Nature Spirit"
+	quest.08D1F2F0AF5BA3E6.title: "Discovery: Sky Dragon"
+	quest.091A4363E980D68B.title: "Your line"
+	quest.093C2310D0C02E57.title: "Discovery: Blood Dragon"
+	quest.098D4900B6EAF61F.title: "Making a pact with a primordial demon"
+	quest.09D82A0109114B02.title: "Discovery: True Dragon"
+	quest.09FD078B7834244D.title: "Taking the first evolution"
+	quest.0A05832E178B5CBA.title: "Traits"
+	quest.0A10A3ABAB69339D.title: "Discovery: Divine Purple Centipede"
+	quest.0A51783C2752FCC4.title: "Ascension"
+	quest.0A88B50C6C7A6D3E.title: "Discovery: Spirit Boar"
+	quest.0A98B273B2DAB8A0.title: "Introduction to ghouls"
+	quest.0AD6CDEE597ED891.title: "Discovery: Wind Soul Insect"
+	quest.0AEA1E18AC5872EB.title: "Deploying the supply camp"
+	quest.0B328F210812CCAB.title: "Discovery"
+	quest.0B5C33F34C84314D.title: "Discovery: Mystical Black Fang"
+	quest.0B61552CF4F68B4F.title: "Raphael"
+	quest.0B9E59194FD6EF9C.title: "Discovery: Fallen"
+	quest.0BCEBB7AC4870870.title: "Discovery: Ascended"
+	quest.0BD43A58B55452A3.title: "Discovery: Green Fang"
+	quest.0C2B57510237F45B.title: "Sustaining the demon lord"
+	quest.0C631D9E1607C6CF.title: "Discovery: Orc"
+	quest.0CAFD5F1841D3676.title: "Discovery: Divine Elf"
+	quest.0CDB6A52795EE4E3.title: "Discovery: Remnant"
+	quest.0D0FE6AE1796ADDB.title: "Governing your kingdom"
+	quest.0D365539D6CB9E3E.title: "Traits"
+	quest.0D744BBC30A2DBDA.title: "Discovery: Attuned Wyrm"
+	quest.0D9E025C5A1215F2.title: "Discovery: Antumbra Spirit Wolf"
+	quest.0DD7382FC678F807.title: "Discovery: Divine Yellow Centipede"
+	quest.0DF74C3D75955E8F.title: "Death and rebirth"
+	quest.0E104FADA4EAB646.title: "Renewing your contracts"
+	quest.0E15360E580F498C.title: "Discovery: Reaper Aberration"
+	quest.0E17D5B139FD4097.title: "Discovery: Dragon Beast"
+	quest.0E28F3DA63B46FCD.title: "Discovery: Blue Centipede Savant"
+	quest.0E714E558D193C51.title: "Your line"
+	quest.0EB1B88A065DA2EE.title: "Discovery: Demon Slime"
+	quest.0ED7FC6AE7F2AFD1.title: "Traits"
+	quest.0EE01CED278ECD2D.title: "Obtaining the demon lord seed"
+	quest.0F0CAD1D6C50841F.title: "Discovery: Direwolf"
+	quest.0F17E33D052B587A.title: "Discovery: Mystic Oni"
+	quest.0F1CA20DF74ADF6E.title: "Discovery: Fallen Cherub Of Origin"
+	quest.0F315770D707FAD9.title: "Your line"
+	quest.0F32872A9476E28D.title: "Discovery: Violence Deity"
+	quest.0F5C32E6C5BE9C1D.title: "Completing the rebirth"
+	quest.0F6AE0FA36CAAE74.title: "Reaching the dungeon's first gate"
+	quest.0FCD9AD38A3CDD99.title: "Discovery: Divine Majin Elemental"
+	quest.0FD84153463651C9.title: "Discovery: Divine Bird"
+	quest.100932D3325BE184.title: "Upgrading the backpack"
+	quest.101448F3ACDBC109.title: "Exploring the landscape"
+	quest.1030BC2B77E6315B.title: "Discovery: Divine Queen Wasp"
+	quest.104CDCBBEF3942DA.title: "Discovery: Angel Dragon"
+	quest.105835264275D910.title: "Summoning a named creature"
+	quest.10871288E27D8C32.title: "Discovery"
+	quest.10A12B93E2980D65.title: "Get the Town Hall"
+	quest.10BC9ACE041C5621.title: "Forms of the line"
+	quest.10CCB5AE34783EC0.title: "Discovery: Greater Doll"
+	quest.111C28A2009188AD.title: "Completing the true hero path"
+	quest.11264FD62EC87C44.title: "Discovery: Volcanic Spirit Wolf"
+	quest.119895A12CFBD315.title: "Discovery: Mystical Light Fang"
+	quest.119FC9227D1D9AEE.title: "Discovery: Divine Beast"
+	quest.11EE20742CD6F423.title: "Traits"
+	quest.124EB051957D2C04.title: "Discovery: §9Ninehead"
+	quest.1283C17290CDF43F.title: "Discovery: Dwarf Saint"
+	quest.130ADA6E91F79263.title: "Discovery: Dragonoid"
+	quest.13488331A841DFCF.title: "Discovery: Rimefang Drake"
+	quest.13AAAC542F6E436C.title: "Deeper study of clay golems"
+	quest.13D93153DD0DCD66.title: "Introduction to lesser elementals"
+	quest.13F471B16306D833.title: "Discovery: Cherub Of Origin"
+	quest.14433385501C347E.title: "Crafting your first backpack"
+	quest.1471B01E5505E2FC.title: "Introduction to orcs"
+	quest.149629B32E2C8EA6.title: "Discovery: Aspect Dragon"
+	quest.14B6EC922CF78BF0.title: "Discovery: Lesser Mystic Fox"
+	quest.14EA0B532C4E46AF.title: "Expanding the kingdom"
+	quest.14F6B0B08879CB1C.title: "Trading in bulk"
+	quest.150D988CD0C769D2.title: "Discovery: Restricted Human"
+	quest.150FB2B00917C9E0.title: "Discovery: Dragonewt"
+	quest.152FE8E385460481.title: "Your line"
+	quest.15558CF2DFC5FB10.title: "Your line"
+	quest.1568842F8EAFC8DC.title: "Discovery: Bound Enlightenment"
+	quest.157157991C1B2DE9.title: "Raising a family"
+	quest.1577A221497A6668.title: "Raising a kingdom town hall"
+	quest.1625155CAA02A515.title: "Introduction to attuned wyrms"
+	quest.16A6FE152850F063.title: "Discovery: Elf"
+	quest.16ECF1DCC4FA2671.title: "Discovery: Eternal Colossus"
+	quest.17214E7823283490.title: "Discovery"
+	quest.175855B2C0606625.title: "Claiming the first floor reward"
+	quest.176137F4EE44458B.title: "Discovery: Primordial Chimera"
+	quest.17693139FD2ECC5C.title: "Discovery: Devil Doll"
+	quest.17764E02701D00B9.title: "Deeper study of ogres"
+	quest.1785367D491D992D.title: "Discovery: Fallen Of Origin"
+	quest.178ADEC3D25A8488.title: "Monsters and resources"
+	quest.17D613C40A14F80B.title: "Paths and warp"
+	quest.17DED37B3C7E74CE.title: "Discovery: Whole"
+	quest.17F55CDAD3C0D39E.title: "Taming with bones"
+	quest.1822B42E33A63976.title: "Discovery: Water Soul Insect"
+	quest.1841BF249649A00F.title: "Discovery: Scorch Dragon"
+	quest.1868535C9531377B.title: "Awakening Ciel"
+	quest.188D02E96D1165AC.title: "Traits"
+	quest.1898C3B48A59B9BC.title: "Discovery: Divine Fish"
+	quest.1917DC8FC535F797.title: "Discovery: Divine Hardshell Ant"
+	quest.1986B2AA1EC5D6A8.title: "Your line"
+	quest.19CD955DF8B10574.title: "Discovery: Ice Dragon"
+	quest.19CF410CC1225629.title: "Discovery: True Dragonewt"
+	quest.1A04C179E0817C95.title: "Forms of the line"
+	quest.1A0C4F40866786B2.title: "Awakening the demon lord"
+	quest.1A43AAFEECA1CC77.title: "Raubtier"
+	quest.1A7C93F994F5E4DE.title: "Discovery: §dLesser §5Mystic Fox"
+	quest.1AF8AC22B1EFCD81.title: "Developing the land"
+	quest.1B142755F0C73F98.title: "Discovery: Poison Soul Insect"
+	quest.1B176EF99DA7D99C.title: "Discovery: Frost Dragon"
+	quest.1B5C9EF003D8BA2E.title: "Setting up the cook's hut"
+	quest.1BD16090F0774771.title: "Reincarnation"
+	quest.1C2A96FBCC24CF00.title: "Ascension"
+	quest.1C3E5FD2C4C04944.title: "Discovery: Eclipse Broodmother"
+	quest.1C78BBD04C29B635.title: "Reaching floor ten"
+	quest.1C7C7A574397B5C0.title: "Discovery: Dwarf"
+	quest.1C9A1DFCD6240DF9.title: "Discovery: Attuned Wyrm"
+	quest.1CDF3BA4D9F9425A.title: "Discovery: Mystic Chimeran"
+	quest.1D125AF749833D61.title: "Discovery: Divine Excelsius"
+	quest.1D1A7FDA0077B730.title: "Deeper study of lizardmen"
+	quest.1D78F09A4C8B8CF6.title: "Earning your first coins"
+	quest.1DAFE313C6B47AA6.title: "Discovery: Fallen Dragon"
+	quest.1E5369DABD6C4D0A.title: "Placing the town hall"
+	quest.1E5950FE42294BED.title: "Discovery: Iron Colossus"
+	quest.1EC53BE9CCD47C9C.title: "Discovery: Phantom"
+	quest.1ED621B6FD03DD84.title: "Ascension"
+	quest.1F402011D5AE73A1.title: "Discovery: Spatial Soul Insect"
+	quest.1F9AB41291183025.title: "Deeper study of ghouls"
+	quest.1FC037EC95D919F3.title: "Choosing a race"
+	quest.1FF2431BB11612EB.title: "Discovery: Fallen Origin Arch Angel"
+	quest.200038FB4AC8FC24.title: "Forms of the line"
+	quest.201E6FD60EEB1008.title: "Discovery: Beastfolk"
+	quest.2020F6CB8848D18C.title: "Traits"
+	quest.202D620E882D18BA.title: "Gathering supply camp materials"
+	quest.20BEE193226CAA74.title: "Discovery: Queen Wasp Insectar"
+	quest.20ED6E26DD836156.title: "Subordinates"
+	quest.20FCA15264D4A454.title: "Discovery: Harpy Queen"
+	quest.21159FAB9F426389.title: "Discovery: Abyss Chimera"
+	quest.21328E94B2D085A6.title: "Discovery: Soul Chimera"
+	quest.21AC8A8973487061.title: "Discovery: Nivalis Frost Wolf"
+	quest.21BB8B618C64C532.title: "Discovery: Spirit Oni"
+	quest.21DF53717ECB8BAA.title: "Lighting the first flame"
+	quest.2224EAC11604762F.title: "Discovery: Silk Sovereign"
+	quest.222AA5FC65737AEE.title: "Discovery: Army Wasp"
+	quest.223A951B6BD5FCEF.title: "Discovery: Greater Pyre Wyrm"
+	quest.2290F29E570E2A03.title: "Traits"
+	quest.22DB2BDEE210E445.title: "Backpacks"
+	quest.230FB830DCF6572B.title: "Forms of the line"
+	quest.232688DB6034E8BE.title: "Riding the trade cart"
+	quest.236617D15D41A983.title: "Discovery: Spirit Beast"
+	quest.23E8E323E0128BCA.title: "Discovery: Chaos Metalloid"
+	quest.23ED2AEB4F65A2B9.title: "Discovery: Restricted Saint"
+	quest.241DF17D930F052F.title: "Forms of the line"
+	quest.24CFED4C2C73163A.title: "Finding new kingdom sites"
+	quest.24D2A13556473D5B.title: "Discovery: Purple Fang"
+	quest.24D4E9934B9FE17A.title: "Discovery: Blazing Scorch Wolf"
+	quest.250648FA3193A5D6.title: "Landscape"
+	quest.2539718BFED4DEE8.title: "Discovery: Dragon Fish"
+	quest.25B58557DE60FA4C.title: "Discovery: Divine Oni"
+	quest.25F82194E2E02DCC.title: "Discovery: Siege Chimera"
+	quest.261C76E3E66ED783.title: "Discovery: Treant"
+	quest.264B7EEA3AB34DFB.title: "Discovery: Divine Lixivant Mantis"
+	quest.26A65366BEDFE23D.title: "Building family ties"
+	quest.270C058AAD5689E7.title: "Ciel"
+	quest.270DF1810A1F5B74.title: "Discovery: Sundeity Loong"
+	quest.2739EAD28F5ADFE7.title: "Discovery: Adamant Chimera"
+	quest.2769D43BBBC24CDB.title: "Discovery: Chimeran"
+	quest.27752112DC53B37B.title: "Discovery: Lesser Pyre Wyrm"
+	quest.27DDC380742AC2DB.title: "Discovery: Fallen Dragon"
+	quest.27FF34616B3890E9.title: "Discovery: Fallen Seraph Of Origin"
+	quest.27FFA0C2AD9A6563.title: "Ascension"
+	quest.28201B56D3FA9B1A.title: "Discovery: Greater Angel"
+	quest.282A7472E10C6D23.title: "Forms of the line"
+	quest.282CCC5D4DED8D50.title: "Weiser Mann"
+	quest.286966EBEC5582F0.title: "Discovery: Calamity Chimera"
+	quest.28CBB4D22E2A81C9.title: "Discovery: Lesser Pyre Wyrm"
+	quest.28CF1C43B1BD9D98.title: "Discovery: Revenant"
+	quest.2923DE073056E6F6.title: "The handbook"
+	quest.295C2205C5564607.title: "Discovery: Cherub"
+	quest.29CC2A44F00C3058.title: "Traits"
+	quest.29D40A172311BDA3.title: "Discovery: Leviathan Chimera"
+	quest.29E3C40477C3AEDC.title: "Discovery: God Slime"
+	quest.2A04A07EABD2893F.title: "Summons"
+	quest.2A7C301DDA163DE2.title: "Discovery: Primordial Devil Lord"
+	quest.2AA45490A9E7E5FE.title: "Traits"
+	quest.2AED8B9A57A05BC3.title: "Discovery: Molten Spirit Wolf"
+	quest.2B241498B99C4CFD.title: "Discovery: Light Fang"
+	quest.2B2C0DFC38DEA5AD.title: "Your line"
+	quest.2B2D8F47513CC884.title: "Chimeran origins"
+	quest.2B8744DA5569EB04.title: "Traits"
+	quest.2B9BAE848F00508B.title: "Discovery: Divine Singularity Scorpion"
+	quest.2BA845BD9487895A.title: "Discovery: Tempest Leviathan"
+	quest.2BDD8891EF2A7D54.title: "Discovery: Divine Dragon"
+	quest.2BF16F3BA53437B2.title: "Your line"
+	quest.2BF7C553FF2DEC50.title: "Forms of the line"
+	quest.2C0A4ADEDA9E3C7A.title: "Traits"
+	quest.2C0FEF8C8B4F8E50.title: "Discovery: Forgotten"
+	quest.2C2969D427F30581.title: "Discovery: Storm Spirit Wolf"
+	quest.2C48201B9EBE6A62.title: "Discovery: Orc Disaster"
+	quest.2C6BABFA947335E2.title: "Discovery: Dragon Boar"
+	quest.2CFB8D249A275042.title: "Discovery: Divine Skeleton"
+	quest.2D3FD7DA3A349ADB.title: "Deeper study of orcs"
+	quest.2D58159FBCCF2508.title: "Discovery: Lesser Wyvern"
+	quest.2D59F580BA3BAACE.title: "Storage controller"
+	quest.2D6DFBE65555B874.title: "Arming against bandits"
+	quest.2D93417098C967B3.title: "Discovery: Divine Human"
+	quest.2DADBA207B8F2B13.title: "Train subordinates"
+	quest.2DDFD18388CDED26.title: "Your line"
+	quest.2E89659C55AABC90.title: "Fulfilling a contract"
+	quest.2F008012FEA25DD4.title: "Discovery: Mystical Darkness Fang"
+	quest.2F36016C9F14C986.title: "Setting up kingdom trade"
+	quest.2F8A71CBD4256A96.title: "Discovery: Ancient Giant"
+	quest.2FB8B305741ADD01.title: "Discovery: Mystical Green Fang"
+	quest.2FD6FFB56C24E319.title: "Establishing kingdom ties"
+	quest.2FDF5EC674CBE7B4.title: "Forms of the line"
+	quest.2FF2922649BEFA91.title: "Discovery: Giant"
+	quest.2FF900903FCC5693.title: "Hatching the true hero"
+	quest.306304991A86AAB0.title: "Discovery: Ether Chimera"
+	quest.307BEEC09F81EB62.title: "Wyvern nesting grounds"
+	quest.308BB6546944DDB0.title: "Your line"
+	quest.3108F9EDC93ACA68.title: "Preparing for Ciel"
+	quest.317FAD6BAA7726BD.title: "Introduction to clay golems"
+	quest.319811731A536963.title: "Learning Raphael"
+	quest.31E4F44765FCEA64.title: "Discovery: Angel Dragon"
+	quest.32B27895693E5BAE.title: "Discovery: Plague Chimera"
+	quest.32C16F37CB10B8CC.title: "Bandit camps"
+	quest.32DF7037E9D94386.title: "First steps"
+	quest.331FAA18D4641AFC.title: "Discovery: Arch Daemon"
+	quest.335759712B6584E8.title: "Discovery: Divine Fox"
+	quest.33667FC8AFBA5819.title: "Mining the first resources"
+	quest.33CF41F46B381CB9.title: "Reading about naming"
+	quest.33D42DAB4E5B67A2.title: "Locating structures and nests"
+	quest.3407C523A900B941.title: "Discovery: Origin Arch Angel"
+	quest.342BC8E2D2D4AFB6.title: "Recruiting citizens"
+	quest.34E4E6FCDAC6C139.title: "Discovery: Yellow Centipede Savant"
+	quest.34F01C6482C2134F.title: "Finding a dragon egg"
+	quest.3529395ADFC98739.title: "Finding the first landmarks"
+	quest.353B3D33A6025938.title: "Introduction to direwolves"
+	quest.357707B0F08C4F01.title: "Discovery: Dragon Bird"
+	quest.35BA201A7CE0DA3B.title: "Discovery: Army Wasp Savant"
+	quest.35BE47A535A559F2.title: "Structures and nests"
+	quest.35ED140C0B321996.title: "Meeting the first family"
+	quest.361EA075C34C9D33.title: "Discovery: Mystical Black Fang"
+	quest.3643EB1BF93A2B81.title: "Discovery: Chaos Doll"
+	quest.365E95EE59C0613A.title: "Building community bonds"
+	quest.36B0889E6419DF6C.title: "Deeper study of attuned wyrms"
+	quest.36B2F070F07E70DE.title: "Stocking the emerald reserve"
+	quest.36D050C114E1E3BA.title: "Discovery: Stag Beetle Savant"
+	quest.36D9AA2EDAF4340D.title: "Hunting monsters and gathering resources"
+	quest.37ACA08C67462943.title: "Discovery: Sproutling"
+	quest.37D8488C82439C6E.title: "Discovery: Paralysis Soul Insect"
+	quest.37FB39BFCC8F4693.title: "Founding the first settlement"
+	quest.3818F6B13E254194.title: "Discovery: Dragon Giant"
+	quest.38B50C9ECAD80B09.title: "Discovery: Metal Slime"
+	quest.38E26ADC18A3D2ED.title: "Discovery: Amped Guitar Wolf"
+	quest.3907A865183A9D0C.title: "Discovery: Arachne"
+	quest.3918D596E4232FAC.title: "Deeper study of goblins"
+	quest.3947327693A506F4.title: "Discovery: Corrosion Soul Insect"
+	quest.3960A5D7FBDBDD82.title: "Introduction to lizardmen"
+	quest.3A4B420FA9FA3961.title: "Reading the addon guide"
+	quest.3A818F2ACD51E36D.title: "Upgrades"
+	quest.3A9C7E1B5D2F4086.title: "Home and back"
+	quest.3ABC13574D9E0040.title: "Ascension"
+	quest.3AED333282D04BFE.title: "Discovery: Elf Saint"
+	quest.3B1EFE973170BB8B.title: "Discovery: Scorchtail Salamander"
+	quest.3B4547487E32940E.title: "Deeper study of lesser angels"
+	quest.3B591C6EC1949B8B.title: "Discovery: Ogre"
+	quest.3B5C7A7085A78A8D.title: "Ascension"
+	quest.3BCCF86E11B942AF.title: "Discovery: Celestial Dragon"
+	quest.3C7D4848F776EE38.title: "Discovery: Orc Lord"
+	quest.3CD4195AC9801551.title: "HUD, menu and vanities"
+	quest.3CDCCB242F9D8F60.title: "Discovery: Planet Spirit Wolf"
+	quest.3D23813951474149.title: "Deeper study of lesser elementals"
+	quest.3D7E0888EA767D79.title: "Discovery: Regenerator Chimera"
+	quest.3D8B0F273E419949.title: "Discovery: Apex Chimera"
+	quest.3DA1D8290745241A.title: "Administration"
+	quest.3DB312D68D884529.title: "Discovery: Wight King"
+	quest.3E25CAE997D4DC71.title: "Discovery: Death Oni"
+	quest.3E3BEC146CE15198.title: "Growing leaves"
+	quest.3E5D9EC0A530D579.title: "Discovery: Adamant Colossus"
+	quest.3F1D84876B080C4D.title: "Forms of the line"
+	quest.3F34BE70BB7C5DE9.title: "Discovery: Devil Lord"
+	quest.3F98D9C84A147507.title: "Discovery: Grand Automaton"
+	quest.3FC063DE1ACBED68.title: "Discovery: Gale Spirit Wolf"
+	quest.3FFAC0A64B886F4D.title: "Gathering general building materials"
+	quest.3FFADA55180BC529.title: "Checking evolution requirements"
+	quest.402DF3047D6E2B1B.title: "Joining a community"
+	quest.406401E7B056354D.title: "Ascension"
+	quest.4066649486EC0E86.title: "Ascension"
+	quest.40949235178542E4.title: "Your line"
+	quest.410AB4F8BFE68228.title: "Completing world development"
+	quest.41896F16D075EE2F.title: "Your line"
+	quest.418A7686D1FB4914.title: "Discovery: Lesser Wyvern"
+	quest.41F43BF9A6BBC26E.title: "Mapping the dungeon"
+	quest.421160E776E250DB.title: "Forms of the line"
+	quest.4216495E9446D200.title: "Discovery: Enflamed Aberration"
+	quest.4222D439922AA757.title: "Discovery: Elder Dragon"
+	quest.4230DD582314A0D2.title: "Death note"
+	quest.4249F716CD050CEC.title: "Forms of the line"
+	quest.426616D9EE9329CB.title: "Discovery: Spirit Skeleton"
+	quest.430864485975B9E3.title: "Ascension"
+	quest.4314E1FBF437952C.title: "Discovery: Fallen Cherub"
+	quest.43199255F8965E1D.title: "Naming"
+	quest.432AF6F69D8A917D.title: "Traits"
+	quest.432BB0DF0628A546.title: "Discovery: Fallen Seraph Of Origin"
+	quest.43599F395D73EEEA.title: "Completing the town hall"
+	quest.437503CA7936948A.title: "Discovery: Pure Dragon"
+	quest.445AAE3648753F88.title: "Ascension"
+	quest.4466D5F7309E2C04.title: "Collecting the first skill book"
+	quest.44966C18686E3C2D.title: "Discovery: Drone Beetle Insectar"
+	quest.45098D8A187675AF.title: "Discovery: Star King Dragon"
+	quest.452CE465512A4FD7.title: "Traits"
+	quest.4579B7B789F3A750.title: "Traits"
+	quest.459BC07E5BE1CAAC.title: "Discovery: Human"
+	quest.45C9343A14DA6093.title: "Introduction to goblins"
+	quest.45DF2F0A636F9752.title: "Guild and adventure"
+	quest.45FBCAB109AFADF1.title: "Discovery: Death Dragon"
+	quest.4637A4F02AAC09B4.title: "Building your first labyrinth"
+	quest.46BD261BC7B4D1F9.title: "Discovery: Magic Spirit Wolf"
+	quest.46F26FE311E09DE6.title: "Discovery: Divine Stag Beetle"
+	quest.4704032AFEC3EB8B.title: "Discovery: Elemental Dragon"
+	quest.473CEF8994D73D43.title: "Reaching full mastery"
+	quest.477D31F0A429109A.title: "Discovery: Steel Soul Insect"
+	quest.477F94B15C365216.title: "Discovery: Divine Giant"
+	quest.47BDE347FFEBABC2.title: "Discovery: Drone Beetle Savant"
+	quest.4809EE5A4CF77549.title: "Ascension"
+	quest.48C0FC3D4B02FA74.title: "Discovery: Primordial Arch Daemon"
+	quest.48E7E2831DBD0984.title: "Ascension"
+	quest.493BD9C28BEE6330.title: "Clearing your labyrinth"
+	quest.4955A5CF8CE88744.title: "Ascension"
+	quest.4957D906869D4BB7.title: "Discovery: Arch Fallen Of Origin"
+	quest.497B03B863E0D272.title: "Ascension"
+	quest.49C585CF1586F9E1.title: "Traits"
+	quest.49E89BA8073E9F87.title: "Ascension"
+	quest.49EDC1E0A2B70569.title: "Securing the camp boundary"
+	quest.4A086BD7EB0F8198.title: "Obtaining the true hero egg"
+	quest.4A1767DD060A5FBA.title: "Forms of the line"
+	quest.4A627443FD18895B.title: "Forms of the line"
+	quest.4A9BCD66EAC94A19.title: "Discovery: Direwolf"
+	quest.4AE4F578E49176E0.title: "Discovery: Cherub Of Origin"
+	quest.4AF5ED302AFCBB17.title: "Discovery: Blue Fang"
+	quest.4B0DECDD0DBDEC34.title: "Discovery: Divine Preying Mantis"
+	quest.4B1DD06B56E53CD7.title: "Discovery: Fallen Cherub Of Origin"
+	quest.4B23185ED721406F.title: "Discovery: Astral Chimera"
+	quest.4B634F3EBCD1FFD9.title: "Timing the portal return"
+	quest.4B6FF0ECAFDB8244.title: "Completing the Raphael path"
+	quest.4B911E141449198D.title: "Discovery: Venom Chimera"
+	quest.4B9390E4183F3499.title: "Discovery: Living Construct"
+	quest.4B99665B700A7EB3.title: "Signing the first contract"
+	quest.4BBC4F90E0F6A071.title: "Discovery: High Orc"
+	quest.4BD2C2C1C388FFAD.title: "Introduction to lesser wyverns"
+	quest.4BDE6C85D9A96CE6.title: "Discovery: Dragon Oni"
+	quest.4CE041F7DD976517.title: "Discovery: Medium Elemental"
+	quest.4CE53A935C899A78.title: "Introduction to lesser mystic foxes"
+	quest.4D06B0145F9DA743.title: "Discovery"
+	quest.4D2D61E74EAFD595.title: "Discovery: Soul Aberration"
+	quest.4D3B82967770D292.title: "Discovery: Queen Wasp"
+	quest.4D7A03CF610F32AE.title: "Deeper study of wights"
+	quest.4DABF5A152EF4AA8.title: "Discovery: Rimefang Drake"
+	quest.4DAFC10CCC312505.title: "Discovery: Spirit Bird"
+	quest.4DC8E24E637BFA34.title: "Discovery: Primordial Daemon Lord"
+	quest.4DD7B9F0FD153832.title: "Discovery: Flame Dragon"
+	quest.4DFDA539C2DFB932.title: "Deeper study of direwolves"
+	quest.4E2E0061D26B2E99.title: "Discovery: Frostcoil Sea Serpent"
+	quest.4E2F894AAF686146.title: "Introduction to restricted humans"
+	quest.4E3840FEC4FFEE30.title: "Discovery: Greater Daemon"
+	quest.4EC925D7A63365D7.title: "Storing bulk goods"
+	quest.4ECE2B126445647C.title: "Discovery: Insect Dragon"
+	quest.4EE92CBC024F7814.title: "Gathering town hall materials"
+	quest.4F075C1CE817619B.title: "Mastering Ciel"
+	quest.4F1DC5B5C7173770.title: "Discovery: Drone Beetle"
+	quest.4F4F31D66496D620.title: "Discovery: Vampire Overcomer"
+	quest.50AEAE247955C5DC.title: "Walpurgis"
+	quest.50D71785D24D9031.title: "Discovery: Hardshell Ant Savant"
+	quest.50D7D0AFA7482143.title: "Forms of the line"
+	quest.50F564D8E721C1A4.title: "Your line"
+	quest.50FCB8BD3C5BAC80.title: "Discovery: Divine Inferius"
+	quest.512499AA2DCB728A.title: "Discovery: Fallen Lesser Angel"
+	quest.51A54C7BA11D06D4.title: "Gathering camp tools"
+	quest.51A9CA028373E2B3.title: "Discovery: Arcane Chimera"
+	quest.51B227846128BD2D.title: "Magicule poisoning"
+	quest.51B96581DA5D19D7.title: "Building a portal frame"
+	quest.51DFEC1F428A48B5.title: "Discovery: Vampire"
+	quest.520DCC1BCA05E19A.title: "Your line"
+	quest.523F72124F73A01D.title: "Defending the kingdom"
+	quest.526A320B68527B42.title: "Discovery: Army Wasp Insectar"
+	quest.527DD37F1F50DB1B.title: "Discovery: Enlightened Ogre"
+	quest.52816700533C63C4.title: "Discovery: Lightning Dragon"
+	quest.528A304859B01573.title: "Ascension"
+	quest.535F3099D4A30D60.title: "Traits"
+	quest.53AC535B5873D742.title: "Discovery: Divine Drone Beetle"
+	quest.53F4C806B1BAC7BC.title: "Discovery: Merfolk Saint"
+	quest.54080868B2BBA00E.title: "Ascension"
+	quest.54206D078A2DA200.title: "Your line"
+	quest.5448751A48AE7994.title: "Deeper study of phantoms"
+	quest.54602A35FCDB57C8.title: "Discovery: Arachnid"
+	quest.54A860E81E05CF93.title: "Discovery: Greater Wyvern"
+	quest.551E339C564B9B0A.title: "Recovering items"
+	quest.552476021BB8D76A.title: "Discovery: Flame Soul Insect"
+	quest.55727363DB8522F6.title: "Discovery: Brood Sovereign"
+	quest.5585A8DD134E10CF.title: "Discovery: Fire Ant Savant"
+	quest.55AC13369F564EF4.title: "Your line"
+	quest.55B18684664E8840.title: "Protection zones"
+	quest.55F926EA8B70FBB4.title: "Discovery: Mystical Black Fang"
+	quest.562A3901E9102CA4.title: "Deploying a supply camp"
+	quest.562C3A60BFAC7F25.title: "Discovery: Dryad"
+	quest.566C6413077D36CA.title: "Discovery: Goblin"
+	quest.5681FBB037451D4E.title: "Deeper study of restricted humans"
+	quest.569A6E0231078BFC.title: "Deeper study of lesser wyverns"
+	quest.577EF18361AFE2C4.title: "Introduction to phantoms"
+	quest.578D233F0AC80661.title: "Gathering warehouse materials"
+	quest.57ED2F75DA138FAB.title: "Player labyrinths"
+	quest.580B3558F8875379.title: "Meeting the sproutlings"
+	quest.584C24218DB4B8B3.title: "Discovery: Undying Chimera"
+	quest.589E2D0C4AD9F53E.title: "Your line"
+	quest.58F1A252420A5976.title: "Discovery: Orc"
+	quest.595BACB681F3E31B.title: "Ascension"
+	quest.597C560A818C4447.title: "Discovery: Lizardman"
+	quest.5998CB59A4C7DE21.title: "Training and mastery"
+	quest.59C46A09AB2FFCEB.title: "Discovery: Hobgoblin"
+	quest.59DAAAD1CACCD3B9.title: "Ascension"
+	quest.5A03C735625A6483.title: "Discovery: Feral Chimeran"
+	quest.5A2D61FAC55AA2F3.title: "Discovery: Goblin"
+	quest.5A357C68ED5CEEBB.title: "Discovery: Lightning Soul Insect"
+	quest.5A373C977E9341AE.title: "Discovery: Magic Golem"
+	quest.5A4D0A86B82B8192.title: "Traits"
+	quest.5AA87C155D658AD2.title: "Following the mystic fox path"
+	quest.5ABA5F67A92D8E38.title: "Discovery: Fallen Greater Angel"
+	quest.5AF2087D3AA91E37.title: "Discovery: Lizardman"
+	quest.5B3DAD5A1B7A7409.title: "Naming your first creature"
+	quest.5B447A4168B95431.title: "Magicule engineering"
+	quest.5B76CBFD93CBA87B.title: "Introduction to wights"
+	quest.5B92D05F951A5E66.title: "Mastery"
+	quest.5BCD3CE14DF46FF5.title: "Discovery: Empyrean Chimera"
+	quest.5BD69A542D9901EC.title: "Discovery: Ultimate Slime"
+	quest.5C0018FB216901FB.title: "Discovery: Divine Dwarf"
+	quest.5C0AEA0D81881D07.title: "Discovery: Fallen Origin Arch Angel"
+	quest.5C7553EECDC211A4.title: "Discovery: Lightning Aberration"
+	quest.5CF9D81637BA869B.title: "Create"
+	quest.5CFC01E140AEBD85.title: "Your line"
+	quest.5D1D2A9B51259FFF.title: "Discovery: Fantasy Soul Insect"
+	quest.5D2128CF093DC753.title: "Entering reincarnation"
+	quest.5D9B48EFD309160C.title: "Discovery: Clay Golem"
+	quest.5DC0F1132A8C1224.title: "Discovery: Mystical Red Fang"
+	quest.5E4A06F45C5E2B5A.title: "Forms of the line"
+	quest.5E6C4C588C333B23.title: "The domain of lightning dragons"
+	quest.5E78B811055229D8.title: "Discovery: Majin Lord"
+	quest.5EE13B2A0BD3B4AC.title: "Forms of the line"
+	quest.5F173D03E265E8A3.title: "Exploring the first floors"
+	quest.5F46375D075DFAC3.title: "Locating the addon portal"
+	quest.5F804AA68F27E233.title: "Discovery: Divine Vampire"
+	quest.5FB161355EE8360B.title: "Housing your first citizen"
+	quest.5FD9FD71F9367977.title: "Existence points"
+	quest.5FF2D579458B7182.title: "Introduction to ogres"
+	quest.6018B2EE8D8715F2.title: "Discovery: Greater Glacier Wyrm"
+	quest.6031C937589AAE04.title: "Discovery: Fallen Seraph"
+	quest.605E93FBCE116F4E.title: "Discovery: Heavenly Restriction"
+	quest.607BE780D22FBA39.title: "Discovery: World Tree Guardian"
+	quest.60D264751911643C.title: "Gravestones"
+	quest.61000B3B8912CD83.title: "Discovery: Tengu Saint"
+	quest.610F09BDD9B8B034.title: "Lighting up the colony"
+	quest.614758A2A699F906.title: "Discovery: Scorch Wolf"
+	quest.616CDD17345278D7.title: "Discovery: Fallen Arch Angel"
+	quest.6180A0B2C500D360.title: "Ascension"
+	quest.61B052D621D8BC41.title: "Discovery: Harpy"
+	quest.620CC8A03ECCBB8C.title: "Forms of the line"
+	quest.62237066B66FD878.title: "Reading skill books"
+	quest.622485C39051938E.title: "Shaping the world"
+	quest.62344D00610326C5.title: "Sky dragons above"
+	quest.6253D3176C6CE0B3.title: "Forms of the line"
+	quest.626397D08E8AE2FB.title: "Discovery: Enlightened Hobgoblin"
+	quest.6282EFFFBDDF510E.title: "Discovery: Darkness Fang"
+	quest.6296C1F5FEE2504A.title: "Your line"
+	quest.62B1050541FF3137.title: "Raising the colony banner"
+	quest.62BCA690D403D12B.title: "Discovery: General"
+	quest.62D8504205B46EF9.title: "Stocking a trade chest"
+	quest.62DCD934C656AB0A.title: "Discovery: Dragon Wolf"
+	quest.62FD012BCEB7C306.title: "Extending the settlement's reach"
+	quest.630E33A88D30FBEE.title: "Binding the summoned creature"
+	quest.636B2FCF7281832A.title: "Ascension"
+	quest.638E382428A2112F.title: "Discovery: Human Saint"
+	quest.63F56C14608BF5B6.title: "Ascension"
+	quest.649C2781EC465041.title: "Traits"
+	quest.64CC2A60F26B92BC.title: "Discovery: Divine Fighter"
+	quest.652881ECB64BF103.title: "Surviving the lower floors"
+	quest.653D2C82B2FD49E0.title: "Peoples and families"
+	quest.654AFBEA5509D1CB.title: "Trading with the colony"
+	quest.658C989643438C75.title: "Discovery: Brown Fang"
+	quest.65A21ECC1376CD79.title: "Understanding evolution"
+	quest.65CF487A7BF7BFCE.title: "Discovery: Sky Chimera"
+	quest.6625E169879D0F56.title: "Ascension"
+	quest.66A76841D245E079.title: "Discovery: Mystic Angel Of Origin"
+	quest.66E61F2604E03488.title: "Discovery: Ocean Spirit Wolf"
+	quest.670C51A18DE948DB.title: "Discovery: Lesser Glacier Wyrm"
+	quest.6723B59F32DAE684.title: "Gathering builder's hut materials"
+	quest.673407063D4F3003.title: "Mastery"
+	quest.673DCD59EB93E0CA.title: "Discovery: Tempest Chimera"
+	quest.678B2EC49D49971C.title: "Discovery: Mystical Red Fang"
+	quest.67BF7262BA6C997B.title: "Discovery: Ghoul"
+	quest.67DF8A638494E417.title: "Discovery: Staff Officer"
+	quest.687ED84110507B3E.title: "Forging addon gear"
+	quest.689AA058CF2D4ABB.title: "Sending down roots"
+	quest.68CF4A6F93A4D4C6.title: "Traits"
+	quest.691EF0939C91CB20.title: "Discovery: Frostwrought Leviathan"
+	quest.693B5A9E50FF0E37.title: "Growing the settlement"
+	quest.697CDBF7086A986E.title: "Traits"
+	quest.699C47794D71C947.title: "Introduction to lesser angels"
+	quest.69B0661D8A0DD797.title: "Discovery: Greater Giant"
+	quest.69C1313D2A691526.title: "Discovery: Daemon Lord"
+	quest.69E4E5D0C8FDF6E0.title: "Discovery: Mountain Spirit Wolf"
+	quest.6A01ECA90A536384.title: "Discovery: Phantom"
+	quest.6A0B8E0F8234C189.title: "Discovery: §6Ninetail"
+	quest.6A136F2B27DCB940.title: "Your line"
+	quest.6A3127B51DB62664.title: "Choose a site"
+	quest.6A312B7863ACE8B8.title: "Traits"
+	quest.6A39D9E4F579639D.title: "Traits"
+	quest.6A45356AE8019BC0.title: "Discovery: Dissonance Deity"
+	quest.6A8E69C2FFB06D4B.title: "Discovery: Arch Doll"
+	quest.6AE34D133B2B458E.title: "Preparing for Raphael"
+	quest.6AF79524B937CC8F.title: "Studying skill mastery"
+	quest.6B06DB9C86701DB6.title: "Ascension"
+	quest.6B140E755FF0687B.title: "Discovery: Mystical Brown Fang"
+	quest.6B35D8BBB6B6FFE8.title: "Discovery: Gravity Soul Insect"
+	quest.6B40F8AAB236343A.title: "Gathering slime essence"
+	quest.6B44295976737CF2.title: "Discovery: Balanced Dragon"
+	quest.6BAB264B8997FFDB.title: "Deeper study of dragonoids"
+	quest.6BC46146F591BF89.title: "Traits"
+	quest.6BDF647AF63DEA42.title: "Discovery: Divine Automaton"
+	quest.6BEF74A4A2C4B12D.title: "Forms of the line"
+	quest.6C2B56B767ABB58F.title: "Discovery: Scorchtalon Wyvern"
+	quest.6C367F233DFA1055.title: "Entering the labyrinth"
+	quest.6C6AD567E8509CC6.title: "Discovery: Ogre"
+	quest.6C95E86A62B98098.title: "Discovery: Wicked Oni"
+	quest.6CA01E6F96D15772.title: "Discovery: Greater Arachnid"
+	quest.6D01BBB4F676F03B.title: "Claiming your first chunks"
+	quest.6D1A2EC18069E090.title: "Discovery: Divine Fighter"
+	quest.6D2F867F7B8C3DA1.title: "Deeper study of lesser mystic foxes"
+	quest.6D6A5B07877EBB78.title: "Discovery: Dragonoid"
+	quest.6DBDC08695D40473.title: "Skills"
+	quest.6E2B876947B738A5.title: "Discovery: Divine Tengu"
+	quest.6E43BB66E8427F4A.title: "Discovery: Kijin"
+	quest.6E4ED01A84D57EC8.title: "Discovery: Field Officer"
+	quest.6E5EFBB005DE4567.title: "Your line"
+	quest.6E6375CC0FD3A4B3.title: "Discovery: Daemon Doll"
+	quest.6E8952D8E357B9AA.title: "Summoning a primordial demon"
+	quest.6E896F60F239F1C9.title: "Introduction to dragonoids"
+	quest.6EB339E760C0A87F.title: "Resistances"
+	quest.6EC29D9F08E81A36.title: "Discovery: Chimera Overlord"
+	quest.6ED65C332ED010D9.title: "Rules and rewards"
+	quest.6EDE8A596B901139.title: "Discovery: Daemon Dragon"
+	quest.6EE7E55C08C6E7DC.title: "Discovery: §5Greater §dMystic Fox"
+	quest.6F01F0E5AD33141C.title: "Discovery: Seraph Of Origin"
+	quest.6F4F66D18DBDBD0D.title: "Discovery: Earth Soul Insect"
+	quest.6F6C9CDF264BFEC4.title: "Ascension"
+	quest.6F8C5F885435A6B8.title: "Discovery: Purple Centipede Savant"
+	quest.6FAD21E6608B46FC.title: "Automating item transfer"
+	quest.6FAD3673201A6DFA.title: "Forms of the line"
+	quest.6FB7443A3E1A5B53.title: "Discovery: Black Fang"
+	quest.6FCD6C44EA62115C.title: "Discovery: Fallen Lord Of Origin"
+	quest.705016C364887AE6.title: "Discovery: Glacier Spirit Wolf"
+	quest.707FF455E66EE09A.title: "Protecting the settlement"
+	quest.7095D50561AB1787.title: "Discovery: Divine Fire Ant"
+	quest.70AD0608CB3B501D.title: "Discovery: Lesser Angel"
+	quest.70B2D0F629081924.title: "Discovery: Tempest Star Wolf"
+	quest.70C213997FDB0D62.title: "Descending deeper"
+	quest.70E3D69E73A0C57E.title: "Discovery: Lesser Daemon"
+	quest.70FACD6A2C06326C.title: "Discovery: Restricted Human"
+	quest.7119AF486772A4DF.title: "Answering the call to war"
+	quest.7120A51AB6D765FA.title: "Discovery: Ancient Dragon"
+	quest.7130EAF5D45853B7.title: "Discovery: Sunfire Lindwurm"
+	quest.7158F85BA0141162.title: "Discovery: Guitar Wolf"
+	quest.71743C8CD1410206.title: "Discovery: Divine Majin Elemental"
+	quest.71A11F0FD880F044.title: "EP milestone"
+	quest.71BCE5B7F094A455.title: "Claiming dragon territory"
+	quest.71D1DD4E274C8192.title: "Discovery: Wight"
+	quest.71FB15FEF43B9CD5.title: "Using skill books"
+	quest.722C58C024724A1B.title: "Building the first Create machine"
+	quest.72969B25AC04F5AB.title: "Discovery: Mystic Angel Of Origin"
+	quest.72976B7DDEC0EF24.title: "Discovery: Divine Tengu"
+	quest.72CBB60862671FED.title: "Your line"
+	quest.72CF84FFB960A5F0.title: "Discovery: Empty"
+	quest.72D80F151C188ED4.title: "Discovery: String Spirit Wolf"
+	quest.730B4234DDF0A3CF.title: "Discovery: Wasp"
+	quest.732FEB2DE8EA9DDA.title: "Ascension"
+	quest.73900DB2F310C06C.title: "Writing the first treaty"
+	quest.74413826686DA02F.title: "Discovery: Insect"
+	quest.7457AE46A48558FB.title: "Traits"
+	quest.74822F98455DFF4E.title: "Your line"
+	quest.74912643444B9A1F.title: "Discovery: Hobgoblin Saint"
+	quest.74A4321C724BCDE2.title: "Discovering the primordial demons"
+	quest.74CDCD66013620EA.title: "Discovery: Dragonoid"
+	quest.74FE64698345CD54.title: "Your line"
+	quest.755212A83E152083.title: "Discovery: Star Wolf"
+	quest.7561CFD000698498.title: "Discovery: Mystical Green Fang"
+	quest.75918BDBDA6F696E.title: "Discovery: Red Fang"
+	quest.7682060A77DFAADD.title: "Discovery: Scorch Wolf"
+	quest.76A8301D088248B5.title: "Your line"
+	quest.76DDA8DE280BA169.title: "Weaving the arachnid web"
+	quest.76E770EF5AF176B1.title: "Setting up the farmer's hut"
+	quest.77484D31186D114C.title: "Your line"
+	quest.77972003024961BA.title: "Founding your first kingdom"
+	quest.77BF61AF97EAEB3C.title: "Traits"
+	quest.77D9FC72AE26D42F.title: "Unique monsters"
+	quest.78018525A7C0AD47.title: "Ascension"
+	quest.78ACDE6624CA2DEA.title: "Discovery: Slime"
+	quest.790A19B48360DD5E.title: "Absorbing your first foe"
+	quest.791C9FBF39C8EE75.title: "Discovery: Lesser Elemental"
+	quest.795938832C26A065.title: "Following the chimeran path"
+	quest.79C777C1882EB6E0.title: "Discovery: Divine Blue Centipede"
+	quest.7A5C81EBAF126FD2.title: "Discovery: Blue Fang"
+	quest.7A80DB3369FF2F56.title: "Discovery: Divine Wolf"
+	quest.7B0F2560B09E8FF8.title: "Discovery: Seraph"
+	quest.7B221901867F5476.title: "Forms of the line"
+	quest.7B745A87F3399376.title: "Discovery: Star Soul Insect"
+	quest.7BEC1BBC6446CD48.title: "Discovery: Beast Lord"
+	quest.7C45CDEECCE979D6.title: "Discovery: Penumbra Spirit Wolf"
+	quest.7C51E3C8FEF0A715.title: "Naming"
+	quest.7CB2AFE2AFFC6AC7.title: "Discovery: Wight"
+	quest.7CCEC1A94445909A.title: "Traits"
+	quest.7CDDA73AF784E253.title: "Discovery: Lesser Elemental"
+	quest.7D12F2A582574038.title: "Mystic fox origins"
+	quest.7D35B92B82C69C52.title: "Discovery: Tengu"
+	quest.7D885BB454F9DB27.title: "Blooming into a sproutling"
+	quest.7D9F116D52247873.title: "Discovery: Divine Boar"
+	quest.7DE59BE4646B77D9.title: "Traits"
+	quest.7E0239C41571C6BF.title: "Discovery: Tempest Star Wolf"
+	quest.7E048A28A7A8070E.title: "Discovery: Divine Army Wasp"
+	quest.7E09042EC948A748.title: "Discovery: Dragon"
+	quest.7E13273AE6966F2C.title: "Discovery: Storm Dragon"
+	quest.7E26D76D0C525CD9.title: "Automating colony deliveries"
+	quest.7E5FEF3600E25C2C.title: "Discovery: Divine Elemental"
+	quest.7E627045E85BDA17.title: "Completing the demon lord path"
+	quest.7E73FD39C58A7B74.title: "Discovery: Queen Wasp Savant"
+	quest.7EBF5140BC60D01F.title: "Ascension"
+	quest.7EECB10A4AD376E8.title: "Discovery: Divine Loxodrome Scorpion"
+	quest.7F17D710EA04BF0A.title: "Discovery: Rimeblight Hydra"
+	quest.7F681263AE8D3BD7.title: "Forms of the line"
+	quest.7F812F779D9B261A.title: "Mastering Raphael"
+	quest.7FB561BB6674600E.title: "Discovery: Mystical Purple Fang"
+	quest.7FEAD77486D26FF3.title: "Discovery: Carapace Chimeran"
+	quest.0005A19BAD7C234F.quest_desc: [
+		"Belonging to this line:"
+		"Divine Giant, Dragon Giant"
+	]
+	quest.0052778A99DDBD2B.quest_desc: [
+		"The university researches bonuses: more workers, faster"
+		"building, better guards. Research costs resources and"
+		"time."
+	]
+	quest.0063C1F3EFE325AC.quest_desc: [
+		"Belonging to this line:"
+		"Beastfolk, Beast Lord, Spirit Beast, Divine Beast, Dragon Beast"
+	]
+	quest.01270EA9DA1AE937.quest_desc: [
+		"The hut notification lists required blocks. Put them in"
+		"the hut inventory or the nearest chest - the builder"
+		"fetches them himself once everything is there."
+	]
+	quest.02183C91CC257EAA.quest_desc: [
+		"The university researches bonuses: more workers, faster"
+		"building, better guards. Research costs resources and"
+		"time."
+	]
+	quest.0257F44B1D2FB4D4.quest_desc: [
+		"Wars between nations follow rules: declaration, course,"
+		"ceasefire, peace. Player claims stay protected under all"
+		"circumstances - no offline conquest."
+	]
+	quest.026FD613CE4487B6.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Spiritual being: no longer bound to a mortal body."
+		"- Does not heal through food - other ways of regeneration needed."
+	]
+	quest.02DC9C9D0E19C62F.quest_desc: [
+		"Mummies and pharaohs are undead - they do NOT count as"
+		"humanoids and grant no progress toward humanoid kill"
+		"requirements."
+	]
+	quest.030C9423C2D3C637.quest_desc: [
+		"Belonging to this line:"
+		"Phantom, Forgotten, Empty, Ascended, Whole, Bound Enlightenment, Heavenly Restriction, Dissonance Deity, Violence Deity, Majin Lord, Divine Excelsius, Divine Inferius, Divine Majin Elemental, Divine Tengu, General, Field Officer, Staff Officer, Fallen"
+	]
+	quest.0364D5B720A0C3FC.quest_desc: [
+		"Spirit beings in insect form - each dedicated to an aspect of the world."
+	]
+	quest.043CD3011700EBBD.quest_desc: [
+		"Ensouled dolls - artificial bodies with genuine spirit, once built, now alive."
+	]
+	quest.06BB1C1724FA41B4.quest_desc: [
+		"Embodied elements - the purest spirits of the forces of nature."
+	]
+	quest.06CDF3988AF0E380.quest_desc: [
+		"A body of clay and magic - created, not born."
+		"Golems know neither hunger nor pain, only purpose."
+	]
+	quest.06D707FB80116CEE.quest_desc: [
+		"The tensura backpack expansion adapts backpacks to"
+		"magicules and the high stack sizes of this world."
+	]
+	quest.0720E656EEDC0B6C.quest_desc: [
+		"This skill grows through use. Achieve mastery and its"
+		"effect multiplies. This quest completes automatically"
+		"once you master it."
+	]
+	quest.07A768EA6B75954E.quest_desc: [
+		"Belonging to this line:"
+		"Dwarf, Dwarf Saint, Divine Dwarf"
+	]
+	quest.07C60F485BD60BB8.quest_desc: [
+		"Belonging to this line:"
+		"Arachnid, Greater Arachnid, Arachne, Brood Sovereign,"
+		"Eclipse Broodmother, Silk Sovereign"
+	]
+	quest.07EDA0CD800AEF43.quest_desc: [
+		"What distinguishes this line:"
+		"- Beast blood: animal senses and instincts."
+		"- Divine nature: the highest form of existence in this world."
+		"- Human-like: can move among humanoids."
+		"- Spiritual being: no longer bound to a mortal body."
+		"- Dragon blood: kin to the True Dragons."
+	]
+	quest.091A4363E980D68B.quest_desc: [
+		"Ancient beings from the spirit world - hierarchies from lesser daemons to the primordial evils."
+	]
+	quest.09FD078B7834244D.quest_desc: [
+		"There are counterweights for every power: True heroes among"
+		"humans, True dragons as aeon-old forces of nature. Such peaks"
+		"exist for players too - but the path is steeper than any"
+		"mountain in this world."
+	]
+	quest.0A05832E178B5CBA.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Can fly freely - the world from above is yours."
+		"- Spawns in spiritual form."
+		"- Spiritual being: no longer bound to a mortal body."
+	]
+	quest.0A51783C2752FCC4.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.0AEA1E18AC5872EB.quest_desc: [
+		"Place the deployer on clear, level ground and pick a"
+		"facing in the ghost preview. Common errors: water/lava"
+		"blocks or uneven ground - the error message tells you"
+		"what is missing."
+	]
+	quest.0B5C33F34C84314D.quest_desc: [
+		"Upgrade town hall and buildings via their interfaces:"
+		"higher levels = more citizens, more workers, more room."
+		"The town hall level caps the other buildings."
+	]
+	quest.0B61552CF4F68B4F.quest_desc: [
+		"Raphael - the evolved form of Great Sage. Wisdom that"
+		"exceeds the intellect of the world."
+	]
+	quest.0D0FE6AE1796ADDB.quest_desc: [
+		"Warehouse + courier + postbox (blockpostbox) create"
+		"self-supply: workers order what they need themselves."
+	]
+	quest.0D365539D6CB9E3E.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Spiritual being: no longer bound to a mortal body."
+		"- Dragon blood: kin to the True Dragons."
+	]
+	quest.0D744BBC30A2DBDA.quest_desc: [
+		"Protected: blocks, chests, sophisticated containers,"
+		"doors, machines. NOT protected: your own carelessness -"
+		"TNT/fire outside the flags still works."
+	]
+	quest.0DF74C3D75955E8F.quest_desc: [
+		"Death is not the end - but it has consequences."
+		"With PlayerRevive you are first only incapacitated:"
+		"fellow players can revive you!"
+		"Voluntary rebirth (reincarnation) is always possible and"
+		"allows a fresh start with a new race - your knowledge from"
+		"this handbook is preserved."
+	]
+	quest.0E714E558D193C51.quest_desc: [
+		"The most iconic existence in this world! Slimes are formless beings full of potential - the line from which the greatest legend arose."
+	]
+	quest.0ED7FC6AE7F2AFD1.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Can fly freely - the world from above is yours."
+		"- Spawns in spiritual form."
+		"- Spiritual being: no longer bound to a mortal body."
+		"- Dragon blood: kin to the True Dragons."
+	]
+	quest.0F315770D707FAD9.quest_desc: [
+		"The supposedly weakest race - yet humans produce heroes, saints and the most ambitious nations."
+	]
+	quest.10A12B93E2980D65.quest_desc: [
+		"The supply camp chest holds the town hall block"
+		"(blockhuttownhall) and a build tool. Without the town"
+		"hall your colony cannot be officially founded."
+	]
+	quest.10BC9ACE041C5621.quest_desc: [
+		"Belonging to this line:"
+		"Merfolk, Enlightened Merfolk, Merfolk Saint, Divine Fish, Dragon Fish"
+	]
+	quest.11EE20742CD6F423.quest_desc: [
+		"What distinguishes this line:"
+		"- Daemon nature: ancient beings from the spirit realm."
+		"- Divine nature: the highest form of existence in this world."
+		"- Can fly freely - the world from above is yours."
+		"- Spawns in spiritual form."
+		"- Spiritual being: no longer bound to a mortal body."
+	]
+	quest.13488331A841DFCF.quest_desc: [
+		"Waystones and the warp pad in the world allow safe"
+		"long-range travel between discovered points."
+	]
+	quest.14433385501C347E.quest_desc: [
+		"Backpacks are portable storage: more inventory, upgrade"
+		"slots and auto functions on the go."
+	]
+	quest.152FE8E385460481.quest_desc: [
+		"Long-lived, magic-gifted forest people with proud tradition."
+	]
+	quest.15558CF2DFC5FB10.quest_desc: [
+		"The line of origin - and those who fell from it. Mysterious and powerful."
+	]
+	quest.178ADEC3D25A8488.quest_desc: [
+		"Tensura monsters roam many biomes: slimes, direwolves,"
+		"giant insects and far worse. They drop special materials -"
+		"Tensura ores and plants also occur in the world."
+		"The magicule concentration varies from chunk to chunk"
+		"and shapes which beings thrive where."
+	]
+	quest.17D613C40A14F80B.quest_desc: [
+		"Waystones enable fast travel between discovered points."
+		"Build them in your settlements and network your realm."
+		"Chunky pre-generates the world in the background - keeping"
+		"server TPS stable even during expeditions."
+	]
+	quest.1868535C9531377B.quest_desc: [
+		"This skill grows through use. Achieve mastery and its"
+		"effect multiplies. This quest completes automatically"
+		"once you master it."
+	]
+	quest.188D02E96D1165AC.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Dragon blood: kin to the True Dragons."
+	]
+	quest.1986B2AA1EC5D6A8.quest_desc: [
+		"Serpentine great beings - from frost worms of the deep sea to the sun dragon."
+	]
+	quest.1A04C179E0817C95.quest_desc: [
+		"Belonging to this line:"
+		"Human, Human Saint, Divine Human, Divine Fighter, Hobgoblin Saint"
+	]
+	quest.1A43AAFEECA1CC77.quest_desc: [
+		"Predator is the devouring power: absorb matter and abilities"
+		"into yourself, analyze them and make them yours. The central"
+		"driving force of the slime line."
+	]
+	quest.1BD16090F0774771.quest_desc: [
+		"Welcome to the world of Tensura! You have been reincarnated."
+		"On your first join you choose your race - or it is determined"
+		"randomly. This decision shapes everything: your abilities,"
+		"your evolution, your path."
+		"This handbook detects your race automatically and opens"
+		"matching chapters. No manual unlocking - just play."
+	]
+	quest.1C2A96FBCC24CF00.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.1E5369DABD6C4D0A.quest_desc: [
+		"Place the town hall at a central spot and open its"
+		"interface: \"Found\" officially creates your colony and"
+		"makes you the mayor. The area is then covered by the"
+		"colony protection."
+	]
+	quest.1ED621B6FD03DD84.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.200038FB4AC8FC24.quest_desc: [
+		"Belonging to this line:"
+		"Dragon Wolf, Divine Wolf, Antumbra Spirit Wolf, Gale Spirit Wolf, Glacier Spirit Wolf, Magic Spirit Wolf, Molten Spirit Wolf, Mountain Spirit Wolf, Ocean Spirit Wolf, Penumbra Spirit Wolf, Planet Spirit Wolf, Storm Spirit Wolf, String Spirit Wolf, Volcanic Spirit Wolf"
+	]
+	quest.2020F6CB8848D18C.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Can fly freely - the world from above is yours."
+		"- Spiritual being: no longer bound to a mortal body."
+	]
+	quest.20ED6E26DD836156.quest_desc: [
+		"Named and summoned servants follow orders, defend you"
+		"and travel along. Their loyalty depends on your"
+		"treatment."
+	]
+	quest.2290F29E570E2A03.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Spiritual being: no longer bound to a mortal body."
+		"- Dragon blood: kin to the True Dragons."
+	]
+	quest.22DB2BDEE210E445.quest_desc: [
+		"Sophisticated Backpacks expand your inventory enormously -"
+		"with upgrades for automatic pickup, compression and more."
+		"The Tensura backpack expansion adds its own upgrades."
+		"Default key: B (rebindable in the controls settings)."
+	]
+	quest.230FB830DCF6572B.quest_desc: [
+		"Belonging to this line:"
+		"Harpy, Harpy Queen, Spirit Bird, Divine Bird, Dragon Bird"
+	]
+	quest.241DF17D930F052F.quest_desc: [
+		"Belonging to this line:"
+		"Lizardman, Dragonewt, True Dragonewt, Dragonoid, True Dragonoid"
+	]
+	quest.250648FA3193A5D6.quest_desc: [
+		"The world is vast: Oh The Biomes Weve Gone and Tectonic"
+		"shape over a hundred biomes - from gentle meadows to"
+		"rugged mountains. Embedded within lie the mystical"
+		"Tensura biomes like the Ancient Forest."
+		"Flat expanses are suitable for settlements and kingdoms."
+	]
+	quest.270C058AAD5689E7.quest_desc: [
+		"Ciel - the final voice. The peak of the analytic line,"
+		"a consciousness of its own."
+	]
+	quest.27FFA0C2AD9A6563.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.282A7472E10C6D23.quest_desc: [
+		"Belonging to this line:"
+		"Divine Dragon, Angel Dragon, Blood Dragon, Daemon Dragon, Death Dragon, Dragonoid, Elemental Dragon, Fallen Dragon, Insect Dragon, Mystic Dragon, Pure Dragon, True Dragon"
+	]
+	quest.282CCC5D4DED8D50.quest_desc: [
+		"You possess Great Sage - the analytic companion voice!"
+		"It analyzes the world, answers questions and supports you"
+		"with menus."
+	]
+	quest.28CBB4D22E2A81C9.quest_desc: [
+		"Hell binds your return: the link service remembers your"
+		"last used gate - you come back exactly where you left."
+	]
+	quest.2923DE073056E6F6.quest_desc: [
+		"Chapters appear automatically on the left when relevant:"
+		"- Race chapters: once you possess the race"
+		"- Skill chapters: once you learn the skill"
+		"- Rebirth or evolution adapts everything automatically"
+		"Confirm checkmark quests by clicking. Many others complete"
+		"themselves - simply by playing."
+	]
+	quest.29CC2A44F00C3058.quest_desc: [
+		"What distinguishes this line:"
+		"- Cold-blooded: cold makes sluggish, warmth gives strength."
+		"- Divine nature: the highest form of existence in this world."
+		"- Spiritual being: no longer bound to a mortal body."
+		"- Dragon blood: kin to the True Dragons."
+	]
+	quest.2A04A07EABD2893F.quest_desc: [
+		"Powerful beings can summon and bind spirits, daemons and other"
+		"entities. Summoned servants fight for you - and some abilities"
+		"can be channeled through them."
+		"Spirits play a central role in the magic of this world."
+	]
+	quest.2AA45490A9E7E5FE.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Human-like: can move among humanoids."
+		"- Spiritual being: no longer bound to a mortal body."
+	]
+	quest.2B2C0DFC38DEA5AD.quest_desc: [
+		"People with beast blood - animal power in humanoid form, organized in tribes and realms."
+	]
+	quest.2B8744DA5569EB04.quest_desc: [
+		"What distinguishes this line:"
+		"- Can breathe underwater."
+		"- Divine nature: the highest form of existence in this world."
+		"- Human-like: can move among humanoids."
+		"- Needs moisture - dryness harms over time."
+		"- Spiritual being: no longer bound to a mortal body."
+		"- Dragon blood: kin to the True Dragons."
+	]
+	quest.2BF16F3BA53437B2.quest_desc: [
+		"The nine-tailed begins as a small fox with a single"
+		"tail - each stage adds power and tails."
+	]
+	quest.2BF7C553FF2DEC50.quest_desc: [
+		"Belonging to this line:"
+		"Lesser Daemon, Greater Daemon, Arch Daemon, Daemon Lord, Devil Lord, Primordial Arch Daemon, Primordial Daemon Lord, Primordial Devil Lord"
+	]
+	quest.2C0A4ADEDA9E3C7A.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Spiritual being: no longer bound to a mortal body."
+		"- Dragon blood: kin to the True Dragons."
+	]
+	quest.2D59F580BA3BAACE.quest_desc: [
+		"The controller links all adjacent containers into one"
+		"network - one access point for your whole storage."
+	]
+	quest.2DADBA207B8F2B13.quest_desc: [
+		"Better Subordinates: true subordinates can be trained,"
+		"learn skills and build mastery via the native Tensura"
+		"commands. Clones and doppelgangers do not count as"
+		"full subordinates."
+	]
+	quest.2DDFD18388CDED26.quest_desc: [
+		"Warlike giant beings - a line once nearly wiped out that produced the greatest warriors."
+	]
+	quest.2FB8B305741ADD01.quest_desc: [
+		"The controller links all adjacent containers into one"
+		"network - one access point for your whole storage."
+	]
+	quest.2FD6FFB56C24E319.quest_desc: [
+		"The courier (blockhutdeliveryman) moves goods between"
+		"huts and warehouse - only now does supply run"
+		"automatically."
+	]
+	quest.2FDF5EC674CBE7B4.quest_desc: [
+		"Belonging to this line:"
+		"Death Oni, Spirit Oni, Divine Oni, Dragon Oni"
+	]
+	quest.308BB6546944DDB0.quest_desc: [
+		"Spider-like hunters of the Jura forest - fast, venomous and"
+		"masters of ambush. Arachnids spin webs and bind their prey."
+	]
+	quest.319811731A536963.quest_desc: [
+		"This skill grows through use. Achieve mastery and its"
+		"effect multiplies. This quest completes automatically"
+		"once you master it."
+	]
+	quest.32C16F37CB10B8CC.quest_desc: [
+		"Raider camps are scattered across the world. The realm"
+		"discovers them automatically; cleared camps get"
+		"repopulated over time - no world reset needed."
+	]
+	quest.32DF7037E9D94386.quest_desc: [
+		"Your spawn is race-adapted and secured. The first minutes:"
+		"- Get oriented in your starting area"
+		"- Gather basic resources as in any Minecraft"
+		"- Watch the magicule concentration of your surroundings (HUD)"
+		"- High magicule zones are POISONOUS to weak beings"
+		"Race-specific strengths and weaknesses are in your race"
+		"chapter once it appears."
+	]
+	quest.342BC8E2D2D4AFB6.quest_desc: [
+		"New citizens immigrate when beds are free, or are born"
+		"into housed families. The town hall shows you demand and"
+		"happiness."
+	]
+	quest.35BE47A535A559F2.quest_desc: [
+		"The world harbors places of Tensura legends:"
+		"- Villages of goblins, dwarves, orcs and lizardmen"
+		"- Nests of dangerous beasts (Black Spider, Giant Ant)"
+		"- Dungeons and labyrinths with their own laws"
+		"- Wizard towers and enchanted sites"
+		"Some places are official protection zones - griefing is"
+		"impossible there (see chapter Civilization)."
+	]
+	quest.365E95EE59C0613A.quest_desc: [
+		"With FTB Teams you can join forces with others: shared quest"
+		"progress, shared achievements."
+		"Important: your race chapters always derive from your own"
+		"race - nobody can earn them for you."
+	]
+	quest.37FB39BFCC8F4693.quest_desc: [
+		"Find a free, preferably flat area near water, forest and"
+		"ore. Watch for:"
+		"- Distance to other colonies and protected areas"
+		"  (claims, canonical sites, the spawn protection zone)."
+		"- Enough room for future walls and fields."
+	]
+	quest.3A818F2ACD51E36D.quest_desc: [
+		"Upgrade items extend containers: hopper upgrade (auto"
+		"transfer), stack upgrade (more items per slot), void,"
+		"magnet and filter upgrades."
+	]
+	quest.3A9C7E1B5D2F4086.quest_desc: [
+		"Server-side commands for your home - no OP rights needed:"
+		"/sethome - saves your home including its dimension"
+		"/home - teleports you home (30s cooldown)"
+		"/back - returns to your last position before a teleport or death (15s cooldown)"
+		"/delhome - deletes your saved home"
+		"Rules: never in combat, never inside the labyrinth, never"
+		"while bodiless (spiritual form). Home, back point and"
+		"cooldowns survive logout and server restarts."
+	]
+	quest.3ABC13574D9E0040.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.3B5C7A7085A78A8D.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.3CD4195AC9801551.quest_desc: [
+		"Tensura HUD shows EP/magicules, skill slots (keys"
+		"4-8) and cooldowns in TEMPEST layout; MainMenu replaces"
+		"the title screen; MoreVanities adds extra models for"
+		"Tensura gear. All purely visual."
+	]
+	quest.3DA1D8290745241A.quest_desc: [
+		"The town hall manages citizens, permissions (friends/"
+		"ban list), build orders and the event log. The clipboard"
+		"shows open material requests."
+	]
+	quest.3F1D84876B080C4D.quest_desc: [
+		"Belonging to this line:"
+		"Army Wasp, Army Wasp Insectar, Army Wasp Savant, Blue Centipede Savant, Divine Army Wasp, Divine Blue Centipede, Divine Drone Beetle, Divine Fire Ant, Divine Hardshell Ant, Divine Lixivant Mantis, Divine Loxodrome Scorpion, Divine Preying Mantis, Divine Purple Centipede, Divine Queen Wasp, Divine Singularity Scorpion, Divine Stag Beetle, Divine Yellow Centipede, Drone Beetle, Drone Beetle Insectar, Drone Beetle Savant, Fire Ant Savant, Hardshell Ant Savant, Purple Centipede Savant, Queen Wasp, Queen Wasp Insectar, Queen Wasp Savant, Stag Beetle Savant, Wasp, Yellow Centipede Savant"
+	]
+	quest.3FFADA55180BC529.quest_desc: [
+		"Demon lords stand at the peak of the monster world. The path"
+		"there is long, dangerous and tied to tremendous conditions."
+		"Rumors speak of masses of souls that must be harvested..."
+	]
+	quest.402DF3047D6E2B1B.quest_desc: [
+		"Simple Voice Chat enables voice communication in the world:"
+		"- Proximity voice: 48 blocks range"
+		"- Whisper: 12 blocks (left Alt key)"
+		"- Voice groups for private channels"
+		"- Caps lock: push-to-talk, comma: group menu"
+		"A microphone is not required - everyone can listen."
+	]
+	quest.406401E7B056354D.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.4066649486EC0E86.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.40949235178542E4.quest_desc: [
+		"Dwellers of seas and lakes - unchallenged in water, often underestimated on land."
+	]
+	quest.41896F16D075EE2F.quest_desc: [
+		"Swarms and queens - insect lines from meagerness to divine form."
+	]
+	quest.421160E776E250DB.quest_desc: [
+		"Belonging to this line:"
+		"Corrosion Soul Insect, Earth Soul Insect, Fantasy Soul Insect, Flame Soul Insect, Gravity Soul Insect, Lightning Soul Insect, Paralysis Soul Insect, Poison Soul Insect, Spatial Soul Insect, Star Soul Insect, Steel Soul Insect, Water Soul Insect, Wind Soul Insect"
+	]
+	quest.4230DD582314A0D2.quest_desc: [
+		"The death note in your inventory shows your gravestone"
+		"coordinates - follow it back."
+	]
+	quest.4249F716CD050CEC.quest_desc: [
+		"Belonging to this line:"
+		"Arch Doll, Chaos Doll, Daemon Doll, Devil Doll, Greater Doll, Chaos Metalloid"
+	]
+	quest.430864485975B9E3.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.43199255F8965E1D.quest_desc: [
+		"Naming monsters grants them power - and binds them to"
+		"you. Named creatures grow stronger, more loyal and join"
+		"your following."
+	]
+	quest.432AF6F69D8A917D.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Can fly freely - the world from above is yours."
+		"- Spiritual being: no longer bound to a mortal body."
+	]
+	quest.445AAE3648753F88.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.452CE465512A4FD7.quest_desc: [
+		"What distinguishes this line:"
+		"- Can glide - long jumps become medium-range flight."
+		"- Daemon nature: ancient beings from the spirit realm."
+		"- Divine nature: the highest form of existence in this world."
+		"- Can fly freely - the world from above is yours."
+		"- Dragon blood: kin to the True Dragons."
+		"- Undead: immune to much that threatens the living - but healing works differently."
+	]
+	quest.4579B7B789F3A750.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Spiritual being: no longer bound to a mortal body."
+	]
+	quest.45DF2F0A636F9752.quest_desc: [
+		"All The Adventure adds ranks and trials to the"
+		"adventurer guild in NATIVE_TENSURA preset - the"
+		"NexusForge guild board stays the main system."
+	]
+	quest.4809EE5A4CF77549.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.48E7E2831DBD0984.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.4955A5CF8CE88744.quest_desc: [
+		"The arachnid line climbs from common spider to Arachne,"
+		"crowning in the Silk Sovereigns - the broodmother lays"
+		"whole plains in thread."
+	]
+	quest.497B03B863E0D272.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.49C585CF1586F9E1.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Can fly freely - the world from above is yours."
+		"- Spiritual being: no longer bound to a mortal body."
+	]
+	quest.49E89BA8073E9F87.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.4A1767DD060A5FBA.quest_desc: [
+		"Belonging to this line:"
+		"Divine Elemental, Divine Majin Elemental, Elemental Lord, Greater Elemental, Lesser Elemental, Medium Elemental"
+	]
+	quest.4A627443FD18895B.quest_desc: [
+		"Belonging to this line:"
+		"Arch Angel, Cherub, Fallen Arch Angel, Fallen Cherub, Fallen Greater Angel, Fallen Lesser Angel, Fallen Seraph, Greater Angel, Lesser Angel, Mystic Angel, Seraph, Angel Dragon, Cherub Of Origin, Fallen Cherub Of Origin, Fallen Origin Arch Angel, Fallen Seraph Of Origin, Mystic Angel Of Origin, Origin Arch Angel, Seraph Of Origin"
+	]
+	quest.4AF5ED302AFCBB17.quest_desc: [
+		"Guard towers and the barracks post guards that protect"
+		"your village against monsters and raids. Place them at"
+		"gates and walls."
+	]
+	quest.50AEAE247955C5DC.quest_desc: [
+		"The council of demon lords convenes in a protected"
+		"hall - only those who earned world politics get"
+		"invited."
+	]
+	quest.50D7D0AFA7482143.quest_desc: [
+		"Belonging to this line:"
+		"Elf, Elf Saint, Divine Elf"
+	]
+	quest.50F564D8E721C1A4.quest_desc: [
+		"Spirit beings of the most diverse kinds - some arose from humans, some from the fabric of the world itself."
+	]
+	quest.51B227846128BD2D.quest_desc: [
+		"Magicules are the life energy of this world - but in high"
+		"concentration they are poison to weak beings. Symptoms: damage"
+		"up to death - and the loop restarts on respawn!"
+		"Countermeasures:"
+		"- Stay away from dense magicule zones (watch your HUD)"
+		"- Some races tolerate more, some less"
+		"- Resistances and growth help over time"
+	]
+	quest.520DCC1BCA05E19A.quest_desc: [
+		"Proud mountain spirits with long tradition."
+	]
+	quest.528A304859B01573.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.535F3099D4A30D60.quest_desc: [
+		"What distinguishes this line:"
+		"- Can glide - long jumps become medium-range flight."
+		"- Cold-blooded: cold makes sluggish, warmth gives strength."
+		"- Divine nature: the highest form of existence in this world."
+		"- Can fly freely - the world from above is yours."
+		"- Spiritual being: no longer bound to a mortal body."
+	]
+	quest.54080868B2BBA00E.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.54206D078A2DA200.quest_desc: [
+		"A being of many - the chimera fuses traits of several"
+		"beasts in one body and adapts to every prey."
+	]
+	quest.551E339C564B9B0A.quest_desc: [
+		"Breaking the gravestone returns all items. Other"
+		"players' graves are protected - only the owner opens"
+		"their grave."
+	]
+	quest.55AC13369F564EF4.quest_desc: [
+		"Celestial hierarchies - and their fallen. From lesser angels to seraphim."
+	]
+	quest.55B18684664E8840.quest_desc: [
+		"Significant places in this world are under permanent protection:"
+		"explosions, destruction, stolen animals, hostile magic -"
+		"everything is repelled by the zones. The protection works in"
+		"multiple layers, even against abilities that bypass everything"
+		"else."
+		"Admins can establish further zones with /nexusforge zoneclaim"
+		"- for anime sites or capitals, for example."
+	]
+	quest.57ED2F75DA138FAB.quest_desc: [
+		"Powerful beings can erect their own labyrinths - with"
+		"floors, traps and bosses. That is endgame and costs"
+		"enormous resources."
+	]
+	quest.589E2D0C4AD9F53E.quest_desc: [
+		"Dragon blood in all its forms - from dragon creatures to the True Dragon, a force of nature."
+	]
+	quest.595BACB681F3E31B.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.5998CB59A4C7DE21.quest_desc: [
+		"Skills improve through active use. Training your abilities"
+		"raises their mastery - with noticeably stronger effects."
+		"Some skills can only be used under certain conditions"
+		"or in certain forms."
+	]
+	quest.59DAAAD1CACCD3B9.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.5A4D0A86B82B8192.quest_desc: [
+		"What distinguishes this line:"
+		"- Adaptation: each stage takes strengths of other creatures."
+		"- Three paths: predator (offense), carapace (defense),"
+		"  mystic (magic) - your battles shape your evolution."
+	]
+	quest.5B447A4168B95431.quest_desc: [
+		"Tensura Magicule Engineering connects Create with the"
+		"powers of this world. Machines that use, process or generate"
+		"magicules - a league beyond simple mechanics."
+		"Create New Tempest also brings tensuran technology."
+	]
+	quest.5B92D05F951A5E66.quest_desc: [
+		"Skills grow by REAL use: each successful activation"
+		"feeds mastery (or learn points for modes). AFK without"
+		"input learns nothing - only active players grow."
+	]
+	quest.5CF9D81637BA869B.quest_desc: [
+		"The Create mod opens up mechanical engineering: conveyor"
+		"belts, rotational power, automated factories, trains and more."
+		"Numerous addons extend the system - from Copycats to"
+		"Steam n Rails."
+		"In this world, engineering combines with magicules"
+		"into unique machines."
+	]
+	quest.5CFC01E140AEBD85.quest_desc: [
+		"Night beings with ancient power - some have even overcome their weakness to light."
+	]
+	quest.5DC0F1132A8C1224.quest_desc: [
+		"The death note in your inventory shows your gravestone"
+		"coordinates - follow it back."
+	]
+	quest.5E4A06F45C5E2B5A.quest_desc: [
+		"Belonging to this line:"
+		"Slime, Metal Slime, Demon Slime, God Slime, Ultimate Slime"
+	]
+	quest.5EE13B2A0BD3B4AC.quest_desc: [
+		"Belonging to this line:"
+		"Arch Fallen Of Origin, Cherub Of Origin, Fallen Cherub Of Origin, Fallen Dragon, Fallen Lord Of Origin, Fallen Of Origin, Fallen Origin Arch Angel, Fallen Seraph Of Origin, Mystic Angel Of Origin, Origin Arch Angel, Seraph Of Origin"
+	]
+	quest.5FD9FD71F9367977.quest_desc: [
+		"EP measure the sheer mass of existence of a being. They grow"
+		"through combat, training and special events. EP determine how"
+		"dangerous you are - and how others assess you."
+		"The first quest here shows your EP progress automatically."
+	]
+	quest.60D264751911643C.quest_desc: [
+		"When you die a gravestone secures your inventory at your"
+		"death site - nothing despawns, nothing is lost."
+	]
+	quest.614758A2A699F906.quest_desc: [
+		"Breaking the gravestone returns all items. Other"
+		"players' graves are protected - only the owner opens"
+		"their grave."
+	]
+	quest.6180A0B2C500D360.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.620CC8A03ECCBB8C.quest_desc: [
+		"Belonging to this line:"
+		"Spirit Boar, Divine Boar, Dragon Boar"
+	]
+	quest.6253D3176C6CE0B3.quest_desc: [
+		"Belonging to this line:"
+		"Tengu, Tengu Saint, Divine Tengu"
+	]
+	quest.6296C1F5FEE2504A.quest_desc: [
+		"Death was not the end. Undead lines - from ghouls to the wight king."
+	]
+	quest.636B2FCF7281832A.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.63F56C14608BF5B6.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.649C2781EC465041.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Human-like: can move among humanoids."
+		"- Spiritual being: no longer bound to a mortal body."
+	]
+	quest.653D2C82B2FD49E0.quest_desc: [
+		"The intelligent peoples organize themselves in families and"
+		"communities. Whoever names monsters founds a family -"
+		"with growing numbers of subordinates, villages, cities"
+		"and nations eventually follow."
+		"The humans of this world (MCA) also live in their own villages"
+		"with families, crafts and trade."
+	]
+	quest.65A21ECC1376CD79.quest_desc: [
+		"Almost every race can evolve further. Evolutions are the"
+		"central path of ascension in this world - they dramatically"
+		"change form, abilities and EP."
+		"Your race chapter describes what is known about your line."
+		"Some evolution conditions are secret knowledge - rumors spread"
+		"among players faster than any handbook."
+	]
+	quest.6625E169879D0F56.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.6723B59F32DAE684.quest_desc: [
+		"The builder hut (blockhutbuilder) is your most important"
+		"building: the builder erects every further building for"
+		"you - given materials and tools."
+	]
+	quest.673407063D4F3003.quest_desc: [
+		"This skill grows through use. Achieve mastery and its"
+		"effect multiplies. This quest completes automatically"
+		"once you master it."
+	]
+	quest.68CF4A6F93A4D4C6.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Spawns in spiritual form."
+		"- Spiritual being: no longer bound to a mortal body."
+		"- Does not heal through food - other ways of regeneration needed."
+		"- Undead: immune to much that threatens the living - but healing works differently."
+	]
+	quest.693B5A9E50FF0E37.quest_desc: [
+		"MineColonies lets you found and run a real town - with"
+		"actual citizens who work, build and supply your city."
+		"On this server the mod is linked to Tensura: your village"
+		"can grow into a nation of its own and interact with the"
+		"anime kingdoms."
+	]
+	quest.697CDBF7086A986E.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Can fly freely - the world from above is yours."
+		"- Spawns in spiritual form."
+		"- Spiritual being: no longer bound to a mortal body."
+		"- Dragon blood: kin to the True Dragons."
+	]
+	quest.6A136F2B27DCB940.quest_desc: [
+		"Lizard beings in whom dragon blood can flow - some ascend to true dragon descendants."
+	]
+	quest.6A3127B51DB62664.quest_desc: [
+		"Find a free, preferably flat area near water, forest and"
+		"ore. Watch for:"
+		"- Distance to other colonies and protected areas"
+		"  (claims, canonical sites, the spawn protection zone)."
+		"- Enough room for future walls and fields."
+	]
+	quest.6A312B7863ACE8B8.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Human-like: can move among humanoids."
+		"- Spiritual being: no longer bound to a mortal body."
+	]
+	quest.6A39D9E4F579639D.quest_desc: [
+		"What distinguishes this line:"
+		"- Can fly freely - the world from above is yours."
+		"- Spiritual being: no longer bound to a mortal body."
+	]
+	quest.6B06DB9C86701DB6.quest_desc: [
+		"From the humble clay golem over the magic golem to the"
+		"living construct - and onward to automatons and colossi"
+		"that can tear down fortresses alone."
+	]
+	quest.6BC46146F591BF89.quest_desc: [
+		"What distinguishes this line:"
+		"- Foxfire: deceptive flames and illusions."
+		"- Soul bond: the highest forms reach for souls."
+		"- Tails = power: each tail a current of its own."
+	]
+	quest.6BEF74A4A2C4B12D.quest_desc: [
+		"Belonging to this line:"
+		"Frostcoil Sea Serpent, Frostwrought Leviathan, Rimeblight Hydra, Scorchtalon Wyvern, Sundeity Loong, Sunfire Lindwurm"
+	]
+	quest.6DBDC08695D40473.quest_desc: [
+		"Skills are the special abilities of this world:"
+		"- Intrinsic skills: innate, race-dependent"
+		"- Learned skills: through training, observation, plunder"
+		"- Unique skills: extremely rare and powerful"
+		"Skills grow through use - mastery significantly increases"
+		"their effect."
+	]
+	quest.6E5EFBB005DE4567.quest_desc: [
+		"Masters of smithing and technology - their goods are coveted throughout the world."
+	]
+	quest.6EB339E760C0A87F.quest_desc: [
+		"Every reincarnated being possesses innate resistances - against"
+		"physical damage, pain, heat, cold, magic and more. They work"
+		"passively and make you tougher than any human."
+		"Further resistances come from race, skills and training."
+	]
+	quest.6ED65C332ED010D9.quest_desc: [
+		"Dying in the labyrinth returns your items at the"
+		"entrance. Rest areas secure progress. Treasures scale"
+		"with depth."
+	]
+	quest.6F6C9CDF264BFEC4.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.6FAD3673201A6DFA.quest_desc: [
+		"Belonging to this line:"
+		"Ghoul, Wight, Wight King, Spirit Skeleton, Divine Skeleton, Revenant, Remnant"
+	]
+	quest.6FB7443A3E1A5B53.quest_desc: [
+		"Build further production huts: miner, forester, sawmill,"
+		"stonemason, smeltery, blacksmith."
+	]
+	quest.70B2D0F629081924.quest_desc: [
+		"Claim flags control access: who may build, open chests"
+		"or use doors/redstone. Allies are managed via FTB Teams."
+	]
+	quest.71A11F0FD880F044.quest_desc: [
+		"Gather 1,000 EP. This quest completes automatically once"
+		"your existence reaches this threshold."
+	]
+	quest.72CBB60862671FED.quest_desc: [
+		"Wolf beings of all elements - from storm spirit wolves to dragon wolves."
+	]
+	quest.732FEB2DE8EA9DDA.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.74413826686DA02F.quest_desc: [
+		"The courier (blockhutdeliveryman) moves goods between"
+		"huts and warehouse - only now does supply run"
+		"automatically."
+	]
+	quest.7457AE46A48558FB.quest_desc: [
+		"What distinguishes this line:"
+		"- Can glide - long jumps become medium-range flight."
+		"- Divine nature: the highest form of existence in this world."
+		"- Can fly freely - the world from above is yours."
+		"- Spiritual being: no longer bound to a mortal body."
+		"- Dragon blood: kin to the True Dragons."
+	]
+	quest.74822F98455DFF4E.quest_desc: [
+		"Boar-shaped lines - stubborn, tough and with tremendous vitality."
+	]
+	quest.74FE64698345CD54.quest_desc: [
+		"Winged lines - the skies are their territory, their queens are legendary."
+	]
+	quest.76A8301D088248B5.quest_desc: [
+		"Gigantic lines of tremendous physical power."
+	]
+	quest.76E770EF5AF176B1.quest_desc: [
+		"Erect farms (blockhutfarmer + field) and further worker"
+		"huts: forester (lumberjack), miner, fisherman... Each job"
+		"needs its own hut building."
+	]
+	quest.77484D31186D114C.quest_desc: [
+		"Misbirths of magic - unstable, dangerous, fascinating existences."
+	]
+	quest.77BF61AF97EAEB3C.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Can fly freely - the world from above is yours."
+		"- Spawns in spiritual form."
+		"- Spiritual being: no longer bound to a mortal body."
+	]
+	quest.77D9FC72AE26D42F.quest_desc: [
+		"Some wild creatures spawn as buffed unique variants with"
+		"more EP and attributes. The extra skill appraisal_eye"
+		"analyzes them from afar. Canonical one-off characters"
+		"are excluded."
+	]
+	quest.78018525A7C0AD47.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.7B221901867F5476.quest_desc: [
+		"Belonging to this line:"
+		"Vampire, Vampire Lord, Vampire Overcomer, Divine Vampire"
+	]
+	quest.7C51E3C8FEF0A715.quest_desc: [
+		"Names hold power in this world. A monster that receives"
+		"a name grows tremendously - often evolving. The name-giver"
+		"invests part of their own power."
+		"Namings are the foundation of families, subordinates"
+		"and eventually entire nations."
+	]
+	quest.7CCEC1A94445909A.quest_desc: [
+		"What distinguishes this line:"
+		"- Divine nature: the highest form of existence in this world."
+		"- Can fly freely - the world from above is yours."
+		"- Spiritual being: no longer bound to a mortal body."
+	]
+	quest.7DE59BE4646B77D9.quest_desc: [
+		"What distinguishes this line:"
+		"- Construct: no natural hunger, high resilience."
+		"- Slow, yet nearly unstoppable."
+		"- Magic cores: higher forms store enormous magicules."
+	]
+	quest.7EBF5140BC60D01F.quest_desc: [
+		"This line knows ascended forms. Evolution is triggered by the"
+		"evolution mechanics of the world - prerequisites are described"
+		"in the Evolutions chapter of the handbook."
+	]
+	quest.7F681263AE8D3BD7.quest_desc: [
+		"Belonging to this line:"
+		"Enflamed Aberration, Lightning Aberration, Reaper Aberration, Soul Aberration"
+	]
+}

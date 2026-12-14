@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "labyrinthe"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "40E7948CE06EC991"
+	images: [ ]
+	order_index: 23
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:mossy_stone_bricks"
+			}
+			id: "6C367F233DFA1055"
+			rewards: [{
+				id: "1D2A336037FACF88"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "6D531B80D7C949BD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "6ED65C332ED010D9"
+			tasks: [{
+				id: "28E8752231FAC679"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6ED65C332ED010D9"]
+			icon: {
+				id: "minecraft:spawner"
+			}
+			id: "57ED2F75DA138FAB"
+			tasks: [{
+				id: "6357E30AD5A72210"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

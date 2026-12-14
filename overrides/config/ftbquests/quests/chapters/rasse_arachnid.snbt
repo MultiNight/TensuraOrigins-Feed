@@ -1,0 +1,130 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_arachnid"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "25B22E2B578972C8"
+	images: [ ]
+	order_index: 26
+	quest_links: [ ]
+	quests: [
+		{
+			id: "54602A35FCDB57C8"
+			invisible: true
+			tasks: [{
+				id: "54D73C1EC31D583F"
+				race: "tensurahorizons:arachnid"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6CA01E6F96D15772"
+			invisible: true
+			tasks: [{
+				id: "3BF138AFD2297FA7"
+				race: "tensurahorizons:greater_arachnid"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3907A865183A9D0C"
+			invisible: true
+			tasks: [{
+				id: "1C4C559B41ADDD74"
+				race: "tensurahorizons:arachne"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "55727363DB8522F6"
+			invisible: true
+			tasks: [{
+				id: "250A220C845E0419"
+				race: "tensurahorizons:brood_sovereign"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "1C3E5FD2C4C04944"
+			invisible: true
+			tasks: [{
+				id: "0BF9F0F46F6611EF"
+				race: "tensurahorizons:eclipse_broodmother"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "2224EAC11604762F"
+			invisible: true
+			tasks: [{
+				id: "21FDE15711DDB297"
+				race: "tensurahorizons:silk_sovereign"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"54602A35FCDB57C8"
+				"6CA01E6F96D15772"
+				"1C3E5FD2C4C04944"
+				"2224EAC11604762F"
+			]
+			dependency_requirement: "one_completed"
+			id: "308BB6546944DDB0"
+			rewards: [{
+				id: "01FD6E8865A8D7D5"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "2419622CE3F13836"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["308BB6546944DDB0"]
+			id: "76DDA8DE280BA169"
+			tasks: [{
+				id: "301BAAE604616025"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["308BB6546944DDB0"]
+			id: "4955A5CF8CE88744"
+			tasks: [{
+				id: "4B408A7CA0E1E6E7"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4955A5CF8CE88744"]
+			id: "07C60F485BD60BB8"
+			tasks: [{
+				id: "6F7BDD041E1CE825"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

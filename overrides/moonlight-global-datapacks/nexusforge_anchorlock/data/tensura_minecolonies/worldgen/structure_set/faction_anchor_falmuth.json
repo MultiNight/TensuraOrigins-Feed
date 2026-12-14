@@ -1,0 +1,15 @@
+{
+    "structures":  [
+                       {
+                           "structure":  "tensura_minecolonies:faction_anchor_falmuth",
+                           "weight":  1
+                       }
+                   ],
+    "placement":  {
+                      "type":  "minecraft:random_spread",
+                      "spacing":  80,
+                      "separation":  20,
+                      "salt":  1276590921,
+                      "frequency":  0
+                  }
+}

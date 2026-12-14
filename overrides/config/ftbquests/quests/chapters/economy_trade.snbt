@@ -1,0 +1,65 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "economy_trade"
+	group: ""
+	id: "63EF180325165F8B"
+	images: [ ]
+	order_index: 21
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "1D78F09A4C8B8CF6"
+			rewards: [{
+				id: "1209FAC3F34899E7"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "18C511C8D3B3E9C0"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["1D78F09A4C8B8CF6"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "62D8504205B46EF9"
+			rewards: [{
+				id: "66FD1CF8012E0DAC"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "12514E1A7356822D"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["62D8504205B46EF9"]
+			icon: {
+				id: "minecraft:emerald_block"
+			}
+			id: "14F6B0B08879CB1C"
+			rewards: [{
+				id: "540C1F0929572DAF"
+				type: "xp"
+				xp: 350
+			}]
+			tasks: [{
+				id: "78C770726AB1074D"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 14.0d
+		}
+	]
+}

@@ -1,0 +1,57 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "skill_ciel"
+	group: "547A477F91DF9C99"
+	hide_quest_until_deps_complete: true
+	id: "4CF8F0F450F30113"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "07A113D29AB5D496"
+			invisible: true
+			tasks: [{
+				id: "767A1C28938FD9BA"
+				skill: "tensura:ciel"
+				status: "learned"
+				type: "nexusforge_tensura:skill"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B328F210812CCAB"]
+			id: "3108F9EDC93ACA68"
+			rewards: [{
+				id: "234795588D6F4ABD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1083CA74C89DC521"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["270C058AAD5689E7"]
+			id: "4F075C1CE817619B"
+			rewards: [{
+				id: "0E40AB87B571F970"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "7DFD4D5A51681BC0"
+				skill: "tensura:ciel"
+				status: "mastered"
+				type: "nexusforge_tensura:skill"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

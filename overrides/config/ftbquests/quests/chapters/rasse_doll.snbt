@@ -1,0 +1,132 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_doll"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "79107CCC45553081"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6A8E69C2FFB06D4B"
+			invisible: true
+			tasks: [{
+				id: "0E0DC7FA3624D71A"
+				race: "mysticism:arch_doll"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3643EB1BF93A2B81"
+			invisible: true
+			tasks: [{
+				id: "46022E17D44FFEEC"
+				race: "mysticism:chaos_doll"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6E6375CC0FD3A4B3"
+			invisible: true
+			tasks: [{
+				id: "51BACC3A0A3B78D6"
+				race: "mysticism:daemon_doll"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "17693139FD2ECC5C"
+			invisible: true
+			tasks: [{
+				id: "49094133031FB5DB"
+				race: "mysticism:devil_doll"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "10CCB5AE34783EC0"
+			invisible: true
+			tasks: [{
+				id: "5A78D948ACC0E37D"
+				race: "mysticism:greater_doll"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "23E8E323E0128BCA"
+			invisible: true
+			tasks: [{
+				id: "167B43B33BB09191"
+				race: "mysticism:chaos_metalloid"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6A8E69C2FFB06D4B"
+				"3643EB1BF93A2B81"
+				"6E6375CC0FD3A4B3"
+				"17693139FD2ECC5C"
+				"10CCB5AE34783EC0"
+				"23E8E323E0128BCA"
+			]
+			dependency_requirement: "one_completed"
+			id: "043CD3011700EBBD"
+			rewards: [{
+				id: "1D36EEE419D88F78"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "2FBD40CF2BA8A9DF"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["043CD3011700EBBD"]
+			id: "7CCEC1A94445909A"
+			tasks: [{
+				id: "3EB85FF767C144F0"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["043CD3011700EBBD"]
+			id: "48E7E2831DBD0984"
+			tasks: [{
+				id: "4A46211270DEBCFD"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["48E7E2831DBD0984"]
+			id: "4249F716CD050CEC"
+			tasks: [{
+				id: "771D69A87B118CC1"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

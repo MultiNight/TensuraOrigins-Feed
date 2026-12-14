@@ -1,0 +1,192 @@
+[soul_memory]
+	#Permanent Memory capacity awarded by each successful Reset Counter increase.
+	#Default: 2
+	# Default: 2
+	# Range: 0 ~ 1000
+	points_per_reset = 2
+	#Award the bonus below on every Nth successful Reset Counter increase.
+	#Set to 0 to disable interval bonuses.
+	#Default: 5
+	# Default: 5
+	# Range: 0 ~ 1000
+	bonus_interval = 5
+	#Additional permanent Memory capacity awarded at each bonus interval.
+	#Default: 2. Five resets award 12 total M-P.
+	# Default: 2
+	# Range: 0 ~ 1000
+	bonus_points = 2
+
+	[soul_memory.costs]
+		#Memory capacity used by one Common Skill. Default: 1
+		# Default: 1
+		# Range: 0 ~ 1000
+		common_skill = 1
+		#Memory capacity used by one Extra Skill. Default: 2
+		# Default: 2
+		# Range: 0 ~ 1000
+		extra_skill = 2
+		#Memory capacity used by one Unique Skill. Default: 6
+		# Default: 6
+		# Range: 0 ~ 1000
+		unique_skill = 6
+		#Memory capacity used by one Ultimate Skill. Default: 12
+		# Default: 12
+		# Range: 0 ~ 1000
+		ultimate_skill = 12
+		#Memory capacity used by one Aspectual Magic.
+		#Spiritual and Summoning Magic are always excluded.
+		#Default: 2
+		# Default: 2
+		# Range: 0 ~ 1000
+		aspectual_magic = 2
+		#Memory capacity used by one standard Battle Will.
+		#Default: 3
+		# Default: 3
+		# Range: 0 ~ 1000
+		battlewill = 3
+		#Memory capacity used by an advanced or specialty Battle Will, including Five Petals Thrust.
+		#Default: 5
+		# Default: 5
+		# Range: 0 ~ 1000
+		special_battlewill = 5
+
+	[soul_memory.ultimate_limits]
+		#When true, each soul may remember only one Ultimate Skill at a time.
+		#Disable this to restore the Reset Counter-based second Ultimate slot.
+		#Default: true
+		single_ultimate_memory = true
+		#Reset Counter required to remember the first Ultimate Skill.
+		#Default: 5
+		# Default: 5
+		# Range: 0 ~ 1000000
+		first_slot_reset = 5
+		#Reset Counter required to remember a second Ultimate Skill when single_ultimate_memory is false.
+		#Default: 10
+		# Default: 10
+		# Range: 0 ~ 1000000
+		second_slot_reset = 10
+
+[adventurer_rank_xp_requirements]
+	#Adventure XP required to unlock this promotion trial.
+	#Default: 350
+	# Default: 350
+	# Range: 1 ~ 1000000000
+	rankless_to_f = 350
+	#Adventure XP required to unlock this promotion trial.
+	#Default: 725
+	# Default: 725
+	# Range: 1 ~ 1000000000
+	rank_f_to_e = 725
+	#Adventure XP required to unlock this promotion trial.
+	#Default: 1600
+	# Default: 1600
+	# Range: 1 ~ 1000000000
+	rank_e_to_d = 1600
+	#Adventure XP required to unlock this promotion trial.
+	#Default: 3800
+	# Default: 3800
+	# Range: 1 ~ 1000000000
+	rank_d_to_c = 3800
+	#Adventure XP required to unlock this promotion trial.
+	#Default: 10000
+	# Default: 10000
+	# Range: 1 ~ 1000000000
+	rank_c_to_b = 10000
+	#Adventure XP required to unlock this promotion trial.
+	#Default: 22000
+	# Default: 22000
+	# Range: 1 ~ 1000000000
+	rank_b_to_a = 22000
+	#Adventure XP required to unlock this promotion trial.
+	#Default: 48000
+	# Default: 48000
+	# Range: 1 ~ 1000000000
+	rank_a_to_s = 48000
+	#Adventure XP required to unlock this promotion trial.
+	#Default: 85000
+	# Default: 85000
+	# Range: 1 ~ 1000000000
+	rank_s_to_ss = 85000
+
+[condensed_experience_orb]
+	#Maximum Condensed Orbs of Experience that one character may consume.
+	#The allowance resets after every completed Character Reset scroll,
+	#even when the Reset Counter does not increase.
+	#Default: 1
+	# Default: 1
+	# Range: 1 ~ 1000
+	consumption_limit_per_character = 1
+
+[contract_abandonment_costs]
+	#Adventure XP removed when a player at this rank abandons or fails a contract.
+	#The actual loss cannot exceed the player's current Adventure XP.
+	#Set to 0 to disable this rank's abandonment penalty.
+	#Default: 20
+	# Default: 20
+	# Range: 0 ~ 1000000000
+	rankless_xp = 20
+	#Adventure XP removed when a player at this rank abandons or fails a contract.
+	#The actual loss cannot exceed the player's current Adventure XP.
+	#Set to 0 to disable this rank's abandonment penalty.
+	#Default: 50
+	# Default: 50
+	# Range: 0 ~ 1000000000
+	rank_f_xp = 50
+	#Adventure XP removed when a player at this rank abandons or fails a contract.
+	#The actual loss cannot exceed the player's current Adventure XP.
+	#Set to 0 to disable this rank's abandonment penalty.
+	#Default: 120
+	# Default: 120
+	# Range: 0 ~ 1000000000
+	rank_e_xp = 120
+	#Adventure XP removed when a player at this rank abandons or fails a contract.
+	#The actual loss cannot exceed the player's current Adventure XP.
+	#Set to 0 to disable this rank's abandonment penalty.
+	#Default: 250
+	# Default: 250
+	# Range: 0 ~ 1000000000
+	rank_d_xp = 250
+	#Adventure XP removed when a player at this rank abandons or fails a contract.
+	#The actual loss cannot exceed the player's current Adventure XP.
+	#Set to 0 to disable this rank's abandonment penalty.
+	#Default: 375
+	# Default: 375
+	# Range: 0 ~ 1000000000
+	rank_c_xp = 375
+	#Adventure XP removed when a player at this rank abandons or fails a contract.
+	#The actual loss cannot exceed the player's current Adventure XP.
+	#Set to 0 to disable this rank's abandonment penalty.
+	#Default: 600
+	# Default: 600
+	# Range: 0 ~ 1000000000
+	rank_b_xp = 600
+	#Adventure XP removed when a player at this rank abandons or fails a contract.
+	#The actual loss cannot exceed the player's current Adventure XP.
+	#Set to 0 to disable this rank's abandonment penalty.
+	#Default: 850
+	# Default: 850
+	# Range: 0 ~ 1000000000
+	rank_a_xp = 850
+	#Adventure XP removed when a player at this rank abandons or fails a contract.
+	#The actual loss cannot exceed the player's current Adventure XP.
+	#Set to 0 to disable this rank's abandonment penalty.
+	#Default: 1150
+	# Default: 1150
+	# Range: 0 ~ 1000000000
+	rank_s_xp = 1150
+	#Adventure XP removed when a player at this rank abandons or fails a contract.
+	#The actual loss cannot exceed the player's current Adventure XP.
+	#Set to 0 to disable this rank's abandonment penalty.
+	#Default: 1500
+	# Default: 1500
+	# Range: 0 ~ 1000000000
+	rank_ss_xp = 1500
+
+[ftb_quests_compatibility]
+	#Seconds between global fallback scans for newly created TATA FTB quest tasks.
+	#This scan runs once for the server, not once per player, and caches only TATA tasks.
+	#Set to 0 to rely only on FTB's cache-clear event and server quest-file replacement.
+	#Default: 5
+	# Default: 5
+	# Range: 0 ~ 300
+	task_cache_refresh_seconds = 5

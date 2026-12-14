@@ -1,0 +1,14 @@
+{
+  "_comment": "Items in this file unlock while Rankless and remain eligible at every later rank.",
+  "offers": [
+    {"id":"bread","item":"minecraft:bread","minimum_quantity":5,"maximum_quantity":15,"unit_price":1,"currency":"bronze","weight":100,"purchase_limit":1},
+    {"id":"cooked_beef","item":"minecraft:cooked_beef","minimum_quantity":5,"maximum_quantity":15,"unit_price":3,"currency":"bronze","weight":100,"purchase_limit":1},
+    {"id":"coal","item":"minecraft:coal","minimum_quantity":16,"maximum_quantity":32,"unit_price":2,"currency":"bronze","weight":100,"purchase_limit":1},
+    {"id":"copper_ingot","item":"minecraft:copper_ingot","minimum_quantity":16,"maximum_quantity":32,"unit_price":1,"currency":"bronze","weight":100,"purchase_limit":1},
+    {"id":"redstone","item":"minecraft:redstone","minimum_quantity":8,"maximum_quantity":16,"unit_price":2,"currency":"bronze","weight":100,"purchase_limit":1},
+    {"id":"paper","item":"minecraft:paper","minimum_quantity":16,"maximum_quantity":32,"unit_price":1,"currency":"bronze","weight":100,"purchase_limit":1},
+    {"id":"stone","item":"minecraft:stone","minimum_quantity":8,"maximum_quantity":16,"unit_price":1,"currency":"bronze","weight":100,"purchase_limit":1},
+    {"id":"andesite","item":"minecraft:andesite","minimum_quantity":8,"maximum_quantity":16,"unit_price":1,"currency":"bronze","weight":100,"purchase_limit":1},
+    {"id":"torch","item":"minecraft:torch","minimum_quantity":32,"maximum_quantity":64,"unit_price":1,"currency":"bronze","weight":100,"purchase_limit":1}
+  ]
+}

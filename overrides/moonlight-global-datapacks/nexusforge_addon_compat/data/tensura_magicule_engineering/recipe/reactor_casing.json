@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "create:brass_casing"
+    },
+    "W": {
+      "item": "tensura:medium_quality_magic_crystal"
+    }
+  },
+  "pattern": [
+    " W ",
+    "WCW",
+    " W "
+  ],
+  "result": {
+    "count": 4,
+    "id": "tensura_magicule_engineering:reactor_casing"
+  }
+}

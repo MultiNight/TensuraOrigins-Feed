@@ -1,0 +1,56 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_ogre"
+	group: ""
+	hide_quest_until_deps_complete: true
+	id: "0EA09EF85507AC9B"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3B591C6EC1949B8B"
+			invisible: true
+			tasks: [{
+				id: "61B038C604F627B4"
+				race: "tensura:ogre"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "5FF2D579458B7182"
+			rewards: [{
+				id: "0A8CE0262106E249"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3AC38446785C9D8E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5FF2D579458B7182"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
+			id: "17764E02701D00B9"
+			tasks: [{
+				id: "2B5F1AF5101160CD"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

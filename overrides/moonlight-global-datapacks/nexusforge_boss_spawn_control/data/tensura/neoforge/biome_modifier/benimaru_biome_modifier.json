@@ -1,0 +1,10 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [],
+ "spawners": {
+  "type": "trying_to_make_an_addon:benimaru",
+  "weight": 5,
+  "minCount": 4,
+  "maxCount": 4
+ }
+}

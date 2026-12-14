@@ -1,0 +1,115 @@
+#Tensura: Power Limits. Every setting is explained, with examples, in guide.txt in this folder.
+#New here? Read the QUICK START at the top of guide.txt: it says which file and setting does what.
+#This file holds the basics, used in both modes. The other files:
+#  groups.toml  your own groups, their limits, modifiers and team limits (both modes)
+#  sets.toml    how many skills of each type a player can have (sets mode)
+#  points.toml  the point total and prices (points mode)
+#  ep.toml      EP caps (both modes, off by default)
+#Text values go in quotes: mode = "sets", extra = "6-12". Numbers and true/false don't need them.
+#(If quotes are missing the mod adds them when the file is read, and tells ops in chat.)
+[General]
+	#Whether skill limits are used at all. false = every skill rule in this mod is off (limits, groups, bans,
+	#team limits, the Unlearn button), for servers that only want EP caps (ep.toml) or the reincarnation hold.
+	#Players then don't need the mod installed to join; they only miss the EP shown in the skill menu.
+	skillLimits = false
+	#Sets mode or points mode (guide.txt section 1):
+	#  "sets"     a number of skills per type (sets.toml)
+	#  "points"   every skill costs points from one total (points.toml)
+	#  "gamerule" each world picks with the game rule powerLimitsUsePoints (Create New World > Game Rules,
+	#             Tensura Player section, or /gamerule powerLimitsUsePoints true); false = sets, true = points.
+	mode = "gamerule"
+	#What happens when a player has more learned skills than they are allowed (a lowered limit, the mod added mid-game):
+	#"hold" (their newest skills wait until there is room; nothing is lost) or "keep" (nothing is taken away).
+	whenOverLimit = "hold"
+	#Whether players are told in chat when a new skill can't be learned yet.
+	chatNotices = true
+	#Skills (or whole groups) that are never limited and never counted. Example: ["tensura:sage", "cosmetic"]
+	free = []
+	#Skills nobody can learn, except through an admin command. Players who already have one keep it.
+	#Example: ["tensura:predator", "othermod:some_skill"]
+	banned = []
+	#Your own explanation of how skills are limited on this server, shown to any player who runs /powerlimits info
+	#(one line per entry). Leave it empty for a short summary written by the mod.
+	serverInfo = []
+
+#Growth: how every "min-max" number grows, from min (where a player starts) to max. That is the skill limits
+#in sets.toml, group limits, min-max modifiers and the point total. A plain number never changes.
+#A min-max value must be in quotes: extra = "6-12". (guide.txt section 2)
+[Growth]
+	#"evolution" (each evolution along the player's race line; a race with no evolutions gets max) or
+	#"ep" (each EP milestone in epSteps the player has reached). EP caps (ep.toml) always grow with evolution.
+	growWith = "evolution"
+	#With growWith = "ep": the EP milestones. Each one reached moves every min-max number one equal step toward max;
+	#all of them reached = max. The highest EP a player has reached counts, so losing EP never lowers limits.
+	#The default follows Tensura's tiers (enlightened, saint, divine).
+	epSteps = ["100k", "400k", "2m"]
+
+#Unlearning: players make room with the Unlearn button in the skill menu. (guide.txt section 6)
+[Unlearn]
+	#Whether players can unlearn skills.
+	enabled = true
+	#What happens to a skill a player unlearns:
+	#  "lose"  it is gone, and can't be gained again until they use a skill reset scroll (except the skills in canRegain)
+	#  "keep"  it stays in their list unlearned and can be learned again (see relearnPercent)
+	afterUnlearning = "lose"
+	#Only with afterUnlearning = "keep": the percentage (1 to 100) of the normal learning a player redoes to learn an unlearned skill again.
+	relearnPercent = 50
+	#Only with afterUnlearning = "lose": given-up skills that can still be learned again later the normal way (a magic tome,
+	#a battlewill manual, training). Entries: @type or @kind (also @a+b), a skill id, one of your groups, or #tag.
+	#Everything else stays blocked until the player uses a skill reset scroll.
+	canRegain = ["@magic", "@battlewill"]
+
+#Items a player right-clicks to use up. (guide.txt section 9)
+[Items]
+	#"item|limit|amount" raises that limit for good: "minecraft:nether_star|unique|1". The limit can be a skill type, one of your
+	#groups, points, or ep (the EP cap, "minecraft:nether_star|ep|100k"). In points mode an item for a skill type adds points.
+	#"item|respec" sends all of a player's skills back to waiting, free to bring back.
+	#Add |number at the end for how many times one player may use that item: "minecraft:nether_star|unique|1|3" (0 or nothing = no cap).
+	items = []
+
+#Reincarnation hold: give staff time to set up a new player (a role, a kingdom, a class...) before Tensura's
+#first reincarnation. Both holds are off by default; with both on, both must clear. (guide.txt section 8)
+[Reincarnation]
+	#Whether new players are held at their first join until the advancement powerlimits:awaiting_reincarnation
+	#is taken from them: /advancement revoke <player> only powerlimits:awaiting_reincarnation (or /powerlimits release <player>).
+	holdNewPlayers = false
+	#New players with no race are held until they meet one of these entries. Empty = off.
+	#Each entry is written like a modifier condition: & = and, a comma = or, ! = not. "restricted" = an only= modifier applies to them.
+	#Example: ["tag:ember,tag:tide,tag:storm & tag:scout,tag:tank"] = one tag from each list.
+	#Checked again when they join, respawn or earn or lose an advancement, and on /powerlimits refresh.
+	holdUntil = []
+	#What a held player is told (on join, on respawn and when they try to learn a skill). & colour codes work.
+	holdMessage = "&eYour reincarnation is on hold until a staff member sets you up."
+
+#Advanced. The defaults suit almost every server. (guide.txt section 10)
+[Advanced]
+	#Which skills given by a player's own race are free: ["all"], [] for none, or a list of skill types such as ["intrinsic", "resistance"].
+	freeRaceSkills = ["all"]
+	#Whether skills a player saved through a reset with Tensura's Lock are free. When false they count like any other skill.
+	freeSavedSkills = false
+	#Which temporary skills count: "none", "untilDeath" (skills copied by Possession, but not timed ones) or "all".
+	temporarySkills = "untilDeath"
+	#Whether temporary skills that don't count (see temporarySkills) are still kept to a player's only= groups.
+	temporaryFollowsOnly = false
+	#Ways to get a skill that ignore the limits:
+	#  admin          admin commands such as /tensura edit ability grant (/powerlimits give always obeys the limits)
+	#  reincarnation  the skills a player starts with after reincarnating (their unique and race skills)
+	#  awakening      the skills given by becoming a true demon lord or true hero
+	#  race           skills a player's race gives them as it evolves
+	#  spirit         spiritual magic from praying at a Labyrinth Praying Path
+	#  copied         skills taken from others: Predator, Gluttony, Great Sage, Possession, Drain and the like
+	skipLimits = ["admin", "reincarnation", "awakening", "race"]
+	#List of skills that count as more than one toward their type's limit: "modid:skill=2".
+	skillWeights = []
+	#The number of seconds a player waits to switch on a different skill after switching one off, in a group with a switched-on limit.
+	swapCooldownSeconds = 30
+
+#Skills from other mods. (guide.txt section 11)
+[Addons]
+	#The type of skills that don't declare one: "modid:skill=extra", or "modid:*=extra" for a whole mod. "none" = never limited.
+	skillTypes = []
+	#What happens to an addon skill with no learning stage when there is no room for it:
+	#"seal" (kept but unusable until there is room), "deny" (not given) or "allow" (ignores the limits).
+	whenFull = "seal"
+	#List of Java class names (or parts of them); skills granted from those classes ignore the limits.
+	skipLimitsClasses = []

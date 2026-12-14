@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#mysticism:darkness_biome_spawn",
+  "spawners": {
+    "type": "mysticism:shadow_imp",
+    "maxCount": 3,
+    "minCount": 1,
+    "weight": 53
+  }
+}

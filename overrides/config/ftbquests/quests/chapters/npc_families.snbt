@@ -1,0 +1,50 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "npc_families"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "4C8D962CA038E9B3"
+	images: [ ]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			id: "35ED140C0B321996"
+			tasks: [{
+				id: "1A9811CB86C13718"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			id: "26A65366BEDFE23D"
+			rewards: [{
+				id: "0D4D9F798B52E8A9"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "5BF3BA2C81A71113"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 8.0d
+		}
+		{
+			id: "157157991C1B2DE9"
+			rewards: [{
+				id: "055A6CE43AA43FDD"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "7A6398BEDEDF9388"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 8.0d
+		}
+	]
+}

@@ -1,0 +1,29 @@
+#POINTS MODE. Used in points mode (config.toml General.mode). Sets mode ignores this file. (guide.txt section 4)
+#The point total every player has.
+[Points]
+	#A number (fixed) or "min-max" in quotes (grows as the player does, see Growth in config.toml).
+	#The default is close to what the sets.toml limits add up to.
+	total = "100-150"
+
+#What one skill of each type costs. Free skills cost nothing.
+[PointCosts]
+	#The cost of one Unique skill.
+	unique = 12
+	#The cost of one Ultimate skill.
+	ultimate = 20
+	#The cost of one Extra skill.
+	extra = 4
+	#The cost of one Common skill.
+	common = 2
+	#The cost of one Intrinsic skill.
+	intrinsic = 3
+	#The cost of one Resistance skill.
+	resistance = 3
+	#The cost of one Nullification skill.
+	nullification = 5
+	#The cost of one Magic.
+	magic = 2
+	#The cost of one Battlewill.
+	battlewill = 2
+	#Other prices, which win over the ones above: "6 <- ultraspeed_regeneration, black_flame" or "melee_battlewill=3" (skills, groups, or magic and battlewill kinds).
+	other = []

@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_direwolf"
+	group: ""
+	hide_quest_until_deps_complete: true
+	id: "1CEE1BA61EFBEDE8"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0F0CAD1D6C50841F"
+			invisible: true
+			tasks: [{
+				id: "536AC9086138B7F1"
+				race: "mysticism:direwolf"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "353B3D33A6025938"
+			rewards: [{
+				id: "2331313C1E33F7EC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2E10C06E79EA18EB"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
+			id: "4DFDA539C2DFB932"
+			tasks: [{
+				id: "16BF1344F891454A"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,1145 @@
+[modules]
+	#Master switch: reincarnation/potential/rebirth systems
+	reincarnationModule = true
+	#Master switch: dynamic rare-skill rarity tracking
+	skillRarityModule = true
+	#Active playtime tracking (needed for rebirth gate and beginner protection)
+	playtimeTracking = true
+	#Worldgen compatibility verification (Tensura x Terralith/BWG/Tectonic). 
+	#Note: the compatibility itself is data-driven (static biome tag patches in the jar) 
+	#and stays active regardless of this gate - this gate controls the startup audit logging.
+	worldgenCompatModule = true
+
+[potential]
+	#Percent chance for potential 'normal' (spec: 50)
+	# Default: 50.0
+	# Range: 0.0 ~ 100.0
+	normal = 50.0
+	#Percent chance for potential 'talented' (spec: 30)
+	# Default: 30.0
+	# Range: 0.0 ~ 100.0
+	talented = 30.0
+	#Percent chance for potential 'exceptional' (spec: 15)
+	# Default: 15.0
+	# Range: 0.0 ~ 100.0
+	exceptional = 15.0
+	#Percent chance for potential 'genius' (spec: 4)
+	# Default: 4.0
+	# Range: 0.0 ~ 100.0
+	genius = 4.0
+	#Percent chance for potential 'legendary' (spec: 0.9)
+	# Default: 0.9
+	# Range: 0.0 ~ 100.0
+	legendary = 0.9
+	#Percent chance for potential 'anomaly' (spec: 0.1)
+	# Default: 0.1
+	# Range: 0.0 ~ 100.0
+	anomaly = 0.1
+
+[rebirth]
+	#Allow voluntary reincarnation after enough active playtime
+	enabled = true
+	#Active (non-AFK, online) hours required before voluntary rebirth (spec: 72)
+	# Default: 72
+	# Range: 1 ~ 100000
+	requiredActiveHours = 72
+
+[afk]
+	#Seconds without movement/input before a player counts as AFK (no active playtime)
+	# Default: 120
+	# Range: 10 ~ 3600
+	timeoutSeconds = 120
+
+[skillrarity]
+	#Rare skills with dynamic rarity, format: skillid=chancePercent, comma separated. 
+	#Chance halves per existing owner: chance * factor^owners, never exactly zero.
+	#Spec example: great_sage 0.1% with no owner.
+	rareSkills = "tensura:great_sage=0.1,tensura:predator=0.1,tensura:degenerate=0.1,tensura:usurper=0.1,tensura:chosen_one=0.1"
+	#Multiplicative factor per existing owner (spec: 0.5)
+	# Default: 0.5
+	# Range: 0.01 ~ 1.0
+	halfFactor = 0.5
+	#Enforce canon truly-unique ownership for NON-pool ultimate/unique endgame lines only 
+	#(denied at the SKILL_LEARNING hook). Start-pool and rare-configured skills are always 
+	#exempt: alpha.30 spec forbids an absolute ownership cap in the grant system - scarcity 
+	#there comes from dynamic rarity halving alone, never from denial.
+	uniqueEnforcement = true
+	#Seconds between reconciliation scans of online players' learned skills 
+	#(registers missing ownership, detects conflicts).
+	# Default: 60
+	# Range: 10 ~ 3600
+	ownershipScanIntervalSeconds = 60
+	#Evolution-lineage resolution for rarity ownership, format: evolutionId=lineageRootId, comma separated. 
+	#Evolution forms count as their root lineage: an owner of raphael or ciel still counts 
+	#as a great_sage-lineage owner (offline-inclusive), and never counts twice.
+	skillLineageMap = "elitetensura:raphealskill=tensura:great_sage,trnightmare:raphael_knowledge=tensura:great_sage,trnightmare:raphael=tensura:great_sage,trnightmare:raphael_wisdom=tensura:great_sage,tensura:raphael=tensura:great_sage,greatsage:raphael=tensura:great_sage,tensura:ciel=tensura:great_sage,trnightmare:ciel=tensura:great_sage"
+
+[startuniques]
+	#REQ-3.3 start-unique distribution. When enabled, NexusForge rolls the unique count 
+	#at reincarnation completion (75/23/2/0 percent for 0/1/2/3 uniques, alpha.30 mandate) and grants 
+	#them itself with dynamic-rarity weighting. REQUIRES tensura's native grants to be 
+	#off: set skillNumber = 0 in config/tensura/reincarnation_config.toml (validated at 
+	#startup - a warning is logged if native grants appear active).
+	startUniqueModule = true
+	#Percent chance for 0 start uniques (owner mandate 07.12.2026: 0 - every new character starts with at least one)
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	pctZero = 0.0
+	#Percent chance for 1 start unique (owner mandate 07.12.2026: 80)
+	# Default: 80.0
+	# Range: 0.0 ~ 100.0
+	pctOne = 80.0
+	#Percent chance for 2 start uniques (owner mandate 07.12.2026: 20)
+	# Default: 20.0
+	# Range: 0.0 ~ 100.0
+	pctTwo = 20.0
+	#Percent chance for 3 start uniques (alpha.30 mandate: 0 - disabled)
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	pctThree = 0.0
+	#Unique-skill pool for start rolls, comma-separated skill ids. 
+	#Default mirrors tensura's native startingSkills (incl. mysticism additions). 
+	#Skills owned via truly-unique are excluded automatically; rare-configured lineages 
+	#are weighted DOWN by the dynamic rarity factor per existing owner.
+	pool = "tensura:absolute_severance,tensura:analyst,tensura:berserk,tensura:berserker,tensura:bewilder,tensura:chef,tensura:chosen_one,tensura:commander,tensura:cook,tensura:creator,tensura:degenerate,tensura:engorger,tensura:envy,tensura:falsifier,tensura:fighter,tensura:fusionist,tensura:gourmand,tensura:gourmet,tensura:great_sage,tensura:greed,tensura:guardian,tensura:healer,tensura:infinity_prison,tensura:lust,tensura:martial_master,tensura:mathematician,tensura:merciless,tensura:murderer,tensura:musician,tensura:observer,tensura:oppressor,tensura:predator,tensura:pride,tensura:reflector,tensura:researcher,tensura:royal_beast,tensura:reaper,tensura:reverser,tensura:seeker,tensura:seer,tensura:severer,tensura:shadow_striker,tensura:sloth,tensura:sniper,tensura:spearhead,tensura:suppressor,tensura:survivor,tensura:traveler,tensura:thrower,tensura:tuner,tensura:unyielding,tensura:usurper,tensura:villain,tensura:wrath,mysticism:butcher,mysticism:captivator,mysticism:coalescence,mysticism:constant,mysticism:corroder,mysticism:crasher,mysticism:cultivator,mysticism:dreamer,mysticism:gardener,mysticism:hidden_ruler,mysticism:jinchuriki,mysticism:kyurem,mysticism:malleable,mysticism:phaser,mysticism:provider,mysticism:reducer,mysticism:repeater,mysticism:reshiram,mysticism:scholar,mysticism:spiritualist,mysticism:stagnator,mysticism:subjugator,mysticism:victorious_harbinger,mysticism:zekrom"
+
+[truedragon]
+	#REQ-3.5 true-dragon reincarnation. At first reincarnation there is a tiny chance 
+	#the character is reborn as a true dragon instead of the chosen/rolled race, with an 
+	#individual generated name, a random dragon-factor element and the matching factor skill. 
+	#The chance decreases dynamically per existing true dragon in the world (never zero).
+	trueDragonModule = true
+	#Base percent chance for true-dragon reincarnation when no true dragon exists yet (spec: 0.001).
+	# Default: 0.001
+	# Range: 0.0 ~ 100.0
+	baseChancePercent = 0.001
+	#Multiplicative factor per existing true dragon (dynamic decrease, spec 3.5; never zero).
+	# Default: 0.5
+	# Range: 0.01 ~ 1.0
+	halfFactor = 0.5
+	#Race id given to true-dragon reincarnations (trorigins provides the true dragon line).
+	raceId = "trorigins:true_dragon"
+
+[passivegrowth]
+	#REQ-4.2 passive growth. Active players slowly gain magicule/aura CAPACITY; tensura's 
+	#native pipeline converts capacity growth into EP and combat stats. Activity requires 
+	#camera rotation, real interactions or meditation - pure movement does not count 
+	#(defeats water-stream AFK machines). No offline or AFK growth, ever.
+	passiveGrowthModule = true
+	#Base magicule-capacity gain per second of active play before multipliers 
+	#(initial balancing: 0.01/s doubles a human starting pool in roughly 1.5-2h of 
+	#active play; irrelevant next to endgame millions - flat on purpose, no runaway).
+	# Default: 0.01
+	# Range: 0.0 ~ 1000.0
+	magiculePerSecond = 0.01
+	#Base aura-capacity gain per second of active play before multipliers.
+	# Default: 0.01
+	# Range: 0.0 ~ 1000.0
+	auraPerSecond = 0.01
+	#Rate multiplier while meditating (sneaking, stationary, on ground). Meditation is 
+	#the spec-sanctioned active-idle growth form (spec 4.2).
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	meditationMultiplier = 2.0
+	#Optional per-race growth multipliers, comma-separated id=factor 
+	#(e.g. trorigins:true_dragon=2.0). Default for unlisted races: 1.0.
+	raceMultipliers = ""
+
+[spawnsafety]
+	#REQ-3.6 absolute spawn safety. Validates the position after first spawn, 
+	#reincarnation spawn and every respawn against environmental hazards (lava, fire, 
+	#void, drowning), nearby hostile creatures and the ambient magicule density 
+	#(magicule-poison death-loop prevention). Unsafe positions are corrected by a 
+	#spiral search; final fallback is the world spawn (beginner zone). 
+	#War-zone and claim/rights checks are reserved integration points for phase 5/6 
+	#and currently no-ops. There is intentionally NO permanent poison immunity - 
+	#safety comes from position selection, as the spec demands.
+	spawnSafetyModule = true
+	#Maximum ambient magicule density considered safe for spawning. Calibration facts: 
+	#the normal overworld baseline density is ~500 (must be ACCEPTED or no safe position 
+	#exists anywhere); tensura's native minimumMagiculePoison is 1000.0 - below that 
+	#poison is impossible for anyone, so the threshold must stay below 1000. Default 900 
+	#accepts the overworld baseline but rejects hazardous high-density biomes 
+	#(dark forest 1500+, nether/end/tensura dimensions, up to barren land ~45500).
+	# Default: 900.0
+	# Range: 0.0 ~ 100000.0
+	magiculeSafetyThreshold = 900.0
+	#Horizontal scan radius for hostile creatures around a spawn candidate. 
+	#A candidate with any hostile mob inside this radius is unsafe (respawn/first-spawn 
+	#checks only - relog checks ignore creatures so players are not shoved around 
+	#for a zombie wandering past their base).
+	# Default: 16
+	# Range: 0 ~ 64
+	hostileScanRadius = 16
+	#Maximum horizontal radius of the spiral search for a safe replacement position.
+	# Default: 64
+	# Range: 8 ~ 256
+	searchMaxRadius = 64
+	#Ticks after the triggering event before validation runs (lets TRSS/tensura 
+	#finish their own spawn placement first).
+	# Default: 20
+	# Range: 1 ~ 200
+	validationDelayTicks = 20
+	#ALPHA.3 per-player magicule tolerance (REQ-3.6: evaluate by race/EP/magicules/
+	#resistances). Reverse-engineered native formula (ExistenceStorage bytecode): 
+	#poison intensity = density / (maxMagicule x 4) vs resistance. A position is 
+	#safe for the player when density < maxMagicule x thisMultiplier x (1+resistLevel), 
+	#floored at the fixed magiculeSafetyThreshold so weak players keep the old floor.
+	# Default: 4.0
+	# Range: 0.1 ~ 1000.0
+	magiculeCapacityMultiplier = 4.0
+	#Skill ids counting as magicule-poison resistance level +1 each (comma separated).
+	magiculeResistSkills = "tensura:abnormal_condition_resistance,tensura:poison_resistance"
+	#Skill ids granting full magicule-poison immunity - density check skipped entirely.
+	magiculeNullifySkills = "tensura:abnormal_condition_nullification,tensura:poison_nullification"
+	#Skill ids making fire/lava/magma hazards survivable (resistance level).
+	heatResistSkills = "tensura:fire_attack_resistance,tensura:heat_resistance,tensura:thermal_fluctuation_resistance"
+	#Skill ids making fire/lava/magma hazards fully irrelevant for spawn safety.
+	heatNullifySkills = "tensura:fire_attack_nullification,tensura:heat_nullification,tensura:thermal_fluctuation_nullification"
+	#EP at which ordinary hostile creatures stop counting as a spawn danger 
+	#(a strong player does not die to a stray zombie; epic/legendary boss-type 
+	#presences still count - anything monstrous enough is out of scope here). 
+	#0 disables the EP-based creature exemption.
+	# Default: 100000.0
+	# Range: 0.0 ~ 1.0E9
+	strongCreatureEpThreshold = 100000.0
+
+[creationprotection]
+	#Urgent correction mandate: character-creation and spawn protection. While a player 
+	#is creating their character (first join until first race choice, and again during 
+	#voluntary rebirth) they are fully damage-immune on every vector - standard damage, 
+	#tensura's spiritual bypass, harmful effects (incl. magicule poison), hunger - and 
+	#physically isolated in the sealed overworld safe zone. Offensive actions, interactions 
+	#and item use are blocked during creation so the protection cannot be exploited.
+	creationProtectionModule = true
+	#Spawn protection after character creation completes. Starts when the player 
+	#actually arrives in the world (after the race-based spawn placement), never before.
+	# Default: 60
+	# Range: 0 ~ 3600
+	arrivalProtectionSeconds = 60
+	#Login protection for established characters. Skipped entirely when the player 
+	#logged out while in combat (anti combat-logging). Offensive actions drop it early.
+	# Default: 10
+	# Range: 0 ~ 600
+	loginProtectionSeconds = 10
+	#Combat recency window for the combat-logging decision: logging out within this 
+	#many seconds after the last combat involvement marks the next login unprotected.
+	# Default: 30
+	# Range: 5 ~ 300
+	combatLogWindowSeconds = 30
+
+[experienceskills]
+	#REQ-4.3 experience-driven skill genesis (alternative acquisition model). 
+	#IMPORTANT: tensura 2.x already implements a complete native resistance-learning 
+	#system - resistances are granted unawakened (negative mastery) at reincarnation 
+	#and awaken through damage exposure (verified: mastery -500 -> -499 by exposure, 
+	#damagePoint accumulation, tiered requirements easy/medium/hard, big hits grant 
+	#direct learning points). That native system is the primary REQ-4.3 mechanism. 
+	#This module is an ALTERNATIVE model for servers that empty tensura's 
+	#learnableResistances list: damage exposure grants the resistance skill itself. 
+	#Disabled by default - running both creates redundant competing grant paths. 
+	#Points scale with damage taken but only accrue while the player counts as ACTIVE; 
+	#never grants a skill the player already learned; never twice per incarnation.
+	experienceSkillModule = false
+	#Damage-type experience mappings: damagetype=skillid=threshold, comma separated. 
+	#Threshold = accumulated damage points needed (1 heart = 2 points, min 1 per hit). 
+	#Defaults follow the spec's fire-example with conservative grind times.
+	mappings = "minecraft:in_fire=tensura:flame_attack_resistance=150,minecraft:on_fire=tensura:flame_attack_resistance=150,minecraft:lava=tensura:heat_resistance=100,minecraft:hot_floor=tensura:heat_resistance=150,minecraft:freeze=tensura:cold_resistance=120,minecraft:lightning_bolt=tensura:electricity_resistance=80,minecraft:magic=tensura:magic_resistance=150,minecraft:indirect_magic=tensura:magic_resistance=150"
+
+[affinities]
+	#REQ-4.5 elemental affinities. Each incarnation rolls 1-2 innate affinities after 
+	#race completion (random element + base value scaled by natural potential), race 
+	#mappings add more. Affinities grow through active USE of elemental damage and are 
+	#never limited to a single element. Outgoing elemental damage is multiplied by 
+	#(1 + affinity/divisor).
+	affinityModule = true
+	#Probability of a second innate element at the reincarnation roll.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	secondElementChance = 0.5
+	#Race affinity bonuses: raceid=element=bonus, comma separated.
+	#Consulted at the reincarnation roll in addition to the random innates.
+	raceMappings = "trorigins:true_dragon=flame=25.0,tensura:salamander=flame=30.0,tensura:merfolk=water=30.0"
+	#Training rate multiplier. Per damaging hit the affinity grows by 
+	#min(amount/100, 0.5) x rate. 1.0 = slow natural growth.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	trainingRate = 1.0
+	#Soft cap for training-only growth (innate/evolution/spirit sources may exceed it).
+	# Default: 100.0
+	# Range: 1.0 ~ 100000.0
+	trainingCap = 100.0
+	#Damage effect divisor: multiplier = 1 + affinity/divisor. 200 = +50% at affinity 100.
+	# Default: 200.0
+	# Range: 1.0 ~ 100000.0
+	divisor = 200.0
+
+[learnpace]
+	#alpha.24 balancing mandate: learning-point gain rate per skill class, as a
+	#fraction of the native speed. Intrinsic/racial skills always stay at 1.0
+	#(mandate: angeborene Rassenfaehigkeiten unveraendert). Applies to the
+	#learning-progress phase (learning points) - acquisition requirements are
+	#paced separately through the native tensura/addon configs.
+	#common skills: default 0.5 (50%).
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	commonRate = 0.6
+	#normal magic learning rate. Default 0.5 (50%).
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	magicRate = 0.6
+	#resistance learning rate for the COREMOD-side gain scaling. Default 1.0 because
+	#the 35% mandate is already applied natively (resistance_config.toml point
+	#requirements x2.857) - both levers hit the SAME pipeline and would compound.
+	#Only lower this if the native requirement scaling is reverted.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	resistanceRate = 1.0
+	#extra skills: default 0.3 (30%).
+	# Default: 0.4
+	# Range: 0.0 ~ 1.0
+	extraRate = 0.4
+	#unique skills: default 0.15 (15%).
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	uniqueRate = 0.25
+	#ultimate skills: default 0.1 (10%).
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	ultimateRate = 1.0
+	#god-class ultimate skills: default 0.05 (5%).
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	godUltimateRate = 1.0
+	#Skill ids of god-class ultimates (comma separated). Native configs have no
+	#god-class distinction - this list is the server-side configurable source.
+	godUltimates = "trnightmare:azathoth,trnightmare:yog_sothoth,trnightmare:shub_niggurath,trnightmare:veldanava"
+	#AFK anti-farming gate: while a player shows no activity (no movement, no camera
+	#movement, no interaction) for afkTimeoutSeconds, learning-point AND mastery
+	#gains pause. Legitimate passive abilities are unaffected while the player is
+	#active - the gate only suspends unattended automatic accumulation.
+	afkGate = true
+	#seconds without any activity before the AFK gate engages.
+	# Default: 300
+	# Range: 30 ~ 7200
+	afkTimeoutSeconds = 300
+	#diagnostic logging of every learning-point event (skill, delta, rate, gate).
+	#verbose - enable only for pacing verification/balancing work.
+	debugLog = false
+	#alpha.25 mandate: one bonus unique skill as reward for a fully completed
+	#reset-counter challenge (native tensura mechanic). On server start, if the
+	#resetCounterBonusUnique gamerule is 0 it is set to 1, so each completed challenge
+	#yields exactly one bonus unique. Ordinary reset scrolls stay unaffected.
+	resetCounterBonusUnique = true
+	#alpha.26 mandate: native labyrinth rematch mechanic - the elemental colossus
+	#respawns after defeat so every player can complete the reset-counter challenge
+	#without permanently removing a unique boss. Enforces the colossusRespawn
+	#gamerule to true at server start.
+	colossusRespawn = true
+	#master switch for all diagnostic/NF-DIAG logging output.
+	#disable before release to suppress development-only log lines.
+	diagnosticLogging = false
+	#master switch for test/admin commands (skillbind, skillpress, learnstate,
+	#trfriendship test parameters, setmastery, testrequest, testclear).
+	enableTestCommands = true
+
+[protection]
+	#REQ-5.x grief protection for official places. Zone model: OPAC server claims.
+	#Increment 1: zone resolution + probe audit; enforcement vectors land incrementally
+	#driven by probe evidence and the protection test matrix.
+	protectionModule = true
+	#FTB Quests integration: custom task types (race/skill/ep/awakening) with live
+	#auto-submit so reincarnation/evolution unlock chapters without relog.
+	#Inert when ftbquests is not installed.
+	questModule = true
+	#Probe audit logging (REQ-5.3 protocol): log damage events inside official zones
+	#with full attribution detail for the empirical gap analysis. No gameplay effect.
+	probeAuditLogging = true
+	#Claim grief enforcement (P0 mandate): block the tensura vectors that bypass
+	#SkillGriefEvent/claim bridges inside ANY OPAC claim (player, party or server).
+	#Covered: black fire spread, charybdis core devour, IGiantMob block breaking,
+	#tensura NPC profession work inside player claims. Standard skill grief stays
+	#gated by the tensura_opac bridge; vanilla vectors by OPAC/FTB natives.
+	claimGriefProtection = true
+
+[sealedCave]
+	#Guaranteed anime world generation: canonical landmarks (goblin/orc/lizardman/
+	#dwarf villages, labyrinth tree, warp pads) are placed once per world at
+	#anime-geography positions relative to spawn. Retrofit-safe: prefers chunks
+	#not yet generated on disk, never overwrites player builds knowingly.
+	canonicalWorldModule = true
+	#Veldora's sealed cave: unique-per-world story location. Generates once in the
+	#nearest suitable forest biome, fully grief-protected, hosts the one original
+	#sealed veldora. Part of the dynamic anime timeline.
+	sealedCaveModule = true
+	#Max horizontal distance from world spawn scanned for the cave location.
+	# Default: 4000
+	# Range: 500 ~ 20000
+	searchRadius = 4000
+	#Minimum horizontal distance from world spawn so the cave is not trivially close.
+	# Default: 800
+	# Range: 0 ~ 10000
+	minDistance = 800
+	#Y level of the cave center (deep underground; magicule atmosphere).
+	# Default: -32
+	# Range: -60 ~ 32
+	depth = -32
+	#Extra protection margin in blocks around the cave volume (anti-tunneling).
+	# Default: 8
+	# Range: 0 ~ 64
+	protectMargin = 8
+	#ALPHA.3 seal-analysis skill rates: skillid=percentPerMinute, comma separated. 
+	#Great Sage line is fastest but NOT the only way (mandate: alternative skills 
+	#must offer a real path - analyst/observer/scholar type skills are slower but 
+	#sufficient). Analysis accrues while the player stands inside the seal chamber 
+	#and owns the skill.
+	analysisSkillRates = "trnightmare:raphael=8.0,tensura:great_sage=3.0,tensura:sage=2.5,tensura:mathematician=0.8,trnightmare:investigator=0.8,tensura:analyst=0.6,tensura:observer=0.5,mysticism:scholar=0.5"
+	#Analysis percent required before the seal can be released.
+	# Default: 100
+	# Range: 1 ~ 100
+	analysisRequired = 100
+	#Friendship points required before the seal can be released (same player).
+	# Default: 50
+	# Range: 1 ~ 100000
+	friendshipRequired = 50
+	#Gift items veldora accepts (canon: he loves manga/books and treats): 
+	#itemid=points, comma separated. One gift per item per interaction.
+	friendshipItems = "minecraft:book=5,minecraft:writable_book=8,minecraft:written_book=8,minecraft:cookie=4,minecraft:cake=6,minecraft:honey_bottle=4"
+	#Friendship points per conversation (right-click without gift), cooldown-gated 
+	#internally so chatting cannot be spammed.
+	# Default: 1
+	# Range: 0 ~ 100
+	friendshipChatPoints = 1
+	#Warn players entering the high-magicule zone (chat + actionbar, cooldown-gated). 
+	#Lore-correct mitigation after the first field test killed an unprepared player 
+	#in seconds - the lethality itself stays (canon), the surprise goes.
+	magiculeWarning = true
+	#V7 STEP 14: skills granted deterministically when a player's Veldora seal
+	#analysis reaches 100 percent (no second dice roll). Only actually copyable
+	#abilities; native Truly-Unique ownership still applies. Empty = no grants.
+	analysisGrantSkills = "tensura:infinity_prison,tensura:black_lightning"
+	#V7 alpha.95: skills that are truly Veldora-exclusive (no native birth/random pool entry).
+	#Only these are kept out of every random source (reincarnation pools, books, rolls).
+	#Native pool skills such as tensura:infinity_prison stay obtainable through their native routes.
+	#Analysis rewards (analysisGrantSkills) are unaffected.
+	exclusiveSkills = "trnightmare:veldora_lord_of_storms"
+
+[backups]
+	#Automatic world+playerdata backups (mandate alpha.3: every 6 hours). 
+	#Copies the world folder into backups/nexusforge-auto/<timestamp> after a full 
+	#server save, excluding session.lock. Copy runs async; expect brief io load, 
+	#no tick freeze beyond the save itself.
+	enabled = true
+	#Hours between automatic backups (mandate: 6).
+	# Default: 6.0
+	# Range: 0.25 ~ 168.0
+	intervalHours = 6.0
+	#How many automatic backups to keep (oldest rotated out).
+	# Default: 8
+	# Range: 1 ~ 100
+	keepCount = 8
+
+[kingdom]
+	#Settlement development stages on top of MineColonies (mandate: 7 configurable 
+	#stages Lager -> Dorf -> Grossdorf -> Kleinstadt -> Grossstadt -> Koenigreich -> 
+	#Grossnation). Event-driven via the minecolonies event bus; inert when minecolonies 
+	#is absent. There is NO hard size cap - stages are pure thresholds.
+	kingdomModule = true
+	#Canonical anime kingdoms (mandate STEP 1): founds populated MineColonies 
+	#colonies at the canonical anchor sites plus band-scanned positions for 
+	#nations without monuments (blumund, ingrassia, sarion, eurazania, ulgrasia). 
+	#Permanent and unique per world; inert without minecolonies+structurize.
+	animeKingdomModule = true
+	#Dynamic anime timeline (mandate STEPs 2-3): unique rimuru npc, 
+	#precondition-driven stage machine (cave -> goblins -> naming -> tempest), 
+	#player actions influence the story. Requires minecolonies.
+	animeTimelineModule = true
+	#Seconds between evaluations of colonies marked dirty by colony events.
+	# Default: 120
+	# Range: 5 ~ 3600
+	evalIntervalSeconds = 120
+	#Every Nth evaluation cycle also re-marks ALL colonies (reconciles config edits 
+	#and non-evented changes).
+	# Default: 10
+	# Range: 1 ~ 1000
+	fullScanEveryCycles = 10
+	#Thresholds for stage Lager. Format: metric:minValue, comma separated. 
+	#Metrics: citizens (absolute), housing (capacity), food/resources/infrastructure/
+	#security/economy/administration (building level sums), diplomacy (relations count).
+	lager = "citizens:1,administration:1"
+	#Thresholds for stage Dorf.
+	dorf = "citizens:4,housing:5,food:2,administration:1"
+	#Thresholds for stage Grossdorf.
+	grossdorf = "citizens:10,housing:12,food:5,resources:2,infrastructure:2,security:2,administration:2"
+	#Thresholds for stage Kleinstadt.
+	kleinstadt = "citizens:20,housing:24,food:9,resources:6,infrastructure:5,security:5,economy:2,administration:3"
+	#Thresholds for stage Grossstadt.
+	grossstadt = "citizens:40,housing:48,food:15,resources:12,infrastructure:10,security:10,economy:6,administration:4"
+	#Thresholds for stage Koenigreich (diplomacy 1+ needs v2 relations).
+	koenigreich = "citizens:80,housing:95,food:25,resources:20,infrastructure:18,security:15,economy:12,administration:5,diplomacy:1"
+	#Thresholds for stage Grossnation.
+	grossnation = "citizens:160,housing:190,food:40,resources:32,infrastructure:30,security:25,economy:20,administration:5,diplomacy:3"
+	#Building ids (namespace:path) counting into the FOOD metric as level sums. 
+	#Minecolonies defaults verified against 1.1.1420 registry names.
+	foodBuildings = "minecolonies:farmer,minecolonies:fisherman,minecolonies:cook,minecolonies:kitchen,minecolonies:baker,minecolonies:cowboy,minecolonies:chickenherder,minecolonies:shepherd,minecolonies:swineherder,minecolonies:plantation,minecolonies:beekeeper,minecolonies:rabbithutch"
+	#Building ids counting into RESOURCES.
+	resourcesBuildings = "minecolonies:miner,minecolonies:lumberjack,minecolonies:sawmill,minecolonies:crusher,minecolonies:sifter,minecolonies:stonemason,minecolonies:concretemixer,minecolonies:netherworker"
+	#Building ids counting into INFRASTRUCTURE.
+	infrastructureBuildings = "minecolonies:warehouse,minecolonies:deliveryman,minecolonies:builder,minecolonies:mechanic"
+	#Building ids counting into SECURITY.
+	securityBuildings = "minecolonies:guardtower,minecolonies:barracks,minecolonies:barrackstower,minecolonies:archery,minecolonies:combatacademy,minecolonies:gatehouse"
+	#Building ids counting into ECONOMY (trade post addon + craft-commerce).
+	economyBuildings = "mctradepost:marketplace,mctradepost:station,mctradepost:outpost,mctradepost:resort,mctradepost:recycling,mctradepost:petshop,minecolonies:tavern"
+	#Building ids counting into ADMINISTRATION (civic).
+	administrationBuildings = "minecolonies:townhall,minecolonies:university,minecolonies:school,minecolonies:library,minecolonies:hospital"
+
+[awakening]
+	#Unique awakening rewards (owner mandate 07.12.2026): reaching Demon Lord Seed, Hero's Egg,
+	#True Demon Lord or True Hero rolls ONCE per incarnation for one extra unique from the start
+	#pool (dynamic rarity, no blocked/owned skills, free of EP/magicule/soul cost). A lost roll
+	#is final; an owed unique is retried until granted. Independent of native evolutions.
+	#Achievements an incarnation held before alpha.63 are stamped LEGACY (no automatic payout).
+	awakeningModule = true
+	#Percent chance on Demon Lord Seed
+	# Default: 50.0
+	# Range: 0.0 ~ 100.0
+	pctDemonLordSeed = 50.0
+	#Percent chance on Hero's Egg
+	# Default: 50.0
+	# Range: 0.0 ~ 100.0
+	pctHeroEgg = 50.0
+	#Percent chance on True Demon Lord awakening
+	# Default: 100.0
+	# Range: 0.0 ~ 100.0
+	pctTrueDemonLord = 100.0
+	#Percent chance on True Hero awakening
+	# Default: 100.0
+	# Range: 0.0 ~ 100.0
+	pctTrueHero = 100.0
+
+[greatSageSage]
+	#V6.1 STEP Z05 owner decision: every owner of the unique skill tensura:great_sage
+	#automatically also receives the extra skill tensura:sage (players and NPCs, granted
+	#retroactively, free of magicule/soul cost, never replacing an existing Sage or its
+	#mastery). Disable only if a future native evolution already covers the pairing.
+	greatSageGrantsSage = true
+
+[namingEvolution]
+	#When naming evolves a player and several legitimate branches exist (native naming
+	#evolution + next evolutions whose non-EP requirements are already met), the player
+	#chooses (tracked evolution from the evolution menu, else chat buttons) instead of
+	#receiving the race hard-coded by the race class. false = native single-path behaviour.
+	playerChoosesBranch = true
+
+[entityGuard]
+	#alpha.34 P0: tensura CloneEntity instances spawned with life = -1 are
+	#immortal-by-design and their skillHandling() exits early once the owner is
+	#gone - orphaned combat clones persist forever. Any immortal clone without a
+	#living owner for longer than this many ticks is removed (default 6000 = 5 min).
+	#Legit clones with a living owner are untouched. 0 disables the guard.
+	# Default: 6000
+	# Range: 0 ~ 72000
+	cloneOrphanTimeoutTicks = 6000
+	#alpha.34 anti-soul-farm: tensura grants souls for every player kill
+	#with no repetition check, so a cooperating pair (or an alt) could farm
+	#the same victim indefinitely. Kills of the same victim beyond this count
+	#inside playerKillSoulWindowHours grant zero souls. Does not affect EP.
+	#0 disables the guard.
+	# Default: 3
+	# Range: 0 ~ 1000
+	repeatedPlayerKillSoulLimit = 3
+	#Rolling window (hours) for the repeated player-kill soul limit above.
+	# Default: 24
+	# Range: 1 ~ 168
+	playerKillSoulWindowHours = 24
+	#alpha.41 P0: player clones (tensura CloneEntity, ifrit/rimuru clones,
+	#mysticism jinchuriki/relapse clones, trnightmare shadow/wood/spore/dragon
+	#clones) are transient combat copies, not NPCs. When enabled they are
+	#excluded from NPC systems (trnightmare subordinate life / quests,
+	#NexusForge NpcLife profiles and family simulation). Clone combat and
+	#lifetime behaviour are untouched.
+	cloneNpcGate = true
+
+[canon]
+	#Canon-only content gate (alpha.33 content audit). Races/skills listed here - plus
+	#everything trnightmare's own content_groups.toml disables - can no longer be
+	#obtained: they are removed from the start/random race pools and every SET_RACE
+	#(selection, random roll, evolution, reset, reincarnation) and UNLOCK_SKILL onto
+	#them is vetoed. Existing characters are NOT force-migrated by this gate.
+	canonGate = true
+	#Blocked race ids (comma separated). Patterns: exact id, 'namespace:*', or
+	#'namespace:*part*' substring. Origin of every default entry: CONTENT_AUDIT.md
+	blockedRaces = "elitetensura:*saiyan*,elitetensura:kami,tensura_olympus:*,mysticism:arch_doll,mysticism:ascended,mysticism:bound_enlightenment,mysticism:chaos_doll,mysticism:chaos_metalloid,mysticism:daemon_doll,mysticism:devil_doll,mysticism:dissonance_deity,mysticism:divine_excelsius,mysticism:divine_inferius,mysticism:divine_tengu,mysticism:empty,mysticism:enflamed_aberration,mysticism:field_officer,mysticism:forgotten,mysticism:general,mysticism:greater_doll,mysticism:heavenly_restriction,mysticism:amped_guitar_wolf,mysticism:guitar_wolf,mysticism:lightning_aberration,mysticism:reaper_aberration,mysticism:rimeblight_hydra,mysticism:sculk_worm,mysticism:soul_aberration,mysticism:soul_shrieker,mysticism:staff_officer,mysticism:sundeity_loong,mysticism:sunfire_lindwurm,mysticism:tengu,mysticism:tengu_saint,mysticism:violence_deity,mysticism:warden,mysticism:whole,tensurahorizons:astral_archon,tensurahorizons:blazing_phoenix,tensurahorizons:dawn_phoenix,tensurahorizons:eternal_behemoth,tensurahorizons:eternal_phoenix,tensurahorizons:fate_weaver,tensurahorizons:greater_phoenix,tensurahorizons:greater_serpentfolk,tensurahorizons:inferno_phoenix,tensurahorizons:lesser_phoenix,tensurahorizons:naga,tensurahorizons:phoenix,tensurahorizons:radiant_phoenix,tensurahorizons:serpentfolk,tensurahorizons:solar_phoenix,traddon:diamond_sovereign,traddon:geode_golem,traddon:prism_knight,traddon:shardling,trnightmare:apewolf,trnightmare:apewolf_oni,trnightmare:black_hearted_sage_beast,trnightmare:calamity_sage_beast,trnightmare:chaos_born_sage_beast,trnightmare:dark_apewolf_oni,trnightmare:dark_sage_beast,trnightmare:divine_enroki,trnightmare:einherjar,trnightmare:enlightened_sage_beast,trnightmare:enroki,trnightmare:flame_keeper_sage_beast,trnightmare:holy_goat_sage_beast,trnightmare:lion_demon_sage_beast,trnightmare:monkey_king_calamity,trnightmare:sage_beast,trnightmare:saint_sage_beast,trnightmare:shadowed_sage_beast,trnightmare:soul_beast,trnightmare:trickster_sage_beast"
+	#Blocked skill ids (comma separated, same pattern syntax as blockedRaces).
+	blockedSkills = "elitetensura:kaioken,elitetensura:kamehameha,elitetensura:ssj1_skill,elitetensura:greatapetransformation,elitetensura:kami,elitetensura:*example_*,tensura_olympus:*,mysticism:jinchuriki,mysticism:kyurem,mysticism:reshiram,mysticism:zekrom,elitetensura:ancient_soul,elitetensura:basiliskskin_ultimate,elitetensura:brain,elitetensura:crocodile_skin,elitetensura:gaia,elitetensura:gravity_well,elitetensura:hecate,elitetensura:hephaestus,elitetensura:iron_resolve,elitetensura:mechanical_eyes,elitetensura:mechanical_hands,elitetensura:scavenger,elitetensura:static_chain,elitetensura:voidedge,elitetensura:voidsovereign,greatsage:venuzdonoa,tensuraallthebosses:snowgrave,traddon:crystal_dust,traddon:devastator,traddon:photon_blade,traddon:refractive_shell,traddon:resonant_core,traddon:total_reflection,elitetensura:ouroboros,trnightmare:avalon,trnightmare:paper_butterflies,trnightmare:paper_sea,trnightmare:paper_shuriken,trnightmare:paper_wings"
+	#Blocked non-player entity types (same pattern syntax). They can neither spawn nor be
+	#loaded from saved chunks - existing instances vanish on chunk load (safe cleanup).
+	#mysticism:uncontrolled_jinchuriki: Naruto content; self-replicating owner-less clones,
+	#14 live watchdog crashes 02./03.12.2026. Rest: crossover FX echoes + canon audit 03.12.
+	blockedEntities = "mysticism:uncontrolled_jinchuriki,elitetensura:gaia_spike,elitetensura:gravebound_colossus,elitetensura:gravity_well,elitetensura:kamehameha_beam,elitetensura:lich_boss,elitetensura:void_bolt,greatsage:venuzdonoa,mysticism:enkidu,mysticism:gate,mysticism:kamui_portal,mysticism:tailed_beast_bomb,tensura_olympus:*,tensuraallthebosses:flowery,tensuraallthebosses:noelle,tensuraallthebosses:oppressor,tensuraallthebosses:setsuna,trnightmare:albion_shot,trnightmare:asriel_beam,trnightmare:asriel_fire_rain,trnightmare:asriel_fireball,trnightmare:asriel_lightning,trnightmare:asriel_small_star,trnightmare:asriel_star,trnightmare:baruja_ritual,trnightmare:basquias,trnightmare:black_flash,trnightmare:boundless_aka,trnightmare:boundless_ao,trnightmare:boundless_murasaki,trnightmare:bravery_fist,trnightmare:chaos_saber_star,trnightmare:chastiefol,trnightmare:darrenheart,trnightmare:determination_ray,trnightmare:determination_slash,trnightmare:enkidu_chain,trnightmare:enuma_elish_beam,trnightmare:gaster_ray,trnightmare:gate_of_babylon,trnightmare:goner_diamond,trnightmare:grey_demon_spell,trnightmare:hyper_goner,trnightmare:justice_beam,trnightmare:kindness_shield,trnightmare:merlin_projection,trnightmare:patience_blast,trnightmare:red_sun_beam,trnightmare:staff_officer,trnightmare:sun_wheel_vfx"
+	#When false, only the curated reincarnation_config startingRaces/randomRaces
+	#lists (minus blocked races) are offered; auto-detected addon base races are
+	#logged but never offered until they passed a canon review.
+	autoDetectStartRaces = false
+
+[skillbooks]
+	#Skill study-book drop system (alpha.64): NexusForge-owned drops for
+	#tensura_skill_books study books - fishing, structure chests, monster kills
+	#and participation-based boss rewards. The native mod's own loot config
+	#stays empty; all drop logic lives here.
+	enabled = true
+	#Total percent chance that one fishing catch yields a study book
+	#(before Luck of the Sea). Internal split is fishingSplit; never Unique.
+	# Default: 5.0
+	# Range: 0.0 ~ 100.0
+	fishingBaseChance = 5.0
+	#Percent added to the fishing book chance per Luck of the Sea level.
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	fishingLuckPerLevel = 1.0
+	#Weights inside a successful fishing book roll: common,extra,resistance.
+	fishingSplit = "60,20,20"
+	#Book chances per source, absolute percent, exclusive categories in order
+	#common,extra,resistance,unique - one roll, at most one book.
+	#normalMonster: killed hostile mobs that are neither rare monsters nor bosses.
+	normalMonster = "0.1,0,0,0"
+	#Same format: rare/elite monsters (entity tag).
+	rareMonster = "5,2,2,0"
+	#Same format: ordinary structure/dungeon chests.
+	dungeonChest = "10,5,5,0"
+	#Same format: rare treasure/vault chests.
+	rareTreasureChest = "15,10,5,0"
+	#Same format: end-game/boss-structure chests.
+	endgameChest = "20,10,5,0.5"
+	#Same format: tensura-family boss kills.
+	tensuraBoss = "20,15,10,0"
+	#Same format: tensuraallthebosses world bosses.
+	worldBoss = "30,20,15,2"
+	#Same format: ramiris labyrinth floor bosses (tag).
+	ramirisFloorBoss = "25,15,10,1"
+	#LootTable ids rolled as dungeon chests (comma separated). Only unambiguous
+	#top-level structure chests qualify - nested injection sub-tables (fd_*,
+	#*:inject/*, loot_addons) are deliberately absent so a container roll never
+	#counts twice.
+	dungeonChestTables = "minecraft:chests/abandoned_mineshaft,minecraft:chests/desert_pyramid,minecraft:chests/jungle_temple,minecraft:chests/jungle_temple_dispenser,minecraft:chests/stronghold_corridor,minecraft:chests/stronghold_crossing,minecraft:chests/stronghold_library,minecraft:chests/woodland_mansion,minecraft:chests/nether_bridge,minecraft:chests/bastion_bridge,minecraft:chests/bastion_hoglin_stable,minecraft:chests/bastion_other,minecraft:chests/underwater_ruin_big,minecraft:chests/underwater_ruin_small,minecraft:chests/shipwreck_map,minecraft:chests/shipwreck_supply,minecraft:chests/pillager_outpost,minecraft:chests/igloo_chest,minecraft:chests/ruined_portal,minecraft:chests/simple_dungeon,minecraft:chests/trial_chambers/corridor,minecraft:chests/trial_chambers/entrance,minecraft:chests/trial_chambers/intersection,minecraft:chests/trial_chambers/intersection_barrel,minecraft:chests/trial_chambers/supply,minecraft:chests/trial_chambers/reward,minecraft:chests/trial_chambers/reward_common,minecraft:chests/trial_chambers/reward_ominous_common,kaisyn:outpost/common/armory,kaisyn:outpost/common/food,tensura:chests/acacia_goblin_village,tensura:chests/birch_goblin_village,tensura:chests/buried_wizard_tower,tensura:chests/burnt_wizard_tower,tensura:chests/dwarf_dojo,tensura:chests/dwarf_farm,tensura:chests/dwarf_fisherman,tensura:chests/dwarf_guard,tensura:chests/dwarf_home,tensura:chests/dwarf_library,tensura:chests/dwarf_lumberjack,tensura:chests/dwarf_magic_trainer,tensura:chests/dwarf_market,tensura:chests/dwarf_merchant,tensura:chests/dwarf_royal_tower,tensura:chests/dwarf_smithy,tensura:chests/frozen_wizard_tower,tensura:chests/goblin_tower,tensura:chests/hell_ruins,tensura:chests/jungle_goblin_village,tensura:chests/lizardman_bedroom,tensura:chests/lizardman_jail,tensura:chests/lizardman_mess_hall,tensura:chests/lizardman_smithy,tensura:chests/lizardman_storage,tensura:chests/lizardman_throne,tensura:chests/lizardman_tower,tensura:chests/oak_goblin_village,tensura:chests/orc_storage,tensura:chests/orc_tent,tensura:chests/palm_goblin_village,tensura:chests/rotted_wizard_tower,tensura:chests/ruined_wizard_tower,tensura:chests/spider_nest,tensura:chests/spruce_goblin_village,trnightmare:chests/ancient_city_extra,trnightmare:chests/castle_barracks,trnightmare:chests/castle_chapel,trnightmare:chests/castle_forge,trnightmare:chests/castle_library,trnightmare:chests/castle_quarters,trnightmare:chests/castle_throne,trnightmare:chests/castle_tower,trnightmare:chests/cherry_wizard_tower,trnightmare:chests/citadel_hall,trnightmare:chests/citadel_observatory,trnightmare:chests/citadel_spire,trnightmare:chests/deep_dark_wizard_tower,trnightmare:chests/dragon_nest,trnightmare:chests/end_wizard_tower,trnightmare:chests/jungle_wizard_tower,trnightmare:chests/mountain_wizard_tower,trnightmare:chests/mushroom_wizard_tower,trnightmare:chests/nether_wizard_tower,trnightmare:chests/ocean_wizard_tower,trnightmare:chests/savanna_wizard_tower,trnightmare:chests/spirit_shrine_darkness,trnightmare:chests/spirit_shrine_earth,trnightmare:chests/spirit_shrine_fire,trnightmare:chests/spirit_shrine_light,trnightmare:chests/spirit_shrine_space,trnightmare:chests/spirit_shrine_water,trnightmare:chests/spirit_shrine_wind,trnightmare:chests/labyrinth_tier1_hall,trnightmare:chests/labyrinth_tier1_secret,trnightmare:chests/labyrinth_tier2_hall,trnightmare:chests/labyrinth_tier2_secret,trnightmare:chests/labyrinth_tier3_hall,trnightmare:chests/labyrinth_tier3_secret,trnightmare:chests/labyrinth_tier4_hall,trnightmare:chests/labyrinth_tier4_secret,trnightmare:chests/labyrinth_tier5_hall,trnightmare:chests/labyrinth_tier5_secret"
+	#LootTable ids rolled as rare treasure/vault chests.
+	rareTreasureTables = "minecraft:chests/buried_treasure,minecraft:chests/shipwreck_treasure,minecraft:chests/ancient_city,minecraft:chests/ancient_city_ice_box,minecraft:chests/bastion_treasure,minecraft:chests/trial_chambers/reward_rare,minecraft:chests/trial_chambers/reward_unique,minecraft:chests/trial_chambers/reward_ominous,minecraft:chests/trial_chambers/reward_ominous_rare,minecraft:chests/trial_chambers/reward_ominous_unique,trnightmare:chests/castle_vault,trnightmare:chests/citadel_vault,trnightmare:chests/labyrinth_tier1_vault,trnightmare:chests/labyrinth_tier2_vault,trnightmare:chests/labyrinth_tier3_vault,trnightmare:chests/labyrinth_tier4_vault,trnightmare:chests/labyrinth_tier5_vault,trnightmare:chests/dragon_cavern_hoard,trnightmare:chests/dragon_cavern_heart_ice,trnightmare:chests/dragon_cavern_heart_scorch,trnightmare:chests/dragon_cavern_heart_storm"
+	#LootTable ids rolled as end-game chests.
+	endgameChestTables = "minecraft:chests/end_city_treasure,tensura_boss_structure:chests/rare_boss_loot,tensura_boss_structure:chests/boss_structure_loot,trnightmare:chests/labyrinth_guardian"
+	#Ramiris dungeon: maximum players sharing one TME run. Players beyond this
+	#limit are sent back through TMEs own leave() mechanics. Keep at 8 for
+	#production; test environments may lower it to verify enforcement with few clients.
+	# Default: 8
+	# Range: 1 ~ 64
+	dungeonCoopLimit = 8
+	#Boss participation: players must be within this many blocks at kill time.
+	# Default: 128
+	# Range: 16 ~ 512
+	bossParticipationRadius = 128
+	#Eligibility: damage dealt to the boss >= this percent of its max HP.
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	bossDamagePct = 2.0
+	#Eligibility: damage received from the boss >= this percent of its max HP.
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	bossTakenPct = 2.0
+	#Eligibility: healing delivered to other participants >= this percent of boss max HP.
+	# Default: 5.0
+	# Range: 0.0 ~ 100.0
+	bossHealPct = 5.0
+	#Eligibility: at least this many buff/debuff applications during the fight.
+	# Default: 5
+	# Range: 1 ~ 100
+	bossSupportActions = 5
+	#Real-time hours a player waits between UNIQUE-category rolls for the same
+	#stable boss identity (entity type id). The cooldown starts on EVERY eligible
+	#boss roll; while it runs the unique slice is skipped without redistribution.
+	# Default: 24.0
+	# Range: 0.0 ~ 720.0
+	uniqueCooldownHours = 24.0
+	#Sneak+use duplicate-book mastery bonus in mastery-scale percentage points: COMMON.
+	# Default: 10.0
+	# Range: 0.0 ~ 100.0
+	masteryBonusCommon = 10.0
+	#Sneak+use duplicate-book mastery bonus in percentage points: EXTRA/RESISTANCE.
+	# Default: 5.0
+	# Range: 0.0 ~ 100.0
+	masteryBonusOther = 5.0
+
+[diagnostics]
+	#Log every permanent MAX_MAGICULE / MAX_AURA base-value change of online players
+	#(player, attribute, old -> new, delta, skill unlocking in the same tick, caller frames).
+	#For investigating EP-loss reports only - leave off in normal operation.
+	permanentEpDiag = false
+
+[economy]
+	#Tensura coin economy: uses native Tensura coins (Bronze/Silver/Gold/Stellar Gold) as the sole official currency. Emeralds remain trade resources only. Lightman's Currency infrastructure is kept but its mint/loot/drops are disabled.
+	economyEnabled = true
+	#Base currency item for the economy. Should be tensura:bronze_coin. Change only if you know what you're doing.
+	currencyItem = "tensura:bronze_coin"
+	#Bronze value of 1 Silver Coin (default 100).
+	# Default: 100
+	# Range: 1 ~ 10000
+	silverValue = 100
+	#Bronze value of 1 Gold Coin (default 10000).
+	# Default: 10000
+	# Range: 1 ~ 1000000
+	goldValue = 10000
+	#Bronze value of 1 Stellar Gold Coin (default 1000000).
+	# Default: 1000000
+	# Range: 1 ~ 100000000
+	stellarValue = 1000000
+	#Owner-approved: stack size for Lightman's Currency coins (lightmanscurrency:coin_*).
+	#0 keeps the mod's own value (64).
+	# Default: 100
+	# Range: 0 ~ 1000
+	lcCoinStackSize = 100
+	#Documentation mirror only - Lightman's Currency is kept as trade infrastructure (wallets, banks, ATMs, shops) and its coin minting/loot is disabled in its OWN config: config/lightmanscurrency-common.txt -> crafting.coin_mint.canMint=false and loot.lootItemT1..T6="" (that removes mint recipes, chest/entity/boss coin loot). Old Lightman's coins stay collectibles, never auto-converted.
+	lightmansIntegration = true
+	#Documentation mirror only - War N' Taxes reads its own config file (config/warntax/minecolonytax.toml, CurrencyItemName). Set that to tensura:bronze_coin; claimed taxes are then paid in proper Stellar/Gold/Silver/Bronze denominations by NexusForge.
+	warNTaxesCurrency = "tensura:bronze_coin"
+	#Treat emeralds as a tradable market good ('gems' at the sarion/dwargon markets) instead of currency. Coin-only economy: emeralds never pay for anything directly.
+	emeraldAsTradeGood = true
+
+[raidGovernor]
+	#Global raid governor: gates ALL automatic raid events (trnightmare worldraids,
+	#elitetensura calamities). Manual/admin-started raids are never gated. When false,
+	#upstream schedulers run unmodified (previous behaviour).
+	enabled = true
+	#Minimum real-time seconds between automatic raid starts, server-wide. Persisted
+	#across restarts (NFWorldData). Owner mandate minimum: 43200 (12h). Default 864000
+	#(10 days) implements the mandated ~95% frequency reduction vs the observed
+	#~2 raids/day live baseline.
+	# Default: 864000
+	# Range: 60 ~ 31536000
+	cooldownSeconds = 864000
+	#No automatic raid may start within this many ticks-worth of server uptime
+	#(in seconds). Prevents raids firing immediately after a restart/downtime.
+	#Also satisfies the no-catch-up requirement: missed windows are never made up.
+	# Default: 300
+	# Range: 0 ~ 86400
+	startupGraceSeconds = 300
+	#Minimum online players required before any automatic raid may start.
+	# Default: 1
+	# Range: 0 ~ 100
+	minPlayers = 1
+	#Whether trnightmare worldraid auto-rolls (calamity + calamity night) are governed.
+	governTrNightmare = true
+	#Whether elitetensura automatic calamity starts are governed.
+	governEliteTensura = true
+	#After a raid window opens, the raid system that consumed the PREVIOUS window is
+	#held back this many seconds so the other system gets first access. Keeps the
+	#event mix balanced (elitetensura retries every 5 min and would otherwise consume
+	#every window). 0 disables alternation.
+	# Default: 3600
+	# Range: 0 ~ 604800
+	alternationHoldSeconds = 3600
+	#V6.1 Z10 test multiplier: cooldown factor for trnightmare world raids.
+	#0.50 = 200% frequency (owner-approved test value). Bandit and monster raids
+	#share this scheduler, so both scale together.
+	# Default: 0.5
+	# Range: 0.05 ~ 10.0
+	cooldownFactorTrnightmare = 0.5
+	#V6.1 Z10 test multiplier: cooldown factor for elitetensura calamities
+	#(holy/calamity). 0.80 = 125% frequency, still reduced vs. the old baseline.
+	# Default: 0.8
+	# Range: 0.05 ~ 10.0
+	cooldownFactorElitetensura = 0.8
+	#V6.1 STEP Z11: automatic raids only start when at least one online player is
+	#an eligible target for that raid class (see RaidProgressionService). Protected
+	#beginners and weak players are never targeted; admin/forced raids are unaffected.
+	progressionGate = true
+	#Beginner protection in hours of ACTIVE playtime (AFK does not count). While a
+	#player is under this value, no targeted automatic raid may pick them.
+	# Default: 72
+	# Range: 0 ~ 2000
+	beginnerProtectionHours = 72
+	#V6.1 raid overhaul: global cooldown after a raid ENDS is rolled randomly
+	#between min and max minutes (owner value: 120-240 = 2-4 hours).
+	# Default: 120
+	# Range: 1 ~ 10080
+	globalCooldownMinMinutes = 120
+	#Upper bound of the random global cooldown (minutes).
+	# Default: 240
+	# Range: 1 ~ 10080
+	globalCooldownMaxMinutes = 240
+	#Personal cooldown for players who were present during a raid (owner: 4 h).
+	# Default: 14400
+	# Range: 0 ~ 604800
+	personalCooldownSeconds = 14400
+	#Cooldown for a kingdom/colony that was hit by a raid (owner: 4 h).
+	# Default: 14400
+	# Range: 0 ~ 604800
+	kingdomCooldownSeconds = 14400
+	#Regional protection radius in blocks: a raid site must not be within this
+	#distance of a protected beginner (owner value: 1024).
+	# Default: 1024
+	# Range: 0 ~ 20000
+	regionRadiusBlocks = 1024
+	#Protection window granted to a protected beginner who enters an active raid
+	#radius after the raid started (default 10 s, refreshed while inside).
+	# Default: 10
+	# Range: 1 ~ 300
+	beginnerGuardSeconds = 10
+	#Below this TPS no new automatic raid may start (owner: 17).
+	# Default: 17.0
+	# Range: 1.0 ~ 20.0
+	minTps = 17.0
+	#Below this TPS new automatic raids are held (owner: 19).
+	# Default: 19.0
+	# Range: 1.0 ~ 20.0
+	holdTps = 19.0
+	#Raid-specific cooldown in hours (owner defaults).
+	# Default: 3
+	# Range: 0 ~ 720
+	cooldownBanditHours = 3
+	#Direwolf raid cooldown (hours).
+	# Default: 3
+	# Range: 0 ~ 720
+	cooldownDirewolfHours = 3
+	#Monster raid cooldown (hours).
+	# Default: 4
+	# Range: 0 ~ 720
+	cooldownMonsterHours = 4
+	#Human raid cooldown (hours).
+	# Default: 6
+	# Range: 0 ~ 720
+	cooldownHumanHours = 6
+	#Daemon raid cooldown (hours).
+	# Default: 8
+	# Range: 0 ~ 720
+	cooldownDaemonHours = 8
+	#Holy raid cooldown (hours).
+	# Default: 12
+	# Range: 0 ~ 720
+	cooldownHolyHours = 12
+	#Calamity raid cooldown (hours).
+	# Default: 24
+	# Range: 0 ~ 720
+	cooldownCalamityHours = 24
+	#V6.1 STEP 05: lower bound of the dynamic raid difficulty multiplier
+	#(weak single defender). 1.0 disables the reduction.
+	# Default: 0.75
+	# Range: 0.25 ~ 5.0
+	difficultyMin = 0.75
+	#Upper bound of the dynamic raid difficulty multiplier (strong defender group).
+	# Default: 2.0
+	# Range: 0.5 ~ 10.0
+	difficultyMax = 2.0
+	#V6.1 Z11: after an automatic raid actually started, every online player is
+	#exempt from being targeted again for this many seconds (persisted per player).
+	#0 disables the personal cooldown.
+	# Default: 7200
+	# Range: 0 ~ 604800
+	playerRaidCooldownSeconds = 7200
+	#EP threshold for the EVOLVED stage (monster/bandit raids).
+	# Default: 25000.0
+	# Range: 0.0 ~ 1.0E12
+	evolvedEp = 25000.0
+	#EP threshold for the ADVANCED stage (normal raids).
+	# Default: 250000.0
+	# Range: 0.0 ~ 1.0E12
+	advancedEp = 250000.0
+	#EP threshold for the ENDGAME stage (story/grand raids, with True Lord/Hero).
+	# Default: 2000000.0
+	# Range: 0.0 ~ 1.0E12
+	endgameEp = 2000000.0
+
+[calendar]
+	#World calendar service: maps real elapsed time onto in-world years.
+	#Player age advances only through ACTIVE playtime (non-AFK); NPC/world
+	#systems can read worldYear/worldDay for ages, seasons and events.
+	enabled = true
+	#Real-time days that make one in-world year (owner plan: 7).
+	# Default: 7.0
+	# Range: 0.1 ~ 3650.0
+	realDaysPerYear = 7.0
+	#In-world days per in-world year.
+	# Default: 365
+	# Range: 1 ~ 100000
+	daysPerYear = 365
+	#In-world months per in-world year (display only).
+	# Default: 12
+	# Range: 1 ~ 100
+	monthsPerYear = 12
+	#Broadcast a Voice-of-the-World style announcement when a world year turns.
+	broadcastNewYear = true
+
+[playerLabyrinth]
+	#Player-built labyrinths (master-expansion section 23): qualified players
+	#place a TME dungeon portal as their own labyrinth, owner-tracked.
+	enabled = true
+	#Skill id required to create a player labyrinth (empty = no skill gate).
+	#No native labyrinth skill exists - EP/cost gates are the default.
+	requiredSkill = ""
+	#Minimum total EP required to claim a player labyrinth.
+	# Default: 100000.0
+	# Range: 0.0 ~ 1.0E18
+	minEP = 100000.0
+	#Maximum labyrinth portals owned per player.
+	# Default: 1
+	# Range: 1 ~ 64
+	maxPerPlayer = 1
+	#Item id consumed on labyrinth creation (empty = free).
+	costItem = "minecraft:diamond_block"
+	#How many cost items are consumed.
+	# Default: 16
+	# Range: 0 ~ 6400
+	costItemCount = 16
+	#Minimum horizontal blocks between player labyrinth portals.
+	# Default: 200
+	# Range: 0 ~ 100000
+	minDistance = 200
+
+[weaponEvolution]
+	#Weapon evolution (master-expansion section 31): melee weapons bind to
+	#their wielder and grow via combat experience (victim max-health as XP),
+	#levels raise Sharpness. Never duplicates items/EP/attributes.
+	enabled = true
+	#Combat XP needed per weapon level (victim max health = XP).
+	# Default: 1000.0
+	# Range: 1.0 ~ 1.0E12
+	xpPerLevel = 1000.0
+	#Maximum weapon evolution level (Sharpness cap, 1-5).
+	# Default: 5
+	# Range: 1 ~ 5
+	maxLevel = 5
+	#If the killer's EP is at least this, kills feed bonus XP (magicule
+	#infusion flavour). 0 disables the bonus.
+	# Default: 50000.0
+	# Range: 0.0 ~ 1.0E18
+	magiculeEpThreshold = 50000.0
+	#XP multiplier while above the EP threshold.
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	magiculeXpMultiplier = 1.5
+	#Announce weapon level-ups to the owner.
+	announceLevelUp = true
+
+[hellGates]
+	#Maximum demon-realm return gates per world (was hardcoded 16).
+	#Long-term multiplayer review: gates are shared and reused within 96
+	#blocks; raise for busy servers, or rely on gate-recycling suggestions
+	#documented in HELLGATE_LIMIT_REVIEW.md.
+	# Default: 16
+	# Range: 1 ~ 256
+	maxGates = 16
+
+[bodilessReturn]
+	#P0 bodiless respawn fix (alpha.47): players in native spiritual form
+	#(body lost, no possession yet) respawn in their racial home dimension
+	#instead of an honored personal bed, get a persisted pending-return state,
+	#and are teleported back to their stored bed once a new body is acquired.
+	#Offline login rescue also frees players already stuck in the death-loop.
+	enabled = true
+	#Ticks of confirmed physical body (spiritualForm=false) before the
+	#one-shot return teleport to the stored bed fires. Proves the new body
+	#is actually survivable before moving the player.
+	# Default: 60
+	# Range: 5 ~ 1200
+	returnDelayTicks = 60
+	#Server ticks between bodiless/possession scans.
+	# Default: 10
+	# Range: 2 ~ 100
+	scanIntervalTicks = 10
+	#Seconds of timed spawn protection granted after the return teleport.
+	# Default: 30
+	# Range: 0 ~ 600
+	returnProtectionSeconds = 30
+
+[kingdomNewsFilter]
+	#P0 kingdom chatspam fix (alpha.54): mutes routine 'village news'
+	#broadcasts from NPC anime kingdoms (colonyautopilot Milestones.say
+	#channel): golem spawns, building completions, population steps,
+	#recruits, research, fields, ponds, animals, decorations and
+	#terraform notes - all delivered to EVERY online player by default.
+	#Important channels are untouched: horn/defense alerts, officer
+	#messages (treasury/raidpay), founding events, war/peace/alliance
+	#announcements. Player-owned colonies keep their news unless
+	#includePlayerColonies is set.
+	enabled = true
+	#Also mute the routine news of player-owned colonies (not just the
+	#registered NPC anime kingdoms). Off by default: a player's own
+	#village news stays visible per the autopilot's normal rules.
+	includePlayerColonies = false
+	#Comma-separated milestone keys muted by this filter. Anything not
+	#listed keeps broadcasting (e.g. threatBrace stays loud).
+	mutedMilestoneKeys = "colonyautopilot.milestone.golem,colonyautopilot.milestone.golem.blacksmith,colonyautopilot.milestone.building,colonyautopilot.milestone.population,colonyautopilot.milestone.recruit,colonyautopilot.milestone.research,colonyautopilot.milestone.field,colonyautopilot.milestone.pond,colonyautopilot.milestone.animals,colonyautopilot.milestone.hive,colonyautopilot.milestone.plantationfield,colonyautopilot.milestone.decoration,colonyautopilot.milestone.terraform,colonyautopilot.milestone.ravine"
+
+[labyrinthColossusGate]
+	#P0 labyrinth re-entry fix (alpha.55): upstream tensura marks a
+	#player defeated by the Elemental Colossus as 'colossusPassed' and
+	#teleports them to the passedEntrance - BEHIND the boss and its
+	#barrier. Re-entering then also spawns them behind the golem and
+	#the colossus ignores 'passed' players, so death becomes a free
+	#skip past an undefeated boss.
+	#With this gate enabled: portal re-entry uses the passedEntrance
+	#checkpoint only for colossusWon (a real victory); defeated
+	#players spawn at the safe labyrinth entrance, their stale
+	#'passed' flag is cleared so the boss and barrier re-gate them,
+	#and the defeat eject drops them at the entrance instead of
+	#behind the colossus. Native progress (won fights, gamemode
+	#switching, barrier pass rules) is untouched.
+	enabled = true
+
+[homeBack]
+	#Home & Back commands (alpha.56): /sethome, /home, /back and
+	#/delhome for all players. Homes, back positions and cooldowns
+	#persist through relog and server restart (player attachment
+	#schema v18). Command teleports never target or escape a
+	#blocked dimension, never run while in combat and never run
+	#for bodiless players (spiritualForm) to prevent death loops.
+	#Every teleport is followed by a spawn-safety validation.
+	enabled = true
+	#Cooldown for /home in seconds. Starts only after a successful
+	#teleport.
+	# Default: 30
+	# Range: 0 ~ 86400
+	homeCooldownSeconds = 30
+	#Cooldown for /back in seconds. Starts only after a successful
+	#teleport.
+	# Default: 15
+	# Range: 0 ~ 86400
+	backCooldownSeconds = 15
+	#Comma-separated dimension ids the commands never teleport
+	#into or out of. The tensura labyrinth is portal-only by
+	#design - command teleports would bypass the boss barrier
+	#and its sealed mechanics.
+	blockedDimensions = "tensura:labyrinth"
+	#Deny /home and /back while the player is bodiless
+	#(spiritualForm). A command teleport into a dimension a
+	#bodiless soul cannot survive re-opens the alpha.47 death
+	#loop - they should possess a body first.
+	denyWhileBodiless = true
+	#Deny /home and /back while the player is inside the shared
+	#combat window (same check the warp pads and combat-logging
+	#protection use).
+	denyInCombat = true
+
+[racePreview]
+	#True 3D race previews (alpha.57): the greatsage reincarnation
+	#carousel renders each selectable start race with its actual
+	#ingame model - humanlike races keep the player's own skin at
+	#the race's size, races with a matching registered entity show
+	#that entity's native model/textures/animations, everything
+	#else falls back to the real ingame look (the player model).
+	#Pure client display - the player's actual race is never
+	#touched before confirmation.
+	enabled = true
+	#Dragging the mouse inside the preview portrait rotates the
+	#displayed model (horizontal + vertical).
+	rotateEnabled = true
+	#Scrolling the mouse wheel over the preview portrait zooms
+	#the displayed model instead of switching races.
+	zoomEnabled = true
+	#Smallest allowed portrait zoom factor.
+	# Default: 0.4
+	# Range: 0.05 ~ 10.0
+	minZoom = 0.4
+	#Largest allowed portrait zoom factor.
+	# Default: 3.0
+	# Range: 0.05 ~ 10.0
+	maxZoom = 3.0
+	#Optional explicit race->entity preview overrides, format
+	#'race_id=entity_id;race_id=entity_id'. Needed only when a
+	#race id does not match its ingame entity id (addon races).
+	#Empty = pure automatic resolution.
+	entityAliases = ""
+	#Comma-separated race ids that always preview with the
+	#player's own skin model even if a same-id entity exists
+	#(e.g. races whose mob is a combat NPC, not the player look).
+	#The tensura manascore_race:human_like tag is honoured
+	#automatically - this list only adds overrides.
+	forceSkinRaces = ""
+
+[mobCapFix]
+	#Natural-spawn mob-cap correction (alpha.58, P0): vanilla's
+	#SpawnState counting loop only skips entities flagged
+	#isPersistenceRequired - but several mods (tensura village
+	#NPCs like goblin/orc/lizardman, training dummies, tamable
+	#mobs) make entities despawn-immune by overriding
+	#removeWhenFarAway() to false WITHOUT the persistence flag.
+	#Those never-despawning entities get counted toward the
+	#MONSTER cap forever, permanently starving natural hostile
+	#spawns near settlements. With this fix, never-despawning
+	#NPC-like entities (owned, named, or settlement-bound via
+	#HOME brain memory) are excluded from the cap count -
+	#matching vanilla's persistent-skip semantics. Wild
+	#non-despawning monsters still count so the cap bounds
+	#their population. Spawn rates are NOT raised.
+	enabled = true
+	#Comma-separated entity ids additionally exempted from the
+	#mob-cap count even when they CAN despawn (escape hatch for
+	#mods that spam non-despawning non-Mob entities). Empty =
+	#pure removeWhenFarAway detection.
+	exemptTypes = ""
+	#Diagnostic spawn metrics (alpha.60): periodically logs
+	#per-entity spawn attempts, gate rejections, successful
+	#spawns and cap-blocked spawn cycles. For debugging only -
+	#disable in normal operation.
+	metrics = false
+
+[banditCamps]
+	#Dynamic bandit camps (mandate section 35): tracks minecolonies camp*
+	#raider structures discovered in the world and repopulates cleared
+	#camps after a real-time cooldown. Repopulation uses only existing
+	#minecolonies camp-entity types - nothing new is invented and no
+	#progression counter is touched directly.
+	enabled = true
+	#Server ticks between camp scans (discovery + repopulation check).
+	# Default: 2400
+	# Range: 200 ~ 72000
+	scanIntervalTicks = 2400
+	#Real-time hours a cleared camp must stay empty before it is
+	#repopulated. Prevents farming loops and keeps the world believable.
+	# Default: 72
+	# Range: 1 ~ 720
+	respawnCooldownHours = 72
+	#Camps are never repopulated while a player is closer than this
+	#(horizontal blocks). Prevents spawns appearing in front of players.
+	# Default: 96
+	# Range: 32 ~ 512
+	minPlayerDistance = 96
+	#Hard rule: camps are never repopulated inside or within this many
+	#blocks of an OPAC protection claim, a canonical protected zone, or a
+	#minecolonies colony territory.
+	# Default: 64
+	# Range: 0 ~ 512
+	minClaimDistance = 64
+	#Raider entities spawned per repopulation event (chief included).
+	# Default: 5
+	# Range: 1 ~ 20
+	respawnCount = 5
+	#Maximum camps repopulated per scan cycle (staggers world impact).
+	# Default: 2
+	# Range: 1 ~ 16
+	maxRespawnPerScan = 2
+	#Chance per arrived-caravan event that bandits 'ambush' the caravan
+	#(announcement + treasury skim, no entities). 0 disables. Deliberately
+	#small - caravans must remain mostly safe (mandate: no economy grief).
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	caravanRaidChance = 0.15
+
+[npclife]
+	#Absolute upper bound on the per-kingdom population cap: the
+	#effective maximum is min(stageCap, this value), so it can
+	#only tighten the stage-based caps from npcBirthPopulationCaps.
+	#(real count: NF profiles homed within 320 blocks of the kingdom
+	#center plus MineColonies citizens of the kingdom colony).
+	# Default: 500
+	# Range: 5 ~ 500
+	npcBirthMaxPopulationPerKingdom = 50
+	#Regional density protection: births are blocked while this many
+	#non-dead NPC profiles already have their home within 64 blocks
+	#of the parent's home.
+	# Default: 24
+	# Range: 4 ~ 200
+	npcBirthMaxLocalDensity = 24
+	#Per-stage NPC population caps for anime kingdoms, format
+	#stage:cap[,stage:cap...] using the settlement stage keys
+	#(lager, dorf, grossdorf, kleinstadt, grossstadt, koenigreich,
+	#grossnation). Entries that fail to parse fall back to the
+	#built-in default for that stage.
+	npcBirthPopulationCaps = "lager:20,dorf:35,grossdorf:50,kleinstadt:80,grossstadt:140,koenigreich:240,grossnation:400"

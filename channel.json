@@ -1,0 +1,32 @@
+{
+    "pack":  "NexusForge Tensura Origins",
+    "news":  [
+                 {
+                     "date":  "2026-12-10",
+                     "title":  "Tensura Origins 0.1.0-alpha.102",
+                     "body":  "Launcher-Update-Feed aktiv. Automatische Downloads von CurseForge + Modrinth, Updates in-place â€” Spielerdateien bleiben erhalten."
+                 }
+             ],
+    "versions":  [
+                     {
+                         "id":  "0.1.0-alpha.102",
+                         "name":  "Tensura Origins 0.1.0-alpha.102",
+                         "channel":  "alpha",
+                         "minecraft":  "1.21.1",
+                         "neoforge":  "21.1.267",
+                         "instance":  "tensura-origins",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.102/modpack-tensura.json",
+                         "manifestSha256":  "a5aea2e6f8b35a1cde5bccf641344d24c9831d4fdd716058151635cc629f1d7e",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.102/overrides",
+                         "changelog":  "Release 0.1.0-alpha.102 â€” siehe CHANGELOG.md im Release-Paket.",
+                         "minRamMb":  8192,
+                         "releasedAt":  "2026-12-11"
+                     }
+                 ],
+    "servers":  [
+                    {
+                        "name":  "NexusForge Tensura SMP",
+                        "host":  "185.207.164.132:20534"
+                    }
+                ]
+}

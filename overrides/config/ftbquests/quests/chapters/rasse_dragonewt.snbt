@@ -1,0 +1,120 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_dragonewt"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "17E100D2A2A325DE"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "597C560A818C4447"
+			invisible: true
+			tasks: [{
+				id: "2F010177EA0C65BD"
+				race: "tensura:lizardman"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "150FB2B00917C9E0"
+			invisible: true
+			tasks: [{
+				id: "465CC8B7FABA542C"
+				race: "tensura:dragonewt"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "19CF410CC1225629"
+			invisible: true
+			tasks: [{
+				id: "045381E24E7E4C56"
+				race: "tensura:true_dragonewt"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6D6A5B07877EBB78"
+			invisible: true
+			tasks: [{
+				id: "4893212E7DCFCA31"
+				race: "mysticism:dragonoid"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "069578AA97641094"
+			invisible: true
+			tasks: [{
+				id: "5C49747341547DAB"
+				race: "mysticism:true_dragonoid"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"597C560A818C4447"
+				"150FB2B00917C9E0"
+				"19CF410CC1225629"
+				"6D6A5B07877EBB78"
+				"069578AA97641094"
+			]
+			dependency_requirement: "one_completed"
+			id: "6A136F2B27DCB940"
+			rewards: [{
+				id: "0AD14A7C12CCDEB1"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "15873AE98F6B8AF5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A136F2B27DCB940"]
+			id: "535F3099D4A30D60"
+			tasks: [{
+				id: "0BFE118A6005D5F4"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A136F2B27DCB940"]
+			id: "6F6C9CDF264BFEC4"
+			tasks: [{
+				id: "293CA57D45AD2F8B"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F6C9CDF264BFEC4"]
+			id: "241DF17D930F052F"
+			tasks: [{
+				id: "6E39EEAD9B8B473E"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

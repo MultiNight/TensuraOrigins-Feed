@@ -1,0 +1,14 @@
+{
+  "known": [
+    "tensura:barrier",
+    "tensura:danger_sense",
+    "tensura:spatial_manipulation",
+    "tno_tensura_extras:alignment_field",
+    "trnightmare:alteration",
+    "trnightmare:raphael_wisdom"
+  ],
+  "viewed": [
+    "tensura:danger_sense",
+    "tensura:spatial_manipulation"
+  ]
+}

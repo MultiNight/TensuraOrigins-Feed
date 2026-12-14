@@ -1,0 +1,145 @@
+[Global]
+	#Multiplier on all dmg dealt by every Olympus unique.
+	damageMultiplier = 1.0
+	#Multiplier on the MP/AP cost of every Olympus unique.
+	costMultiplier = 1.0
+	#Multiplier on the cooldown of every Olympus unique's actives.
+	cooldownMultiplier = 1.0
+
+[Tempest]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Maelstrom]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Duskreign]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Warfrenzy]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Fleetfoot]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Heartbind]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Aegis]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Deathknell]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Sovereign]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Radiance]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Harvest]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Revelry]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[TwelveTrials]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Retribution]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Unbroken]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Skyborne]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Forgefire]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[TheSilverHunt]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Pandora]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Chronophage]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Primordia]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Arcana]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0
+
+[Ironbound]
+	#Multiplier on all dmg this skill deals, on top of the global one.
+	damageMultiplier = 1.0
+	#Multiplier on this skill's MP/AP costs, on top of the global one.
+	costMultiplier = 1.0

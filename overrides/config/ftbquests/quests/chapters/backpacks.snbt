@@ -1,0 +1,54 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "backpacks"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "05A898182EDB3302"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "14433385501C347E"
+			rewards: [{
+				id: "038F1576D569F76D"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "1D937B137BB411E7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "sophisticatedbackpacks:upgrade_base"
+			}
+			id: "100932D3325BE184"
+			tasks: [{
+				id: "77594D1ED6DAA896"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "sophisticatedbackpacks:netherite_backpack"
+			}
+			id: "06D707FB80116CEE"
+			tasks: [{
+				id: "5F3BC7FE8C220E82"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

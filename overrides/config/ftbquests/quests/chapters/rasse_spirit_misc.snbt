@@ -1,0 +1,276 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_spirit_misc"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "0B08C3FF48266A21"
+	images: [ ]
+	order_index: 21
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1EC53BE9CCD47C9C"
+			invisible: true
+			tasks: [{
+				id: "6D12BC828C7C928B"
+				race: "mysticism:phantom"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "2C0FEF8C8B4F8E50"
+			invisible: true
+			tasks: [{
+				id: "477AF199E5655725"
+				race: "mysticism:forgotten"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "72CF84FFB960A5F0"
+			invisible: true
+			tasks: [{
+				id: "4C1597F91D0F3DAC"
+				race: "mysticism:empty"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0BCEBB7AC4870870"
+			invisible: true
+			tasks: [{
+				id: "39AE0CD43B585704"
+				race: "mysticism:ascended"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "17DED37B3C7E74CE"
+			invisible: true
+			tasks: [{
+				id: "1B569DA8D9AA45FF"
+				race: "mysticism:whole"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "1568842F8EAFC8DC"
+			invisible: true
+			tasks: [{
+				id: "0B1BDBCDE0CC2650"
+				race: "mysticism:bound_enlightenment"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "605E93FBCE116F4E"
+			invisible: true
+			tasks: [{
+				id: "214A3DF8B560AC8A"
+				race: "mysticism:heavenly_restriction"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6A45356AE8019BC0"
+			invisible: true
+			tasks: [{
+				id: "08CC0A2268355DDF"
+				race: "mysticism:dissonance_deity"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0F32872A9476E28D"
+			invisible: true
+			tasks: [{
+				id: "2734C106C6015970"
+				race: "mysticism:violence_deity"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "5E78B811055229D8"
+			invisible: true
+			tasks: [{
+				id: "54F92F11F0397B04"
+				race: "mysticism:majin_lord"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "1D125AF749833D61"
+			invisible: true
+			tasks: [{
+				id: "741EA4E264B5E1D9"
+				race: "mysticism:divine_excelsius"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "50FCB8BD3C5BAC80"
+			invisible: true
+			tasks: [{
+				id: "441AB5FB365D7BB7"
+				race: "mysticism:divine_inferius"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0FCD9AD38A3CDD99"
+			invisible: true
+			tasks: [{
+				id: "09517E2E9A8FD68E"
+				race: "mysticism:divine_majin_elemental"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "72976B7DDEC0EF24"
+			invisible: true
+			tasks: [{
+				id: "1D2C1C3715134479"
+				race: "mysticism:divine_tengu"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "62BCA690D403D12B"
+			invisible: true
+			tasks: [{
+				id: "5EF865A25FBA6A08"
+				race: "mysticism:general"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6E4ED01A84D57EC8"
+			invisible: true
+			tasks: [{
+				id: "2DE772FB8994A6ED"
+				race: "mysticism:field_officer"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "67DF8A638494E417"
+			invisible: true
+			tasks: [{
+				id: "65B777F285F919EA"
+				race: "mysticism:staff_officer"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0B9E59194FD6EF9C"
+			invisible: true
+			tasks: [{
+				id: "51E10D5B9410CD4A"
+				race: "mysticism:fallen"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1EC53BE9CCD47C9C"
+				"2C0FEF8C8B4F8E50"
+				"72CF84FFB960A5F0"
+				"0BCEBB7AC4870870"
+				"17DED37B3C7E74CE"
+				"1568842F8EAFC8DC"
+				"605E93FBCE116F4E"
+				"6A45356AE8019BC0"
+				"0F32872A9476E28D"
+				"5E78B811055229D8"
+				"1D125AF749833D61"
+				"50FCB8BD3C5BAC80"
+				"0FCD9AD38A3CDD99"
+				"72976B7DDEC0EF24"
+				"62BCA690D403D12B"
+				"6E4ED01A84D57EC8"
+				"67DF8A638494E417"
+				"0B9E59194FD6EF9C"
+			]
+			dependency_requirement: "one_completed"
+			id: "50F564D8E721C1A4"
+			rewards: [{
+				id: "1475934B1F66F5A7"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "60D3D347B5B15A47"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50F564D8E721C1A4"]
+			id: "0A05832E178B5CBA"
+			tasks: [{
+				id: "5767A64D7A61E756"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50F564D8E721C1A4"]
+			id: "3B5C7A7085A78A8D"
+			tasks: [{
+				id: "12DD51F00D9FAA73"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B5C7A7085A78A8D"]
+			id: "030C9423C2D3C637"
+			tasks: [{
+				id: "269347EDABD49ECE"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

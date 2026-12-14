@@ -1,0 +1,346 @@
+{
+  "name": "Demon Ears",
+  "families": [
+    "daemon",
+    "demon_clan"
+  ],
+  "order": 4,
+  "options": [
+    {
+      "id": "style",
+      "label": "Style",
+      "choices": [
+        "Pointed",
+        "Swept",
+        "Short"
+      ]
+    },
+    {
+      "id": "skin",
+      "label": "Skin",
+      "choices": [
+        "Fair",
+        "Rose",
+        "Tan",
+        "Brown",
+        "Pale",
+        "Ash"
+      ],
+      "colors": [
+        "#F2D2B8",
+        "#EEC0A8",
+        "#D0A07A",
+        "#8A5A3A",
+        "#E8E4E0",
+        "#9A9AA8"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "bone": "head",
+      "physics": "stiff",
+      "mirror": true,
+      "only": {
+        "style": "Pointed"
+      },
+      "pivot": [
+        -4.3,
+        -3.6,
+        0.4
+      ],
+      "rotation": [
+        16,
+        -60,
+        6
+      ],
+      "animation": {
+        "type": "sway",
+        "axis": "y",
+        "amount": 3,
+        "speed": 0.05
+      },
+      "children": [
+        {
+          "from": [
+            -4.6,
+            -5.2,
+            -0.4
+          ],
+          "to": [
+            -4.0,
+            -2.0,
+            2.0
+          ],
+          "color": "@skin"
+        },
+        {
+          "from": [
+            -4.58,
+            -4.9,
+            2.0
+          ],
+          "to": [
+            -4.02,
+            -2.3,
+            4.2
+          ],
+          "color": "@skin"
+        },
+        {
+          "from": [
+            -4.56,
+            -4.6,
+            4.2
+          ],
+          "to": [
+            -4.04,
+            -2.8,
+            6.4
+          ],
+          "color": "@skin"
+        },
+        {
+          "from": [
+            -4.54,
+            -4.3,
+            6.4
+          ],
+          "to": [
+            -4.06,
+            -3.3,
+            8.4
+          ],
+          "color": "@skin"
+        },
+        {
+          "from": [
+            -4.52,
+            -4.05,
+            8.4
+          ],
+          "to": [
+            -4.08,
+            -3.6,
+            10.2
+          ],
+          "color": "@skin:light"
+        },
+        {
+          "from": [
+            -4.68,
+            -4.6,
+            0.2
+          ],
+          "to": [
+            -4.6,
+            -2.6,
+            4.8
+          ],
+          "color": "@skin:dark",
+          "outline": false
+        }
+      ]
+    },
+    {
+      "bone": "head",
+      "physics": "stiff",
+      "mirror": true,
+      "only": {
+        "style": "Swept"
+      },
+      "pivot": [
+        -4.3,
+        -3.6,
+        0.4
+      ],
+      "rotation": [
+        26,
+        -32,
+        0
+      ],
+      "animation": {
+        "type": "sway",
+        "axis": "y",
+        "amount": 3,
+        "speed": 0.05,
+        "offset": 0.8
+      },
+      "children": [
+        {
+          "from": [
+            -4.6,
+            -5.0,
+            -0.4
+          ],
+          "to": [
+            -4.0,
+            -2.1,
+            2.0
+          ],
+          "color": "@skin"
+        },
+        {
+          "from": [
+            -4.58,
+            -4.7,
+            2.0
+          ],
+          "to": [
+            -4.02,
+            -2.4,
+            4.4
+          ],
+          "color": "@skin"
+        },
+        {
+          "from": [
+            -4.56,
+            -4.4,
+            4.4
+          ],
+          "to": [
+            -4.04,
+            -2.9,
+            6.8
+          ],
+          "color": "@skin"
+        },
+        {
+          "from": [
+            -4.54,
+            -4.15,
+            6.8
+          ],
+          "to": [
+            -4.06,
+            -3.35,
+            9.0
+          ],
+          "color": "@skin"
+        },
+        {
+          "from": [
+            -4.52,
+            -3.95,
+            9.0
+          ],
+          "to": [
+            -4.08,
+            -3.6,
+            10.8
+          ],
+          "color": "@skin:light"
+        },
+        {
+          "from": [
+            -4.68,
+            -4.4,
+            0.2
+          ],
+          "to": [
+            -4.6,
+            -2.7,
+            5.0
+          ],
+          "color": "@skin:dark",
+          "outline": false
+        }
+      ]
+    },
+    {
+      "bone": "head",
+      "physics": "stiff",
+      "mirror": true,
+      "only": {
+        "style": "Short"
+      },
+      "pivot": [
+        -4.3,
+        -3.6,
+        0.4
+      ],
+      "rotation": [
+        14,
+        -52,
+        4
+      ],
+      "animation": {
+        "type": "sway",
+        "axis": "y",
+        "amount": 3,
+        "speed": 0.05,
+        "offset": 1.6
+      },
+      "children": [
+        {
+          "from": [
+            -4.6,
+            -4.9,
+            -0.4
+          ],
+          "to": [
+            -4.0,
+            -2.1,
+            1.8
+          ],
+          "color": "@skin"
+        },
+        {
+          "from": [
+            -4.58,
+            -4.6,
+            1.8
+          ],
+          "to": [
+            -4.02,
+            -2.6,
+            3.8
+          ],
+          "color": "@skin"
+        },
+        {
+          "from": [
+            -4.56,
+            -4.3,
+            3.8
+          ],
+          "to": [
+            -4.04,
+            -3.2,
+            5.4
+          ],
+          "color": "@skin"
+        },
+        {
+          "from": [
+            -4.54,
+            -4.0,
+            5.4
+          ],
+          "to": [
+            -4.06,
+            -3.55,
+            6.6
+          ],
+          "color": "@skin:light"
+        },
+        {
+          "from": [
+            -4.68,
+            -4.4,
+            0.2
+          ],
+          "to": [
+            -4.6,
+            -2.8,
+            3.4
+          ],
+          "color": "@skin:dark",
+          "outline": false
+        }
+      ]
+    }
+  ],
+  "default": false
+}

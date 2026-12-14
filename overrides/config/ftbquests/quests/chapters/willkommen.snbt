@@ -1,0 +1,56 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "willkommen"
+	group: "20A7AB306EC6F70E"
+	id: "18D5EF783CFEE0E3"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1BD16090F0774771"
+			rewards: [{
+				id: "157EE0E084C38ECD"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "5E7DDA5F5DAE70F6"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1BD16090F0774771"]
+			id: "32DF7037E9D94386"
+			rewards: [{
+				count: 4
+				id: "49C5328A627C7657"
+				item: {
+					count: 1
+					id: "minecraft:bread"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "413713F79E41830E"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["32DF7037E9D94386"]
+			id: "2923DE073056E6F6"
+			tasks: [{
+				id: "135AFA8A772ADC28"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

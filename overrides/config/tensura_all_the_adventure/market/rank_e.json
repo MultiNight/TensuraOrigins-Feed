@@ -1,0 +1,14 @@
+{
+  "offers": [
+    {"id":"gold_ingot","item":"minecraft:gold_ingot","minimum_quantity":3,"maximum_quantity":8,"unit_price":1,"currency":"silver","weight":100,"purchase_limit":1},
+    {"id":"emerald","item":"minecraft:emerald","minimum_quantity":2,"maximum_quantity":6,"unit_price":2,"currency":"silver","weight":100,"purchase_limit":1},
+    {"id":"ender_pearl","item":"minecraft:ender_pearl","minimum_quantity":2,"maximum_quantity":5,"unit_price":3,"currency":"silver","weight":100,"purchase_limit":1},
+    {"id":"training_dummy","item":"tensura:training_dummy","minimum_quantity":1,"maximum_quantity":1,"unit_price":2,"currency":"silver","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"glowstone","item":"minecraft:glowstone","minimum_quantity":5,"maximum_quantity":12,"unit_price":1,"currency":"silver","weight":100,"purchase_limit":1},
+    {"id":"experience_bottle_e","item":"minecraft:experience_bottle","minimum_quantity":8,"maximum_quantity":16,"unit_price":1,"currency":"silver","weight":100,"purchase_limit":1},
+    {"id":"hipokute_seeds","item":"tensura:hipokute_seeds","minimum_quantity":1,"maximum_quantity":3,"unit_price":1,"currency":"silver","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"low_potion","item":"tensura:low_potion","minimum_quantity":1,"maximum_quantity":3,"unit_price":1,"currency":"silver","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"golden_apple","item":"minecraft:golden_apple","minimum_quantity":1,"maximum_quantity":3,"unit_price":4,"currency":"silver","weight":100,"purchase_limit":1},
+    {"id":"golden_carrot","item":"minecraft:golden_carrot","minimum_quantity":1,"maximum_quantity":5,"unit_price":3,"currency":"silver","weight":100,"purchase_limit":1}
+  ]
+}

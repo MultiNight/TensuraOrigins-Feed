@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#trnightmare:grey_demon_spawn",
+  "spawners": {
+    "type": "trnightmare:grey_demon",
+    "maxCount": 1,
+    "minCount": 1,
+    "weight": 2
+  }
+}

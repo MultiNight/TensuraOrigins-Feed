@@ -1,0 +1,57 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_goblin"
+	group: ""
+	hide_quest_until_deps_complete: true
+	id: "74EDE3D6A0B2035B"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "566C6413077D36CA"
+			invisible: true
+			tasks: [{
+				id: "592B81506502E886"
+				race: "tensura:goblin"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["566C6413077D36CA"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "45C9343A14DA6093"
+			rewards: [{
+				id: "60B8BB69C88FC716"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "69A9F3CDB4A63CCE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["45C9343A14DA6093"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
+			id: "3918D596E4232FAC"
+			tasks: [{
+				id: "4EE5CC193A624117"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

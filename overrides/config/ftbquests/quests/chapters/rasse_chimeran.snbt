@@ -1,0 +1,370 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_chimeran"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "7CA1757B9D5D1CCC"
+	images: [ ]
+	order_index: 27
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2769D43BBBC24CDB"
+			invisible: true
+			tasks: [{
+				id: "340528D5B68FC968"
+				race: "tensurahorizons:chimeran"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "5A03C735625A6483"
+			invisible: true
+			tasks: [{
+				id: "350919BC1B292F1F"
+				race: "tensurahorizons:feral_chimeran"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0267312E4D82FCBB"
+			invisible: true
+			tasks: [{
+				id: "2DE1F3B8A1266D28"
+				race: "tensurahorizons:predator_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3D8B0F273E419949"
+			invisible: true
+			tasks: [{
+				id: "1E5BA4C0B776BC30"
+				race: "tensurahorizons:apex_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "286966EBEC5582F0"
+			invisible: true
+			tasks: [{
+				id: "093B814BA1C0E1FD"
+				race: "tensurahorizons:calamity_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6EC29D9F08E81A36"
+			invisible: true
+			tasks: [{
+				id: "65E696953DBB40F4"
+				race: "tensurahorizons:chimera_overlord"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "4B911E141449198D"
+			invisible: true
+			tasks: [{
+				id: "35CA991EA675CD49"
+				race: "tensurahorizons:venom_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "32B27895693E5BAE"
+			invisible: true
+			tasks: [{
+				id: "1FBAB3B8E0087C78"
+				race: "tensurahorizons:plague_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7FEAD77486D26FF3"
+			invisible: true
+			tasks: [{
+				id: "521AEDF5D3401C1B"
+				race: "tensurahorizons:carapace_chimeran"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "2739EAD28F5ADFE7"
+			invisible: true
+			tasks: [{
+				id: "627D0D0C5F163663"
+				race: "tensurahorizons:adamant_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "25F82194E2E02DCC"
+			invisible: true
+			tasks: [{
+				id: "79DF7689B76456F3"
+				race: "tensurahorizons:siege_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "16ECF1DCC4FA2671"
+			invisible: true
+			tasks: [{
+				id: "13AB427941C8E7BB"
+				race: "tensurahorizons:eternal_colossus"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3D7E0888EA767D79"
+			invisible: true
+			tasks: [{
+				id: "4CD507A71E33E905"
+				race: "tensurahorizons:regenerator_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "584C24218DB4B8B3"
+			invisible: true
+			tasks: [{
+				id: "3603ED2C498D7CF6"
+				race: "tensurahorizons:undying_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "1CDF3BA4D9F9425A"
+			invisible: true
+			tasks: [{
+				id: "61B21C8A5FAB9A5B"
+				race: "tensurahorizons:mystic_chimeran"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "306304991A86AAB0"
+			invisible: true
+			tasks: [{
+				id: "2C8D1F03AEBB80D1"
+				race: "tensurahorizons:ether_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "51A9CA028373E2B3"
+			invisible: true
+			tasks: [{
+				id: "4B149921B705D928"
+				race: "tensurahorizons:arcane_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "5BCD3CE14DF46FF5"
+			invisible: true
+			tasks: [{
+				id: "19B0A2DBE1BBF7D4"
+				race: "tensurahorizons:empyrean_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "21328E94B2D085A6"
+			invisible: true
+			tasks: [{
+				id: "7C35E890FF9A6BCE"
+				race: "tensurahorizons:soul_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "4B23185ED721406F"
+			invisible: true
+			tasks: [{
+				id: "73035C8866A8B6D6"
+				race: "tensurahorizons:astral_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "021B6BBA424565B7"
+			invisible: true
+			tasks: [{
+				id: "364E4452DD977B2A"
+				race: "tensurahorizons:adaptive_chimeran"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "65CF487A7BF7BFCE"
+			invisible: true
+			tasks: [{
+				id: "0D90FF07F381A97C"
+				race: "tensurahorizons:sky_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "673DCD59EB93E0CA"
+			invisible: true
+			tasks: [{
+				id: "3CE1EE45A0CCBEAF"
+				race: "tensurahorizons:tempest_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "176137F4EE44458B"
+			invisible: true
+			tasks: [{
+				id: "7B917CDE86B19FA7"
+				race: "tensurahorizons:primordial_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "2BA845BD9487895A"
+			invisible: true
+			tasks: [{
+				id: "1D2BAD36D7CA9784"
+				race: "tensurahorizons:tempest_leviathan"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "21159FAB9F426389"
+			invisible: true
+			tasks: [{
+				id: "66C9614904BF01A1"
+				race: "tensurahorizons:abyss_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "29D40A172311BDA3"
+			invisible: true
+			tasks: [{
+				id: "643976CF1CC00F64"
+				race: "tensurahorizons:leviathan_chimera"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2769D43BBBC24CDB"
+				"3D8B0F273E419949"
+				"6EC29D9F08E81A36"
+				"32B27895693E5BAE"
+				"25F82194E2E02DCC"
+				"16ECF1DCC4FA2671"
+				"1CDF3BA4D9F9425A"
+				"306304991A86AAB0"
+				"51A9CA028373E2B3"
+				"5BCD3CE14DF46FF5"
+				"021B6BBA424565B7"
+				"176137F4EE44458B"
+				"21159FAB9F426389"
+				"29D40A172311BDA3"
+			]
+			dependency_requirement: "one_completed"
+			id: "54206D078A2DA200"
+			rewards: [{
+				id: "63F630DD3B4FB1AB"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "7FC1D4FEA209C6CB"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["54206D078A2DA200"]
+			id: "5A4D0A86B82B8192"
+			tasks: [{
+				id: "1A50413C4D319613"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["54206D078A2DA200"]
+			id: "2B2D8F47513CC884"
+			tasks: [{
+				id: "63248D408470A62F"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "795938832C26A065"
+			tasks: [{
+				id: "6419A8BF7701542E"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "truedragons"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "65955D4C63D172AC"
+	images: [ ]
+	order_index: 22
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:dragon_egg"
+			}
+			id: "34F01C6482C2134F"
+			rewards: [{
+				id: "47CA5C6AD97B8E8E"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "52B960FBBCB5E043"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:chain"
+			}
+			id: "10A12B93E2980D65"
+			tasks: [{
+				id: "2F0CD95DC1EE8F04"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10A12B93E2980D65"]
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "71BCE5B7F094A455"
+			tasks: [{
+				id: "746CDA7418369D5F"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

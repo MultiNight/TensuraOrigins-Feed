@@ -1,0 +1,21 @@
+{
+  "known": [
+    "mysticism:spiritualist",
+    "tensura:coercion",
+    "tensura:danger_sense",
+    "tensura:farsight",
+    "tensura:magic_sense",
+    "tensura:multilayer_barrier",
+    "tensura:self_regeneration",
+    "tensura:strength",
+    "tensura:telepathy",
+    "tensura:traveler",
+    "tensura:water_current_control",
+    "tensura:wind_manipulation",
+    "trnightmare:lock"
+  ],
+  "viewed": [
+    "tensura:danger_sense",
+    "tensura:wind_manipulation"
+  ]
+}

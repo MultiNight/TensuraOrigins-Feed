@@ -1,0 +1,92 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "minecolonies_settlement"
+	group: ""
+	id: "39225ABA62070974"
+	images: [ ]
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "minecolonies:builder_guild"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "37FB39BFCC8F4693"
+			rewards: [{
+				id: "5FCB0786B0042CBC"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "422C867079FC6B74"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "minecolonies:warehouse"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "693B5A9E50FF0E37"
+			rewards: [{
+				id: "5A4F13397F4DBE5B"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "0FFDF6C8C2BCA384"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 11.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "minecolonies:guard_tower"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "707FF455E66EE09A"
+			rewards: [{
+				id: "67EE46990AD84F0C"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "547F934070515845"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 11.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "minecolonies:trading_post"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "62FD012BCEB7C306"
+			rewards: [{
+				id: "51D14C3964603B07"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "6F9DDB8C9EE5DE21"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 12.5d
+		}
+	]
+}

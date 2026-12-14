@@ -1,0 +1,120 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_slime"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "66CF89E11511199D"
+	images: [ ]
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			id: "78ACDE6624CA2DEA"
+			invisible: true
+			tasks: [{
+				id: "2F6535C4B76075E9"
+				race: "tensura:slime"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "38B50C9ECAD80B09"
+			invisible: true
+			tasks: [{
+				id: "0A79E7EEAEFDB343"
+				race: "tensura:metal_slime"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0EB1B88A065DA2EE"
+			invisible: true
+			tasks: [{
+				id: "003ED73331A647A3"
+				race: "tensura:demon_slime"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "29E3C40477C3AEDC"
+			invisible: true
+			tasks: [{
+				id: "78B6FF3018D866C6"
+				race: "tensura:god_slime"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "5BD69A542D9901EC"
+			invisible: true
+			tasks: [{
+				id: "5BFA934784C54AB8"
+				race: "trorigins:ultimate_slime"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"78ACDE6624CA2DEA"
+				"38B50C9ECAD80B09"
+				"0EB1B88A065DA2EE"
+				"29E3C40477C3AEDC"
+				"5BD69A542D9901EC"
+			]
+			dependency_requirement: "one_completed"
+			id: "0E714E558D193C51"
+			rewards: [{
+				id: "793F5C81326D033E"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "7B4AC90E502311AC"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E714E558D193C51"]
+			id: "29CC2A44F00C3058"
+			tasks: [{
+				id: "117B3C5C2E70F7FD"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E714E558D193C51"]
+			id: "636B2FCF7281832A"
+			tasks: [{
+				id: "0F1AB60C6794F4EE"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["636B2FCF7281832A"]
+			id: "5E4A06F45C5E2B5A"
+			tasks: [{
+				id: "593887F40E0D3696"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

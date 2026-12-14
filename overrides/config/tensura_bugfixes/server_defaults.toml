@@ -1,0 +1,12 @@
+[lootr]
+	#Use a persisted online wall-time clock and synchronized global refresh cycles.
+	#Lootr refresh_value still selects the interval: 6912000 ticks = 96 online hours.
+	#Offline time never counts; low TPS does not slow the clock. Restart after changing this policy.
+	#Requires Lootr, refresh_all=true and randomized loot seeds. Containers refresh lazily when used/loaded.
+	onlineTimeRefresh = false
+
+[new_worlds]
+	#Apply the Truly Unique default only to a newly created world, after addon startup.
+	#Existing worlds and later operator gamerule changes are preserved.
+	applyTrulyUniqueDefault = false
+	trulyUnique = false

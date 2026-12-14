@@ -1,0 +1,57 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "skill_great_sage"
+	group: "547A477F91DF9C99"
+	hide_quest_until_deps_complete: true
+	id: "2A31ABE5913D9EE4"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4D06B0145F9DA743"
+			invisible: true
+			tasks: [{
+				id: "0752892ED027B3CA"
+				skill: "tensura:great_sage"
+				status: "learned"
+				type: "nexusforge_tensura:skill"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D06B0145F9DA743"]
+			id: "282CCC5D4DED8D50"
+			rewards: [{
+				id: "7E1BDA8B4C4A71A1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5CC320A23DE7A0FE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["282CCC5D4DED8D50"]
+			id: "0720E656EEDC0B6C"
+			rewards: [{
+				id: "5CB7F0900D9BB8A8"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "52A5B15C32DD23C0"
+				skill: "tensura:great_sage"
+				status: "mastered"
+				type: "nexusforge_tensura:skill"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

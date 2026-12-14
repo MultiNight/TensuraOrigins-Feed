@@ -1,0 +1,15 @@
+{
+  "known": [
+    "tensura:danger_sense",
+    "tensura:earth_manipulation",
+    "tensura:possession",
+    "tensura:researcher",
+    "tensura:traveler",
+    "tensura:water_manipulation",
+    "tno_tensura_extras:all_rounder"
+  ],
+  "viewed": [
+    "tensura:danger_sense",
+    "tensura:water_manipulation"
+  ]
+}

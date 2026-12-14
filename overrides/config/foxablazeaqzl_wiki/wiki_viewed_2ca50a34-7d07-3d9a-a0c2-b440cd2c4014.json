@@ -1,0 +1,18 @@
+{
+  "known": [
+    "mysticism:provider",
+    "tensura:coercion",
+    "tensura:danger_sense",
+    "tensura:farsight",
+    "tensura:gourmand",
+    "tensura:possession",
+    "tensura:seer",
+    "tensura:strength",
+    "tensura:telepathy",
+    "tensura:water_manipulation"
+  ],
+  "viewed": [
+    "tensura:danger_sense",
+    "tensura:water_manipulation"
+  ]
+}

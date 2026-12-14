@@ -1,0 +1,16 @@
+{
+  "known": [
+    "tensura:coercion",
+    "tensura:danger_sense",
+    "tensura:engorger",
+    "tensura:paralysis",
+    "tensura:reaper",
+    "tensura:shadow_motion",
+    "tensura:strengthen_body",
+    "tensura:telepathy",
+    "tensura:thought_communication"
+  ],
+  "viewed": [
+    "tensura:danger_sense"
+  ]
+}

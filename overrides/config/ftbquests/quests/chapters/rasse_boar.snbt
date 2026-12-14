@@ -1,0 +1,143 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_boar"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "6F3B93599B3A3C6F"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0A88B50C6C7A6D3E"
+			invisible: true
+			tasks: [{
+				id: "63B6B7AB9229571A"
+				race: "tensura:spirit_boar"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7D9F116D52247873"
+			invisible: true
+			tasks: [{
+				id: "5CFFF87DA44402F5"
+				race: "tensura:divine_boar"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "2C6BABFA947335E2"
+			invisible: true
+			tasks: [{
+				id: "054396A138DFD269"
+				race: "trorigins:dragon_boar"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0A88B50C6C7A6D3E"
+				"7D9F116D52247873"
+				"2C6BABFA947335E2"
+				"4EDBD3C398A45AC4"
+				"2D54CDF4F12B585A"
+				"66C547DE63935BE0"
+			]
+			dependency_requirement: "one_completed"
+			id: "74822F98455DFF4E"
+			rewards: [{
+				id: "6E88BA2A3CAB314F"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "65971BAEA14722AD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["74822F98455DFF4E"]
+			id: "0D365539D6CB9E3E"
+			tasks: [{
+				id: "6F4BC60FA57532C1"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["74822F98455DFF4E"]
+			id: "1C2A96FBCC24CF00"
+			tasks: [{
+				id: "188CE0BE31321E64"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1C2A96FBCC24CF00"]
+			id: "620CC8A03ECCBB8C"
+			tasks: [{
+				id: "0D0985D9485E52BA"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			id: "0C631D9E1607C6CF"
+			invisible: true
+			tasks: [{
+				id: "180EF83B17E1FAAF"
+				race: "tensura:orc"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "4BBC4F90E0F6A071"
+			invisible: true
+			tasks: [{
+				id: "2B3ECADF6335024E"
+				race: "tensura:high_orc"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3C7D4848F776EE38"
+			invisible: true
+			tasks: [{
+				id: "599050BFAB34FCA4"
+				race: "tensura:orc_lord"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "2C48201B9EBE6A62"
+			invisible: true
+			tasks: [{
+				id: "07587AB0849B4CB2"
+				race: "tensura:orc_disaster"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+	]
+}

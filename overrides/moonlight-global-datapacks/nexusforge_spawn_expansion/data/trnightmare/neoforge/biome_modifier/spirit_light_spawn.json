@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#trnightmare:has_structure/spirit_shrine_light",
+  "spawners": {
+    "type": "trnightmare:spirit_stag",
+    "weight": 3,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

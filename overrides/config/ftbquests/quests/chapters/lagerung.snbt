@@ -1,0 +1,67 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "lagerung"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "012ADBC3287EF451"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "sophisticatedstorage:chest"
+			}
+			id: "00EB03BF60C336BB"
+			rewards: [{
+				id: "14EA7F1E97C7A39E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "3431AA9B701A1DBE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "sophisticatedstorage:hopper_upgrade"
+			}
+			id: "6FAD21E6608B46FC"
+			tasks: [{
+				id: "2F63D918356FC58B"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "sophisticatedstorage:controller"
+			}
+			id: "2FB8B305741ADD01"
+			tasks: [{
+				id: "270E826582EC4B23"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2FB8B305741ADD01"]
+			icon: {
+				id: "sophisticatedstorage:limited_barrel_1"
+			}
+			id: "4EC925D7A63365D7"
+			tasks: [{
+				id: "7E2811ED6C3CDADA"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

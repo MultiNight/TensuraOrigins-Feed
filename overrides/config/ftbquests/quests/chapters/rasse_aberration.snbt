@@ -1,0 +1,108 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_aberration"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "1D0171C6217D3878"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4216495E9446D200"
+			invisible: true
+			tasks: [{
+				id: "0A124C99BA93C981"
+				race: "mysticism:enflamed_aberration"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "5C7553EECDC211A4"
+			invisible: true
+			tasks: [{
+				id: "560159E3DA33685D"
+				race: "mysticism:lightning_aberration"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0E15360E580F498C"
+			invisible: true
+			tasks: [{
+				id: "6906B66D16A9560B"
+				race: "mysticism:reaper_aberration"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "4D2D61E74EAFD595"
+			invisible: true
+			tasks: [{
+				id: "278B463E24F9B456"
+				race: "mysticism:soul_aberration"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4216495E9446D200"
+				"5C7553EECDC211A4"
+				"0E15360E580F498C"
+				"4D2D61E74EAFD595"
+			]
+			dependency_requirement: "one_completed"
+			id: "77484D31186D114C"
+			rewards: [{
+				id: "283FAF8999310A99"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "0CA109121E5FE8D5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["77484D31186D114C"]
+			id: "4579B7B789F3A750"
+			tasks: [{
+				id: "4470A64B8454BAA7"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["77484D31186D114C"]
+			id: "4066649486EC0E86"
+			tasks: [{
+				id: "3EB8CC0117A24FE5"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4066649486EC0E86"]
+			id: "7F681263AE8D3BD7"
+			tasks: [{
+				id: "5A691A90A39738B2"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

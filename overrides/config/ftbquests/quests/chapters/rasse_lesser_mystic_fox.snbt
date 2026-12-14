@@ -1,0 +1,56 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_lesser_mystic_fox"
+	group: ""
+	hide_quest_until_deps_complete: true
+	id: "426A46D88AA15018"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1A7C93F994F5E4DE"
+			invisible: true
+			tasks: [{
+				id: "7B4001BD46CD0270"
+				race: "trnightmare:lesser_mystic_fox"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A7C93F994F5E4DE"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "4CE53A935C899A78"
+			rewards: [{
+				id: "4BA45EB9277D44DD"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4B3EA4A86FE7C908"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
+			id: "6D2F867F7B8C3DA1"
+			tasks: [{
+				id: "76AA9F377ABF40C6"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

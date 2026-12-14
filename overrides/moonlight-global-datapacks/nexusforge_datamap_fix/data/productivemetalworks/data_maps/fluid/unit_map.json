@@ -1,0 +1,26 @@
+{
+  "values": {},
+  "remove": [
+    "sgearmetalworks:molten_alexandrite",
+    "sgearmetalworks:molten_ammolite",
+    "sgearmetalworks:molten_aquamarine",
+    "sgearmetalworks:molten_black_diamond",
+    "sgearmetalworks:molten_carnelian",
+    "sgearmetalworks:molten_citrine",
+    "sgearmetalworks:molten_garnet",
+    "sgearmetalworks:molten_heliodor",
+    "sgearmetalworks:molten_iolite",
+    "sgearmetalworks:molten_kyanite",
+    "sgearmetalworks:molten_moldavite",
+    "sgearmetalworks:molten_opal",
+    "sgearmetalworks:molten_pearl",
+    "sgearmetalworks:molten_peridot",
+    "sgearmetalworks:molten_rose_quartz",
+    "sgearmetalworks:molten_ruby",
+    "sgearmetalworks:molten_sapphire",
+    "sgearmetalworks:molten_tanzanite",
+    "sgearmetalworks:molten_topaz",
+    "sgearmetalworks:molten_turquoise",
+    "sgearmetalworks:molten_white_diamond"
+  ]
+}

@@ -1,0 +1,1 @@
+﻿{"pack": {"pack_format": 48, "description": "nexusforge: addon compatibility fixes (broken tags, mekanism-gated recipes)"}, "filter": {"block": [{"namespace": "foxboss", "path": "function/milim_stats/tick\\.mcfunction"}]}}

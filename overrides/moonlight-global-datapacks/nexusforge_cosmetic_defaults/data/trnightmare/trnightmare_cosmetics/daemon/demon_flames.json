@@ -1,0 +1,265 @@
+{
+  "name": "Demon Flames",
+  "families": [
+    "daemon",
+    "demon_clan"
+  ],
+  "order": 6,
+  "particles": "ember",
+  "options": [
+    {
+      "id": "where",
+      "label": "Flames",
+      "choices": [
+        "Full Blaze",
+        "Horns & Shoulders",
+        "Horns",
+        "Shoulders"
+      ]
+    },
+    {
+      "id": "fire",
+      "label": "Fire",
+      "choices": [
+        "Blue",
+        "Azure",
+        "Violet",
+        "Crimson",
+        "Gold"
+      ],
+      "colors": [
+        "#2E7CFF",
+        "#3ED8FF",
+        "#8A4AFF",
+        "#FF3A2A",
+        "#FFB838"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "bone": "head",
+      "only": {
+        "where": [
+          "Full Blaze",
+          "Horns & Shoulders",
+          "Horns"
+        ]
+      },
+      "preset": "trnightmare:flame",
+      "offset": [
+        -2.3,
+        -9.2,
+        -0.8
+      ],
+      "rotation": [
+        0,
+        0,
+        -10
+      ],
+      "animation": {
+        "type": "bob",
+        "axis": "y",
+        "amount": 0.4,
+        "speed": 0.07
+      },
+      "params": {
+        "style": "3",
+        "color": "@fire",
+        "phase": "1"
+      }
+    },
+    {
+      "bone": "head",
+      "only": {
+        "where": [
+          "Full Blaze",
+          "Horns & Shoulders",
+          "Horns"
+        ]
+      },
+      "preset": "trnightmare:flame",
+      "offset": [
+        2.3,
+        -9.2,
+        -0.8
+      ],
+      "rotation": [
+        0,
+        0,
+        10
+      ],
+      "animation": {
+        "type": "bob",
+        "axis": "y",
+        "amount": 0.4,
+        "speed": 0.07,
+        "offset": 1.4
+      },
+      "params": {
+        "style": "1",
+        "color": "@fire",
+        "phase": "2"
+      }
+    },
+    {
+      "bone": "right_arm",
+      "only": {
+        "where": [
+          "Full Blaze",
+          "Horns & Shoulders",
+          "Shoulders"
+        ]
+      },
+      "preset": "trnightmare:flame",
+      "offset": [
+        -1.2,
+        -2.4,
+        0
+      ],
+      "params": {
+        "style": "0",
+        "color": "@fire",
+        "phase": "3"
+      }
+    },
+    {
+      "bone": "left_arm",
+      "only": {
+        "where": [
+          "Full Blaze",
+          "Horns & Shoulders",
+          "Shoulders"
+        ]
+      },
+      "preset": "trnightmare:flame",
+      "offset": [
+        1.2,
+        -2.4,
+        0
+      ],
+      "params": {
+        "style": "0",
+        "color": "@fire",
+        "phase": "4"
+      }
+    },
+    {
+      "bone": "body",
+      "only": {
+        "where": "Full Blaze"
+      },
+      "preset": "trnightmare:flame",
+      "offset": [
+        -4.3,
+        10.4,
+        0.6
+      ],
+      "scale": 0.7,
+      "params": {
+        "style": "0",
+        "color": "@fire",
+        "phase": "5"
+      }
+    },
+    {
+      "bone": "body",
+      "only": {
+        "where": "Full Blaze"
+      },
+      "preset": "trnightmare:flame",
+      "offset": [
+        4.1,
+        9.2,
+        -0.4
+      ],
+      "scale": 0.6,
+      "params": {
+        "style": "0",
+        "color": "@fire",
+        "phase": "6"
+      }
+    },
+    {
+      "bone": "body",
+      "only": {
+        "where": "Full Blaze"
+      },
+      "offset": [
+        0,
+        6,
+        0
+      ],
+      "animation": {
+        "type": "spin",
+        "axis": "y",
+        "speed": 0.05
+      },
+      "children": [
+        {
+          "preset": "trnightmare:flame",
+          "offset": [
+            9,
+            -3,
+            0
+          ],
+          "scale": 0.3,
+          "animation": {
+            "type": "bob",
+            "axis": "y",
+            "amount": 1.5,
+            "speed": 0.06
+          },
+          "params": {
+            "style": "0",
+            "color": "@fire",
+            "phase": "7"
+          }
+        },
+        {
+          "preset": "trnightmare:flame",
+          "offset": [
+            -6,
+            2,
+            7
+          ],
+          "scale": 0.25,
+          "animation": {
+            "type": "bob",
+            "axis": "y",
+            "amount": 1.5,
+            "speed": 0.06,
+            "offset": 2.1
+          },
+          "params": {
+            "style": "0",
+            "color": "@fire",
+            "phase": "8"
+          }
+        },
+        {
+          "preset": "trnightmare:flame",
+          "offset": [
+            -3,
+            -7,
+            -8
+          ],
+          "scale": 0.28,
+          "animation": {
+            "type": "bob",
+            "axis": "y",
+            "amount": 1.5,
+            "speed": 0.06,
+            "offset": 4.2
+          },
+          "params": {
+            "style": "0",
+            "color": "@fire",
+            "phase": "9"
+          }
+        }
+      ]
+    }
+  ],
+  "default": false
+}

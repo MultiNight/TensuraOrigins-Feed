@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "reincarnation"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "2B3B77185C80EC4A"
+	images: [ ]
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5D2128CF093DC753"
+			rewards: [{
+				id: "38C9B9F5813E8D3B"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "6F0897AD040DE9D1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			id: "1FC037EC95D919F3"
+			rewards: [{
+				id: "716A04EC8E710563"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "489056FC75B48315"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 9.5d
+		}
+		{
+			id: "0F5C32E6C5BE9C1D"
+			rewards: [{
+				id: "1637376021B2F66A"
+				type: "xp"
+				xp: 600
+			}]
+			tasks: [{
+				id: "35D6A5B12758A0CD"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 9.5d
+		}
+	]
+}

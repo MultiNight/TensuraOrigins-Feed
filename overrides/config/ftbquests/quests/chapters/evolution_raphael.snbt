@@ -1,0 +1,74 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "evolution_raphael"
+	group: "547A477F91DF9C99"
+	hide_quest_until_deps_complete: true
+	id: "37A30B55F0B7BF02"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "10871288E27D8C32"
+			invisible: true
+			tasks: [{
+				id: "364B69CDCD2646C0"
+				skill: "trnightmare:raphael_knowledge"
+				status: "learned"
+				type: "nexusforge_tensura:skill"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10871288E27D8C32"]
+			id: "0B61552CF4F68B4F"
+			rewards: [{
+				id: "2C848AC9ED9F7A1D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "52527B15AF3CB867"
+				skill: "trnightmare:raphael_knowledge"
+				status: "mastered"
+				type: "nexusforge_tensura:skill"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B61552CF4F68B4F"]
+			id: "319811731A536963"
+			rewards: [{
+				id: "2543174A43931FAA"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "573A779FE2109C7C"
+				skill: "trnightmare:raphael"
+				status: "mastered"
+				type: "nexusforge_tensura:skill"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["319811731A536963"]
+			id: "4B6FF0ECAFDB8244"
+			rewards: [{
+				id: "31E14F1FFDE8D32E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "6B7C7AB65C4FDD3F"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

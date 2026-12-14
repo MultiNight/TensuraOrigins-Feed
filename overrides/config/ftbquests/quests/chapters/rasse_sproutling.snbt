@@ -1,0 +1,111 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_sproutling"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "0258645033A8996C"
+	images: [ ]
+	order_index: 29
+	quest_links: [ ]
+	quests: [
+		{
+			id: "37ACA08C67462943"
+			invisible: true
+			tasks: [{
+				id: "76697D3BB6F89B45"
+				race: "tensurahorizons:sproutling"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "261C76E3E66ED783"
+			invisible: true
+			tasks: [{
+				id: "503CA80E377B2515"
+				race: "tensurahorizons:treant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "562C3A60BFAC7F25"
+			invisible: true
+			tasks: [{
+				id: "5BBCB716152A0A01"
+				race: "tensurahorizons:dryad"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "08B30F1DC1336ED8"
+			invisible: true
+			tasks: [{
+				id: "4F505954E494ED02"
+				race: "tensurahorizons:ancient_nature_spirit"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "607BE780D22FBA39"
+			invisible: true
+			tasks: [{
+				id: "0AEF85852EEC1D14"
+				race: "tensurahorizons:world_tree_guardian"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["562C3A60BFAC7F25"]
+			dependency_requirement: "one_completed"
+			id: "580B3558F8875379"
+			rewards: [{
+				id: "0B104506B9151330"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "2C9D93271AD333CF"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "689AA058CF2D4ABB"
+			tasks: [{
+				id: "5B8145ACF709998A"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "3E3BEC146CE15198"
+			tasks: [{
+				id: "6CC27EF567164330"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "7D885BB454F9DB27"
+			tasks: [{
+				id: "6209B74B17F7BB0B"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

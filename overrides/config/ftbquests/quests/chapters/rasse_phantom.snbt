@@ -1,0 +1,56 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_phantom"
+	group: ""
+	hide_quest_until_deps_complete: true
+	id: "6081A61A2C5D77AE"
+	images: [ ]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6A01ECA90A536384"
+			invisible: true
+			tasks: [{
+				id: "14F00EDA135F77A5"
+				race: "mysticism:phantom"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A01ECA90A536384"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "577EF18361AFE2C4"
+			rewards: [{
+				id: "48FFB88AD90416E2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "548E16691872F483"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
+			id: "5448751A48AE7994"
+			tasks: [{
+				id: "456A7555F9B32304"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

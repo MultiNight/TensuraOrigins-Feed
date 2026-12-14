@@ -1,0 +1,322 @@
+{
+  "schema": 1,
+  "general": {
+    "searchRadius": 6400,
+    "magiculeCeiling": 900.0,
+    "magiculeCapacityMultiplier": 4.0,
+    "magiculeResistSkills": [
+      "tensura:magicule_resistance",
+      "tensura:poison_resistance"
+    ],
+    "magiculeNullifySkills": [
+      "tensura:magicule_nullification"
+    ],
+    "hostileCheckRadius": 16,
+    "maxDrop": 6,
+    "lavaCheckRadius": 3,
+    "lavaCheckDepth": 6,
+    "arrivalProtectionSeconds": 0,
+    "resolveDelayTicks": 20,
+    "maxRetriesPerLogin": 3,
+    "notifyPlayer": true,
+    "debugLogging": false
+  },
+  "rules": [
+    {
+      "racePatterns": [
+        "tensura:goblin*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Goblins of the Great Jura Forest",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "canonical:jura_goblin_village",
+      "structures": [
+        "tensura:villages/goblin_village/oak",
+        "tensura:villages/goblin_village/birch"
+      ],
+      "homeBiomes": [
+        "#c:is_forest"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:orc*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Orc settlements",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "canonical:jura_orc_village",
+      "structures": [
+        "tensura:villages/orc_village"
+      ],
+      "homeBiomes": [
+        "#c:is_plains",
+        "minecraft:savanna"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:lizardman*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Lizardman marshlands",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "canonical:jura_lizardman_village",
+      "structures": [
+        "tensura:villages/lizardman_village"
+      ],
+      "homeBiomes": [
+        "#c:is_swamp",
+        "minecraft:swamp"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": true,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:elf*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Elven settlements",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [
+        "tensura:villages/elf_village"
+      ],
+      "homeBiomes": [
+        "#c:is_forest",
+        "#c:is_magical"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:ogre*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Ogre villages",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "canonical:jura_goblin_village",
+      "structures": [
+        "tensura:villages/ogre_village"
+      ],
+      "homeBiomes": [
+        "#c:is_forest",
+        "#c:is_mountain"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:dwarf*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Dwarven settlements",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "canonical:dwargon_dwarf_village",
+      "structures": [
+        "tensura:villages/dwarf_village"
+      ],
+      "homeBiomes": [
+        "#c:is_mountain",
+        "#c:is_hill"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:beastfolk*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Beastfolk settlements",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [
+        "tensura:villages/beastfolk_village"
+      ],
+      "homeBiomes": [
+        "#c:is_forest",
+        "#c:is_plains"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:human*",
+        "mysticism:restricted_human",
+        "trnightmare:scholar"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Human settlements",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "canonical:west_warp_pad",
+      "structures": [
+        "minecraft:village_plains",
+        "minecraft:village_savanna",
+        "minecraft:village_taiga",
+        "tensura:villages/human_village"
+      ],
+      "homeBiomes": [
+        "#c:is_plains",
+        "#minecraft:is_forest"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:slime*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Slime caves",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_cave",
+        "minecraft:dripstone_caves",
+        "minecraft:lush_caves"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": true,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:demon*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Demon habitats",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "minecraft:basalt_deltas",
+        "minecraft:crimson_forest",
+        "#c:is_nether_wasteland"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:spirit*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Spirit realms",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_magical",
+        "#c:is_forest"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "tensura:dragon*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "True Dragon isolation",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_mountain",
+        "minecraft:jagged_peaks"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowHostiles": true,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 100
+    },
+    {
+      "racePatterns": [
+        "*:*"
+      ],
+      "dimension": "minecraft:overworld",
+      "label": "Unmapped race fallback",
+      "fixedPoints": [],
+      "nfCanonicalPlace": "",
+      "structures": [],
+      "homeBiomes": [
+        "#c:is_plains",
+        "#c:is_forest"
+      ],
+      "searchRadius": 0,
+      "applyOnReincarnation": true,
+      "aquatic": false,
+      "allowHostiles": false,
+      "avoidClaims": true,
+      "maxMagicule": 0.0,
+      "priority": 1000
+    }
+  ]
+}

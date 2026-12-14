@@ -1,0 +1,59 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "evolution_ciel"
+	group: ""
+	hide_quest_until_deps_complete: true
+	id: "55F9E384B7334FA4"
+	images: [ ]
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0B328F210812CCAB"
+			invisible: true
+			tasks: [{
+				id: "0C0413CA6968C5D6"
+				skill: "trnightmare:ciel"
+				status: "learned"
+				type: "nexusforge_tensura:skill"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0B328F210812CCAB"]
+			id: "270C058AAD5689E7"
+			rewards: [{
+				id: "4FFF59C43E549480"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "09BCCD3D53AD0BEB"
+				skill: "trnightmare:ciel"
+				status: "mastered"
+				type: "nexusforge_tensura:skill"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["270C058AAD5689E7"]
+			id: "1868535C9531377B"
+			rewards: [{
+				id: "7B73016F9F519D66"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "10A837A211193D2E"
+				skill: "trnightmare:ciel"
+				status: "mastered"
+				type: "nexusforge_tensura:skill"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+	]
+}

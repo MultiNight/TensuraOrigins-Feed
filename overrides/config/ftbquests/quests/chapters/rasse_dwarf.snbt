@@ -1,0 +1,96 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_dwarf"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "6D4CC4EE5918594C"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1C7C7A574397B5C0"
+			invisible: true
+			tasks: [{
+				id: "67F5D691859672A4"
+				race: "tensura:dwarf"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "1283C17290CDF43F"
+			invisible: true
+			tasks: [{
+				id: "5FEE1B84517BC840"
+				race: "tensura:dwarf_saint"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "5C0018FB216901FB"
+			invisible: true
+			tasks: [{
+				id: "711EABE610C95663"
+				race: "tensura:divine_dwarf"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1C7C7A574397B5C0"
+				"1283C17290CDF43F"
+				"5C0018FB216901FB"
+			]
+			dependency_requirement: "one_completed"
+			id: "6E5EFBB005DE4567"
+			rewards: [{
+				id: "793D22AF3AC90CEC"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "47C82E9A7B4CB71A"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6E5EFBB005DE4567"]
+			id: "6A312B7863ACE8B8"
+			tasks: [{
+				id: "1F20D82169AD1029"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6E5EFBB005DE4567"]
+			id: "59DAAAD1CACCD3B9"
+			tasks: [{
+				id: "2FAE062E8E29AACC"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59DAAAD1CACCD3B9"]
+			id: "07A768EA6B75954E"
+			tasks: [{
+				id: "7E3F9A7DB4B101D4"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

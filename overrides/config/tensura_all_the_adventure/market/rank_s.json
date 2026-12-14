@@ -1,0 +1,10 @@
+{
+  "offers": [
+    {"id":"random_dragon_egg","items":["iceandfire:dragonegg_red","iceandfire:dragonegg_green","iceandfire:dragonegg_bronze","iceandfire:dragonegg_gray","iceandfire:dragonegg_blue","iceandfire:dragonegg_white","iceandfire:dragonegg_sapphire","iceandfire:dragonegg_silver","iceandfire:dragonegg_electric","iceandfire:dragonegg_amethyst","iceandfire:dragonegg_copper","iceandfire:dragonegg_black"],"minimum_quantity":1,"maximum_quantity":1,"unit_price":1,"currency":"stellar_gold","weight":100,"purchase_limit":1,"required_mods":["iceandfire"]},
+    {"id":"nether_star","item":"minecraft:nether_star","minimum_quantity":1,"maximum_quantity":1,"unit_price":20,"currency":"gold","weight":100,"purchase_limit":1},
+    {"id":"high_magic_staff","item":"tensura:high_magic_staff","minimum_quantity":1,"maximum_quantity":1,"unit_price":35,"currency":"gold","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"random_schematic","item_tag":"tensura:schematics","minimum_quantity":1,"maximum_quantity":1,"unit_price":5,"currency":"gold","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"hihiirokane_bone_golem","item":"tensura:hihiirokane_bone_golem","minimum_quantity":1,"maximum_quantity":1,"unit_price":1,"currency":"stellar_gold","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"condensed_orb_of_experience","item":"tensura_all_the_adventure:condensed_orb_of_experience","minimum_quantity":1,"maximum_quantity":1,"unit_price":10,"currency":"stellar_gold","weight":100,"purchase_limit":1}
+  ]
+}

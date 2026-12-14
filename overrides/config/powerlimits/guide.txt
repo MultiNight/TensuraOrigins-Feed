@@ -1,0 +1,598 @@
+TENSURA: POWER LIMITS - GUIDE
+===========================
+This file explains every setting in the five config files in this folder.
+The mod rewrites this file each time the game starts, so don't keep notes in it.
+(This mod was called Skill Limits before 1.1.0. Its old folder, config/skilllimits, is moved here by itself
+the first time 1.1.0 starts. The commands are now /powerlimits instead of /skilllimits.)
+
+Files in this folder
+  config.toml          the basics, used in both modes: how limits grow, unlearning, items and the
+                       reincarnation hold
+  groups.toml          your own groups and their limits, modifiers, roles and team limits.
+                       Everything here works in both modes.
+  sets.toml            how many skills of each type a player can have, for sets mode
+  points.toml          the point total and prices for points mode
+  ep.toml              EP caps: how much EP a player can grow to (off by default, both modes)
+  guide.txt            this file
+  skill-list.txt       every skill name on the server, to copy from     (/powerlimits export list)
+  current-config.txt   how the server is set up right now, to check it  (/powerlimits export current)
+  ep-caps.txt          the EP cap of every race, to check ep.toml       (/powerlimits ep export current)
+groups.toml holds one default you should know about: the group spellcraft (all magic and battlewill) with a
+limit of 8-16 in sets mode. That is why magic and battlewill show -1 (no limit of their own) in sets.toml.
+
+
+QUICK START
+-----------
+Find what you want to do, then change the setting named (file, [section], setting):
+  More or fewer skills of a type       sets.toml [Limits]: extra = "6-12", unique = 2 ...
+  One point budget for every skill     config.toml [General] mode = "points", then points.toml
+  Nobody may learn a skill             config.toml [General] banned = ["tensura:predator"]
+  A skill that never counts            config.toml [General] free = ["tensura:sage"]
+  Magic and battlewill limit           groups.toml [Groups] groupLimits: "sets:spellcraft=8-16"
+  Classes, roles or kingdoms           groups.toml, see "Building classes" in section 5
+  More room for some players           groups.toml [Modifiers] modifiers = ["tag:vip|unique+1"]
+  Cap how strong players can get (EP)  ep.toml enabled = true (section 13)
+  Only EP caps, no skill limits        config.toml [General] skillLimits = false, and ep.toml enabled = true
+  Hold new players for staff setup     config.toml [Reincarnation] holdNewPlayers = true (section 8)
+  Items that raise a limit             config.toml [Items] items (section 9)
+  Limits that grow with EP, not race   config.toml [Growth] growWith = "ep" (section 2)
+Each section of the config files names the section of this guide that explains it.
+
+How to change a setting
+  Open the file in a text editor, change the value after the =, and save. It applies within a few
+  seconds; /powerlimits reload does it at once. Check your work with /powerlimits export current
+  (current-config.txt). Ops are told in chat about any entry that couldn't be understood, or that names
+  a skill, group, race or item that doesn't exist; such an entry does nothing.
+  Text goes in quotes: mode = "points", extra = "6-12", finalForm = "5m". Numbers (2, -1) and true/false
+  don't need them. A file with a value NeoForge can't read is reset to the defaults, with your version
+  kept as <name>-1.toml.bak (for example sets-1.toml.bak). To stop that, the mod adds missing quotes
+  itself and tells ops in chat what it fixed. If it can't fix the mistake, ops are told which file to
+  fix, and a running server keeps the settings it had until it restarts.
+
+Only want EP caps? Set skillLimits = false in config.toml (General). Every skill rule is then off: limits,
+groups, bans, team limits and the Unlearn button. EP caps (ep.toml) and the reincarnation hold still work,
+and players don't need the mod installed to join (they only miss the EP shown in the skill menu).
+
+
+1. THE IDEA AND THE TWO MODES
+-----------------------------
+A skill a player has no room for still goes into their skill list, but it waits: it can't finish learning
+until there is room. Players make room with the Unlearn button in the skill menu.
+
+There are two modes:
+  sets mode (the default)  each skill type has its own number of skills, in sets.toml.
+                           points.toml is not used.
+  points mode              every skill costs points from one total. The total and the prices are
+                           in points.toml; sets.toml is not used.
+config.toml mode picks one:
+  mode = "sets" or "points"  every world on this server or in this modpack uses that mode.
+  mode = "gamerule"          (default) each world picks with the game rule powerLimitsUsePoints, chosen when
+                             the world is made (Create New World > Game Rules, Tensura Player section:
+                             "Power Limits: use points instead of sets"), or later with
+                             /gamerule powerLimitsUsePoints true (or false). false = sets, true = points.
+Everything in config.toml and groups.toml works in both modes, including the limits on your own groups.
+
+Words used here
+  learned      the skill is finished and usable; this is what the limits count
+  waiting      the skill is in the list but not learned yet
+  switched on  a learned skill that is toggled on (resistances, for example)
+  free         a skill that is never counted
+
+Writing a limit (the same in every file)
+  2         a fixed limit
+  "6-12"    min-max: 6 where a player starts, 12 at the end, growing evenly in between (see Growth)
+  0         none allowed
+  -1        no limit
+A min-max value must be in quotes: extra = "6-12" (the mod adds them if they are missing).
+Inside a list line it is just part of the text: "spellcraft=8-16".
+Write the smaller number first. "12-6" works, but the limit then shrinks as players grow; ops are
+warned about it in case it was a slip.
+
+
+2. CONFIG.TOML: GENERAL AND GROWTH
+----------------------------------
+skillLimits   true (default). false switches every skill rule off: limits, groups, bans, team limits
+              and the Unlearn button. EP caps (ep.toml) and the reincarnation hold still work, and
+              players can join without the mod installed.
+mode          "sets", "points" or "gamerule" (default): see section 1.
+whenOverLimit
+  What happens when a player has more learned skills than they are allowed. This comes up when the mod is
+  added to a running world, when a limit is lowered, or when the world changes mode.
+  "hold"  their newest skills go back to waiting. Each one comes back at no cost with the Restore button
+          once there is room.
+  "keep"  nothing is taken away; they just can't learn more until they are under the limit.
+free     skills or whole groups that are never limited and never counted: ["tensura:sage", "cosmetic"]
+banned   skills nobody can learn except through an admin command: ["tensura:greed"]. Players who
+         already have one keep it.
+serverInfo  your own explanation of how skills are limited on your server, one line per entry. Any
+         player can read it with /powerlimits info, followed by their own limits. Leave it empty and
+         the mod writes a short summary instead.
+
+Growth - how every min-max number grows: skill limits, group limits, min-max modifiers and
+the point total.
+  growWith = "evolution"   (default) min is for the race a player starts (or reincarnates) as, max for the
+                          final evolution of that race line, growing evenly over the evolutions between.
+                          A race with no evolutions gets max.
+  growWith = "ep"          each EP milestone in epSteps (default 100k, 400k, 2m, Tensura's own tiers) moves
+                          every min-max number one equal step toward max, whatever the race. With
+                          extra = "6-12": 6 under 100k EP, 8 from 100k, 10 from 400k, 12 from 2m. The
+                          highest EP a player has reached counts, so losing EP never lowers limits; it
+                          starts over when they reincarnate.
+  EP caps (ep.toml) always grow with evolution.
+
+
+3. SETS.TOML: LIMITS (sets mode only)
+-------------------------------------
+Limits - one setting per skill type, written as above:
+  extra = "6-12"     A Human starts at 6, then has 8, 10 and 12 as it evolves (growWith = "evolution").
+  unique = 2         always 2.
+  nullification = "shared"  (default) nullifications count toward the Resistance limit. A number gives
+                     them their own limit; -1 = no limit.
+  magic = -1, battlewill = -1  no limit of their own, because the default spellcraft group in groups.toml
+                     limits magic and battlewill together (8-16). To limit them one by one, set a number
+                     here and remove the "sets:spellcraft=8-16" line from groups.toml.
+  ultimate = 1       Tensura has no ultimate skills yet; this is for addons and later versions.
+
+Limits on your own groups and on magic and battlewill kinds are in groups.toml (section 5).
+
+SwitchedOn - how many skills of a type can be switched on at the same time, one line per type:
+  limits = ["resistance=4-6", "extra=3"]   types not listed have no switched-on limit.
+
+Kinds, for groups.toml (limits) and points.toml (prices):
+  Magic kinds, by type:   aspectual_magic, spiritual_magic, summoning_magic
+  Magic kinds, by school: barrier_magic, darkness_magic, earth_magic, enhancement_magic, explosion_magic,
+                          fire_magic, gravity_magic, holy_magic, ice_magic, illusion_magic, light_magic,
+                          lightning_magic, mental_magic, misc_magic, recovery_magic, space_magic,
+                          water_magic, wind_magic (a spiritual magic belongs to its element's kind)
+  Spirit levels:          lesser_spiritual, medium_spiritual, greater_spiritual, lord_spiritual
+  Battlewill kinds:       melee_battlewill, projectile_battlewill, utility_battlewill
+  A magic can have several kinds: a lesser fire spirit magic is spiritual_magic, fire_magic and
+  lesser_spiritual. /powerlimits export list shows the kinds of every magic.
+
+
+4. POINTS.TOML (points mode only)
+--------------------------------
+total is the points every player has: a number, or "100-150" to grow like the limits (see Growth).
+The default (100-150) is rounded from what the sets.toml default limits add up to at the default
+prices (99 and 155): 2 uniques, 6 to 12 extras, 4 to 6 commons, 3 outside-race intrinsics, 6 to 10
+resistances and 8 to 16 magic or battlewill. Ultimates are left out because Tensura has none yet.
+Points replace the limits on skill types: there are no type limits and no type switched-on limits, so
+every learned resistance can be switched on. The limits on your own groups in groups.toml still apply.
+To keep a switched-on limit in points mode, use a group: in groups.toml, groups = ["resist <- @resistance"]
+and switchedOn = ["resist=4-6"].
+PointCosts has one price per skill type. "other" holds prices that win over those:
+  "6 <- ultraspeed_regeneration, black_flame"  several skills at one price
+  "melee_battlewill=3"                         a magic or battlewill kind
+  "tank=5"                                     one of your groups
+The most specific price wins: a skill's own price, then the highest of its groups and kinds, then its type.
+Free skills (the ones given by a player's race, for example) cost nothing.
+
+
+5. GROUPS.TOML: GROUPS AND THEIR LIMITS (both modes)
+----------------------------------------------------
+Groups are your own sets of skills, for example classes. One line per group:
+  "tank <- steel_strength, self_regeneration, strengthen_body, @resistance"
+  "mage <- @magic, sage, othermod:fire_soul, othermod:*"
+What you can put after the arrow
+  steel_strength      a Tensura skill, written without "tensura:"
+  othermod:fire_soul  a skill from another mod
+  othermod:*          every skill from that mod
+  @resistance         every skill of a type or kind (@extra, @magic, @fire_magic, @lord_spiritual ...)
+  @lesser_spiritual+light_magic  skills that are all of those kinds at once (here: every lesser light
+                      spirit magic). Join as many kinds as you like with +
+  #tensura:flame_skills  every skill in a skill tag. Tensura has flame_skills, water_skills, wind_skills,
+                      earth_skills, gravity_skills, lightning_skills, sound_skills, space_skills,
+                      necromancy_magic, elemental_manipulation and elemental_domination; tags from
+                      datapacks and other mods work the same way
+A skill can be in several groups. It needs room in every group that has a limit, and in its own type.
+Group names use lowercase letters, numbers and _.
+
+groupLimits - how many skills of a group (or a magic or battlewill kind) a player can have learned:
+  "tank=12"                a fixed limit
+  "spellcraft=8-16"        grows from 8 to 16 (see Growth in section 2)
+  "fire=0"                 none allowed (useful with modifiers: open it for some players only)
+  "summoning_magic=2"      a magic or battlewill kind
+These work in both modes. In points mode a skill in a limited group needs the points AND room in the
+group. For one mode only, start the line with sets: or points: ("sets:spellcraft=8-16", the default).
+switchedOn - how many skills of a group can be switched on at once, written the same way: "spellcraft=2-4".
+names - the name players see for a group, in chat, /powerlimits info and the skill menu: "class_tank=Tank",
+  "fire_magic=Pyromancy". Up to 24 letters. Without one, class_tank shows as "Class tank". (The menu uses
+  the name for groups with a limit; a group with no limit shows its own name there.)
+A group can also have a price in points.toml (PointCosts.other).
+
+Building classes
+  1. Write one line per class in Groups.
+  2. Give each class a limit: groupLimits "tank=12" (works in both modes).
+  3. Lock players to their class with a modifier:    "tag:tank|only=tank"
+  4. In sets.toml, set the type limits to -1 if only the class limits should count.
+  Kingdom-only skills: "fire <- @fire_magic, #tensura:flame_skills" and the modifier "!tag:ember|fire=0".
+  5. Run /powerlimits export and check current-config.txt. Skills listed under "in no group" can't be
+     learned by players who are locked to a class.
+  Each player gets the class of the tags they have, so one player can be a tank and another a mage:
+     /tag Alex add tank        /tag Sam add mage
+     modifiers = ["tag:tank|only=tank", "tag:mage|only=mage"]
+  A skill in two classes counts against both class limits. To let a tank use only the tank limit for a
+  skill shared with warrior, lift the other class's limit for them: "tag:tank|warrior=-1".
+  A player can have several classes: give them several tags. Their "only" lines add up, so a player
+  tagged tank and healer may learn from both groups. No extra line per combination is needed.
+  Use tag names no other datapack or mod is likely to use, such as class_tank instead of tank.
+  Changing a player's class: change their tags, then /powerlimits refresh <player>. Skills they already
+  learned stay; they just can't learn more from their old class.
+  Players are told in chat when a limit goes up (an evolution, a new tag, a limit item).
+
+Resistances and nullifications
+  A resistance and the nullification it becomes share one place. Having both counts as 1, and so does
+  having only the nullification; a player drops both to free the place. The switched-on limit counts
+  a pair once too. In points mode a pair costs the higher of its two prices. The skill menu marks the
+  two halves of a pair with an aqua strip, and players are told in chat when an awakening gives them
+  nullifications that share a place.
+  Tensura gives nullifications at awakening. A nullification can't be trained, so (with afterUnlearning
+  = "keep") an unlearned one is sealed instead of going back to learning: Unseal brings it back.
+  Players choose which waiting resistances train: select one in the skill menu and press Train. With
+  no picks every waiting resistance trains when the player is hit; with picks only the picked ones
+  do. Race resistances and their nullifications stay free.
+
+
+6. CONFIG.TOML: UNLEARN
+-----------------------
+afterUnlearning decides what happens to a skill a player unlearns with the Unlearn button:
+  "lose"  (default) the skill is given up for good. It leaves the player's skill list and can't be
+          gained again until they use a skill reset scroll (or a full reset). A race reset alone does
+          not bring given-up skills back. Tensura never lets a resistance leave the list, so a given-up
+          resistance stays there at the start of its learning and can't train. Ops can undo it with
+          /powerlimits allowagain; an admin grant or a gift also brings it back.
+canRegain  given-up skills that may still be learned again later the normal way (a magic tome, a
+          battlewill manual, training). Default ["@magic", "@battlewill"]. Entries: @type or @kind
+          (also @a+b), a skill id, one of your groups, or #tag. The limits apply as usual.
+Every unlearn and give-up is written to the server log (logs/latest.log), with the player and the skill.
+  "keep"  the skill stays in the list, unlearned, and can be learned again. relearnPercent is how much
+          of the normal learning has to be redone; its mastery comes back when it is learned again.
+          Tensura takes an unlearned skill off the ability bar, so the player puts it back on the bar and
+          uses it until the learning fills up. A resistance is learned again by pressing Train on it in
+          the skill menu and taking that kind of damage.
+Skills the mod itself sent back (whenOverLimit = "hold", a respec item) are never lost: they cost
+nothing to bring back with Restore.
+A sealed skill is switched off and can't be used or switched on until it is unsealed, and it doesn't
+count. Anything a skill does by itself without being used or switched on is not stopped.
+
+
+7. GROUPS.TOML: MODIFIERS AND TEAM LIMITS
+-----------------------------------------
+A modifier changes a player's limits while a condition is true. One line each:
+  "condition|group=number"     sets the limit (a number, 0 for none, -1 for no limit, or min-max)
+  "condition|group+number"     adds to it        "condition|group-number"  takes away from it
+  "condition|only=group,group" the player may only learn skills in those groups. When several "only"
+                               lines match a player, they add up: tank and mage tags allow both groups
+"group" is a skill type, a kind, one of your groups, group.on (switched on), or points.
+It can also be ep, the EP cap (see 13. EP CAPS): "truedemonlord|ep=-1", "tag:vip|ep+500k".
+Lines on your own groups and kinds work in both modes. Lines on a skill type (unique, extra...) only work
+in sets mode; in points mode use points (the total) or .cost (a price) instead.
+
+Conditions
+  always                         every player
+  race:<race id>                 that exact race
+  race:#<race tag>               any race in that tag, e.g. race:#tensura:divine or race:#tensura:spiritual
+  line:<race id>                 that race and everything it evolves into
+  tag:<name>                     players with that tag (/tag <player> add <name>)
+  team:<name>                    players on that scoreboard team (/team join <name> <player>)
+  advancement:<id>               players who have that advancement
+  ep>=<number>                   existence points
+  resets>=<number>               Tensura's Reset Counter
+  score:<objective>>=<number>    a scoreboard score (not a trigger objective: players can set those
+                                 themselves with /trigger, so they are ignored; use a dummy objective)
+  permission:<node>              a permission from a rank mod such as LuckPerms
+  truedemonlord, truehero, demonlordseed, heroegg
+  restricted                     an only= line (one that doesn't use "restricted" itself) applies to them
+  skill:<skill id>               they have learned that skill (a bare name is a Tensura skill)
+  learned:<group>>=<number>      how many skills they have learned in a group, type or kind
+Join conditions with & (all must be true). Separate them with a comma for "or": tag:a,tag:b is true
+for a player with either tag. Put ! in front for "not".
+When two lines set the same thing, the later line wins.
+A bonus group for some players only (Sins for demon lords) should only apply to players who already have
+an only= line, or it locks everyone else to that group alone: "restricted&truedemonlord|only=sins".
++ or - on a group with no limit does nothing.
+Conditions are checked when a player's limits are worked out: a skill or race change, logging in,
+/powerlimits reload, or /powerlimits refresh <players> (use that after changing a player's tags or team).
+
+Prerequisites and paths (sets mode limits; a limit of 0 means none allowed):
+  "!skill:flame_manipulation|flame_top=0"   a group holding Flame Domination stays shut until they have
+                                             Flame Manipulation
+  "learned:fire>=1|water=0"                 their first fire skill closes water. Water skills they already
+                                             had are over the limit then (whenOverLimit decides what happens)
+  "learned:melee_battlewill>=3|elite=1"     an elite pick opens after three melee battlewills
+
+Point prices for some players only (points mode): put .cost after a group, type, kind or skill id.
+  "tag:mage|magic.cost-1"   magic costs mages 1 point less      "tag:mage|spiritual_magic.cost=1"
+  The lowest "=" wins, then every matching + and - adds up. A price never goes below 0.
+
+Examples
+  "truedemonlord|unique+1"
+  "line:tensura:goblin|extra=8-14"
+  "tag:paladin|only=defensive"
+  "tag:paladin|unique=0"
+  "resets>=1|extra+1"
+  "resets>=1|unique+1"   one more Unique after a completed reset (see Tensura game rules in section 10)
+  "score:quests>=10|common+1"
+  "tag:veteran&!race:tensura:human|points+10"
+  "tag:knight,tag:paladin|defensive+2"   either tag
+
+Limits that grow with playtime (no timer needed): make a scoreboard objective that counts play time,
+  /scoreboard objectives add playtime minecraft.custom:minecraft.play_time
+and use it in a modifier. Play time counts in ticks (72000 = one hour):
+  "score:playtime>=72000|extra+1"     one more extra skill after an hour played
+  "score:playtime>=360000|extra+1"    and another after five hours (both lines add up)
+The score is checked whenever a player's limits are worked out (logging in, learning a skill, respawning).
+
+outsideGroups = "refuse"   a new skill outside a player's only= groups isn't given at all, and a magic
+                            tome or battlewill manual for such a skill can't be read (it isn't used up).
+                            Random tomes and manuals are still used up if they roll a skill that is refused.
+                            Resistances, nullifications and skills saved through a reset are never refused.
+              = "wait"     the skill joins their list as one they can't finish.
+conformAction                what /powerlimits conform does with skills outside a player's groups after a
+                            role change: "remove" (taken away; learnable again with the role back),
+                            "wait" (back to waiting, mastery kept) or "lose" (given up for good).
+                            Gifts, race skills and free skills are never touched. Skills they never
+                            finished are cleared from the list instead (waiting resistances stay).
+uniqueFollowsOnly = true     the unique Tensura rolls at reincarnation (the first one, later resets and bonus
+                            uniques) only comes from skills the player's only= groups allow, and is never a
+                            banned skill. Skills saved through a reset with Tensura's Lock are not changed.
+                            If nothing fits, the player gets no unique and the server log says so: add
+                            uniques to the groups. Players with no only= line roll as normal.
+                            This uses a small hook into Tensura's code; if a Tensura update moves it, the
+                            server log says so at start and the unique is rolled the normal way.
+
+Team limits (their own [Teams] section in groups.toml)
+teamLimits = ["condition|group=number"]   each skill in the group can be held by at most that many of the
+  players who meet the condition: "tag:ember|sins=1" = one of each Sin per Ember player.
+  Add .total to count the whole group together: "tag:ember|sins.total=1" = one Sin among all Ember
+  players, whichever Sin it is. Both can be used at once ("sins=1" and "sins.total=3").
+  One path or the other: "tag:ember|sins.or=virtues". Once any Ember player has a Sin, no Ember player can
+  learn a Virtue, and the other way round. When none are held any more, both paths are open again.
+  For one player on their own, use modifiers instead: "learned:virtues>=1|sins=0" and "learned:sins>=1|virtues=0".
+  Who holds what is saved with the world, so players who are offline still count. A held skill frees up
+  when its holder loses it or leaves the team (checked when they next join). /powerlimits teams lists the holders.
+  Team limits count skills from every source, also the ones in skipLimits (a Sin from awakening still
+  counts), except admin commands. Players with admin bypass on are not counted.
+  A player who left for good: /powerlimits teams remove <name> frees what they held, even offline.
+  Two players finishing the same skill at the very same moment can both get it.
+
+
+8. CONFIG.TOML: REINCARNATION HOLD
+----------------------------------
+Gives you time to set up a new player (a role, a kingdom, a class from another mod...) before Tensura's
+first reincarnation. (To keep the starting unique inside a player's only= groups, see uniqueFollowsOnly
+in section 7.)
+Holding only affects players who have no race yet. Players who already have one are never held.
+
+holdNewPlayers = true     every new player gets the hidden advancement powerlimits:awaiting_reincarnation
+                          when they first join, and waits while they have it. The last step of your
+                          setup takes it away and they reincarnate at once:
+                          /advancement revoke <player> only powerlimits:awaiting_reincarnation
+holdUntil = [...]         new players wait until they meet one of these entries. Each entry is written
+                          like a modifier condition (& = and, comma = or, ! = not). For example
+                          ["tag:ember,tag:tide,tag:storm & tag:scout,tag:tank"] = a tag from each list.
+                          "restricted" = any only= line applies to them.
+                          With both on, a player waits until the advancement is gone AND they meet holdUntil.
+holdMessage               what a waiting player is told when they join, respawn or try to learn a skill.
+                          & colour codes work (&e yellow, &a green ...).
+
+While waiting, a player is in survival with no race and no unique, and can't learn skills (ops can
+still give them) or use a reset scroll. Where they wait is up to you. Dying or logging out doesn't get
+them past it.
+They are checked again when they join or respawn, earn or lose any advancement, on
+/powerlimits refresh <players> (use it after giving tags with /tag), and when another mod asks.
+/powerlimits release <players> starts their reincarnation straight away, whatever the settings say.
+When they are let through, Tensura's own reincarnation runs as normal, with all its game rules.
+
+The hold uses a small hook into Tensura's code. If a Tensura update moves it, the server log says so at
+start and players simply reincarnate the normal way.
+
+
+9. CONFIG.TOML: ITEMS
+---------------------
+Items a player right-clicks to use up.
+  "minecraft:nether_star|unique|1"    raises that player's Unique limit by 1 for good
+  "minecraft:nether_star|unique|1|3"  the same, but each player can use it at most 3 times
+  "minecraft:diamond|resistance.on|1" raises how many resistances they can have switched on
+  "minecraft:emerald|points|10"       adds points. In points mode an item for a skill type adds its
+                                      amount as points; an item for one of your groups raises that group.
+  "minecraft:echo_shard|respec"       sends all of the player's counted skills back to waiting, each free
+                                      to bring back with Restore. Race skills and gifts are untouched.
+Pick items that have no right-click use of their own.
+Any item also works without a config line if it carries custom data:
+  /give @p paper[custom_data={powerlimits:{target:"extra",amount:1}}]
+
+
+10. CONFIG.TOML: ADVANCED
+-------------------------
+freeRaceSkills     which skills given by a player's own race are free: ["all"], [] for none, or types
+freeSavedSkills    whether skills saved through a reset with Tensura's Lock are free
+temporarySkills    which temporary skills count: "none", "untilDeath" (skills copied by Possession,
+                   which last until death) or "all" (timed ones too)
+temporaryFollowsOnly  true = temporary skills that don't count are still kept to a player's only= groups
+skipLimits         ways of getting a skill that ignore the limits. Such a skill is learned even with no
+                   room and is never sent back. Default ["admin", "reincarnation", "awakening", "race"]:
+                     admin          admin commands such as /tensura edit ability grant
+                                    (/powerlimits give always obeys the limits)
+                     reincarnation  the skills a player starts with after reincarnating
+                     awakening      the skills given by becoming a true demon lord or true hero
+                     race           skills a player's race gives them as it evolves
+                     spirit         spiritual magic from praying at a Labyrinth Praying Path
+                     copied         skills taken from others: Predator, Gluttony, Great Sage,
+                                    Possession, Drain and the like
+                   A source on this list also ignores only= groups: take race or awakening off it to
+                   keep race skills inside a player's role. (freeRaceSkills only decides if they count.)
+skillWeights       skills that count as more than one toward their type: "tensura:skill=2"
+swapCooldownSeconds  after switching a skill off, how long before a different one in the same group
+                   can be switched on (the one just switched off can go straight back on)
+
+Tensura game rules that meet the limits
+  rimuruMode                A Slime starts with Predator and Great Sage. Starting skills ignore the limits,
+                            so both are kept, but they fill a Unique limit of 2 from the first day.
+  resetCounterBonusUnique   Gives extra Unique skills after a completed reset. They are kept too, but
+                            leave no room for another Unique. If you use this rule, raise the limit to
+                            match with a modifier: "resets>=1|unique+1", "resets>=2|unique+1" and so on
+                            (each line that applies adds one). Without it, a player picks which to keep.
+  trulyUnique               A unique rolled at reincarnation belongs to one player. When that player gives
+                            it up, or it is waiting (not learned), it stops belonging to them so another
+                            player can roll it. A waiting unique goes to whoever finishes learning it
+                            first; while someone else owns it, it can't be finished.
+  disableSpiritualLimit     Tensura already limits spiritual magic through spirit contracts. Turning that
+                            off leaves only Power Limits' own limits (spellcraft by default).
+
+
+11. CONFIG.TOML: ADDONS
+-----------------------
+skillTypes   the type of skills from other mods that don't declare one: "modid:skill=extra", or
+             "modid:*=extra" for a whole mod. "none" means never limited. Tensura skills sort themselves.
+whenFull     addon skills with no learning stage can't wait in the list the normal way:
+             "seal"  the player keeps it but can't use it until there is room and they press Unseal
+             "deny"  the player doesn't get it
+             "allow" such skills ignore the limits
+skipLimitsClasses  for mod makers: skills granted from Java classes with these names ignore the limits
+Mod makers can also work with Power Limits from code (the com.powerlimits.api package): give a skill that
+ignores the limits or is never counted, read a player's limits and what a skill is doing, and be told
+when a skill is made to wait, sealed, unlearned, given up for good or brought back. A mod that hands out
+roles or classes can call PowerLimitsAPI.recheck(player) so a player waiting to reincarnate is let
+through the moment they qualify.
+
+Not covered yet
+  Pride records other skills and keeps them inside itself instead of in the skill list, so the skills it
+  records are not limited or counted. This works differently from every other skill and will be dealt
+  with in a later version.
+
+
+12. COMMANDS
+------------
+/powerlimits info                                   any player: the server's explanation (serverInfo)
+                                                    and their own limits, counts and waiting skills
+The rest are for ops:
+/powerlimits view <players>                         a player's limits and what they have used
+/powerlimits gift <players> <skill>                 give a skill that is never counted (ungift undoes it)
+/powerlimits unlearn <players> <skill>              send a learned skill back to waiting
+/powerlimits finish <players> <skill>               finish a waiting skill, ignoring the limits
+/powerlimits allowagain <players> <skill>|all       let a player gain a skill they gave up for good again
+/powerlimits bypass <players> true|false            switch the limits off for a player
+/powerlimits bonus <players> add|set <group> <n>    change a player's permanent bonus (clear removes them);
+                                                    use ep as the group for the EP cap (100k, 2m work)
+/powerlimits restore <players>                      bring back every skill the mod held back (sent back to
+                                                    waiting or sealed), as far as there is room. Handy after
+                                                    a limit was lowered by mistake
+/powerlimits export [list|current]                  write skill-list.txt and current-config.txt
+/powerlimits ep export current                      write ep-caps.txt: the EP cap of every race
+/powerlimits ep trim <players>                      cut their EP down to their cap now (the rest is saved)
+/powerlimits ep resetpeak <players>                 with growWith = "ep": forget the highest EP they reached
+                                                    (after testing with /tensura edit stat), so their
+                                                    limits follow the EP they have now
+/powerlimits reload                                 read the config files again
+/powerlimits refresh <players>                      work their limits out again now (after changing tags);
+                                                    also lets through waiting players who are now set up
+/powerlimits release <players>                      start a waiting player's reincarnation now
+/powerlimits give <players> <skill> [wait]          give a skill that counts and must fit their limits;
+                                                    no room = refused, or a waiting skill with "wait"
+/powerlimits hold <players>                         put a player back on the reincarnation hold
+/powerlimits teams                                  who holds which team-limited skill
+/powerlimits teams remove <name>                    forget one player (also offline) in the team records
+/powerlimits teams clear                            forget everyone (online players are counted again at once)
+/powerlimits conform <players> [reroll]             skills outside their only= groups go (conformAction);
+                                                    reroll gives a new unique for each unique taken
+/gamerule powerLimitsUsePoints true|false           switch this world to points mode or back to sets mode
+                                                    (only with config.toml mode = "gamerule")
+In place of one skill you can write: all, all skill [type], all magic [type], all battlewill [type], all group <name>
+
+
+13. EP CAPS (ep.toml, both modes)
+---------------------------------
+An EP cap stops a player's EP growing past a set amount. EP here is what Tensura's evolution checks: max
+magicules + max aura. It is off until you set enabled = true. It works with skill limits on or off
+(config.toml skillLimits). To see the cap every race ends up with: /powerlimits ep export current.
+
+Writing a cap
+  "evolution"   the EP the race's next evolution needs (the default). With several evolutions to pick
+                from, the one needing the most EP is used, so no path is shut. evolutionPercent scales
+                it: 100 = exactly enough to evolve (the lowest allowed), 150 = half as much again.
+                An evolution with no EP requirement (it needs a name, an item...) counts the EP that race
+                starts with, as Tensura itself does. A cap is never below the EP the race starts with.
+  "500000"      a fixed number. 500k, 2.5m and 1b work too.
+  "20k-400k"    grows with evolution (even with growWith = "ep"): the first number at the race the player
+                started as, the second at the final form of that line.
+  -1            no cap.
+
+Settings
+  cap               the cap for every race not in raceCaps
+  evolutionPercent  see above
+  finalForm         with "evolution": the cap every final form shares (a race that can't evolve further),
+                    like the max of a min-max skill limit. Default 5m. A number or -1 (no cap).
+                    A final form's cap is never below the EP it took to become it.
+  raceCaps          caps for some races, which win over cap. The first line that fits is used:
+                      "tensura:slime=50000"            one race
+                      "#tensura:divine=-1"             every race in a race tag: no cap for divine races
+                      "#tensura:spiritual=evolution"   spiritual races follow their evolutions
+                      "#tensura:daemon=100k-2m"        grows along each daemon's evolutions
+                    Tensura's race tags include #tensura:divine, #tensura:spiritual, #tensura:daemon and
+                    #tensura:slime. Datapacks can make their own.
+                    A min-max cap grows as a player moves along their race line, so give it to a race tag
+                    that covers a whole line (or to cap). On one race ("tensura:human=20k-400k") it only
+                    applies while the player is that race, one fixed point on the line, so it gives one number.
+                    A race that evolves into a race from another mod whose EP can't be read gets no cap
+                    from "evolution"; ep-caps.txt marks it, so you can give it one here.
+  whenAtCap         EP a player earns while at their cap: "save" (default; kept aside and given back as
+                    soon as their cap goes up) or "lose" (thrown away).
+  saveLimit         with "save": the most EP a player can have saved. "100%" (default) = as much as
+                    their cap, so grinding at one cap can't skip a whole tier later; a number ("500k") =
+                    that much; -1 = no limit. EP earned past it is lost. EP set aside by "trim" is always
+                    kept in full.
+  saveRate          with "save": how much of the EP earned at the cap is saved, in percent. 50 (default)
+                    = half, so farming at the cap is slower than earning below it; 100 = all of it. EP
+                    held back from an evolution, an awakening or a Harvest Festival is saved in full.
+  refillLostEp      with "save": whether saved EP also fills back EP lost below the cap (Tensura's death
+                    penalty, EP drained by a skill, an admin lowering it). true (default) = it does, so a
+                    player with saved EP gets topped back up after dying; false = saved EP only comes back
+                    when the cap goes up, and lost EP has to be earned again.
+  whenOverCap      when a player's cap goes down below their EP (caps switched on, a lower config, a lost
+                    tag): "keep" (default; they keep their EP but gain no more) or "trim" (their EP is cut to
+                    the cap; the difference is always saved and comes back when the cap goes up).
+                    /powerlimits ep trim <players> trims by hand, whatever whenOverCap says.
+  skipCap           ways to gain EP that ignore the cap. Default ["awakening", "harvestFestival"]:
+                      awakening        becoming a true demon lord or true hero (multiplies EP)
+                      harvestFestival  the gift from a demon lord's Harvest Festival
+                      evolution        the stats an evolution gives
+                    Reincarnation and /powerlimits commands always ignore the cap. A player pushed past
+                    their cap this way keeps it; trim only acts when the cap itself goes down later.
+  commandsSkipCap   whether EP given by Tensura's and vanilla commands ignores the cap (default true).
+                    That covers ops typing them, but also command blocks, datapack functions and quest
+                    rewards that run a command. false = that EP is capped like any other gain; an op can
+                    still go past the cap with /powerlimits bypass.
+  skipCapClasses    Java class names (or parts) from other mods whose EP gains ignore the cap.
+  atCapMessage      the action-bar text at the cap. Empty = built-in, "none" = no message. {cap} is the
+                    player's cap; & colour codes work: "&cYour power has peaked at {cap} EP."
+  capChangeMessages whether players are told in chat when their cap goes up or down (default true).
+
+Changing a player's cap
+  Modifiers (groups.toml) use the target ep with any condition: advancement, tag, race, score, permission,
+  truedemonlord and the rest:
+    "advancement:minecraft:end/kill_dragon|ep+1m"   +1,000,000 after killing the dragon
+    "tag:vip|ep+250k"                              more room for tagged players
+    "truedemonlord,truehero|ep=-1"                 no cap after a true awakening
+    "race:#tensura:divine|ep=50m"                  a fixed cap for divine races
+  The race rule comes first, then "=" lines (the later one wins), then + and - lines, then the player's
+  permanent bonus. + or - on "no cap" does nothing.
+  Items (config.toml Items.items): "minecraft:nether_star|ep|100k" raises the cap for good.
+  Commands: /powerlimits bonus <player> add ep 100k. /powerlimits bypass removes the cap too.
+
+Switching EP caps off (enabled = false) gives every player all the EP they had saved: online players at
+once, the others when they next join.
+
+What players see
+  At the cap they get one action-bar message (not again for five minutes). It says whether extra EP is
+  saved, whether their saved EP is full, and (with "lose") whether evolving raises the cap. Hovering a count under a
+  category in the skill menu shows their EP, their cap and any saved EP (with skill limits off, an EP
+  plate sits under the ability bar instead). When the cap goes up (they
+  evolve, gain a tag or advancement, use an item), they are told in chat with the new cap, and any saved
+  EP is added in the same line (capChangeMessages turns the cap lines off).
+  Players above their cap keep their EP (whenOverCap = "keep"); they just don't gain more until the cap passes them.
+  Holding back EP also holds back the skills Tensura gives at higher EP.
+  Admin commands that set EP (/tensura edit stat, /attribute) are not capped, and neither is a
+  reincarnation or race reset. Saved EP is dropped when a player reincarnates.
+  Conditions are checked when the player's limits are worked out (see 7), so after changing a tag run
+  /powerlimits refresh <player>.

@@ -1,0 +1,130 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ramiris_dungeon"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "6AD7BB4BE95DE36D"
+	images: [ ]
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			id: "250648FA3193A5D6"
+			tasks: [{
+				id: "20440F24F3D43C72"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["250648FA3193A5D6"]
+			id: "35BE47A535A559F2"
+			tasks: [{
+				id: "75D86A184F5E2A76"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["35BE47A535A559F2"]
+			id: "178ADEC3D25A8488"
+			tasks: [{
+				id: "657111C9F9EA18DE"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["178ADEC3D25A8488"]
+			id: "17D613C40A14F80B"
+			tasks: [{
+				id: "757C59D72A04F3AD"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17D613C40A14F80B"]
+			id: "0F6AE0FA36CAAE74"
+			tasks: [{
+				id: "12102CD8BD64DC16"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "5F173D03E265E8A3"
+			tasks: [{
+				id: "11F567E39D456E07"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			id: "41F43BF9A6BBC26E"
+			tasks: [{
+				id: "137A3398EE9D8921"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			id: "652881ECB64BF103"
+			tasks: [{
+				id: "72AF60D6B2064FD9"
+				type: "checkmark"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			id: "041209AF68EB4D2C"
+			tasks: [{
+				id: "26C0266579FED13A"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "1C78BBD04C29B635"
+			tasks: [{
+				id: "457A624E80FCDD49"
+				type: "checkmark"
+			}]
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			id: "70C213997FDB0D62"
+			tasks: [{
+				id: "3E41A76B40FAB94B"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			id: "175855B2C0606625"
+			rewards: [{
+				id: "46B4B2B23BFA37E5"
+				type: "xp"
+				xp: 5000
+			}]
+			tasks: [{
+				id: "0985B4C28DAA21B6"
+				type: "checkmark"
+			}]
+			x: 16.5d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,55 @@
+#EP CAPS. How much EP (max magicules + max aura) a player can grow to. Off by default. Works in both modes.
+#A cap is written "evolution" (the EP the race's next evolution needs), a number ("500000", also "500k" or "2m"),
+#"min-max" (grows from the race a player starts as to their final form; EP caps always follow evolution) or -1 (no cap).
+#Modifiers change the cap with the target ep in groups.toml Modifiers.modifiers: "truedemonlord|ep=-1", "tag:vip|ep+100000".
+#Items raise it for good with the target ep: "minecraft:nether_star|ep|100000". (guide.txt section 13)
+[EP]
+	#Whether EP caps are used.
+	enabled = false
+	#The cap for every race not in raceCaps: "evolution", a number, "min-max" or -1.
+	cap = "evolution"
+	#With "evolution": the cap as a percentage of the EP the next evolution needs (100 = exactly enough to evolve,
+	#the lowest allowed). If a race can evolve into several races, the one needing the most EP is used, so no path is shut.
+	#An evolution with no EP requirement counts the EP its race starts with.
+	evolutionPercent = 100
+	#With "evolution": the cap every final form shares (a race that can't evolve any further): a number or -1 (no cap).
+	#A final form's cap is never below the EP it took to become it.
+	finalForm = "5m"
+	#Caps for some races, which win over cap: "race=cap" or "#race_tag=cap". The first line that fits a player is used.
+	#Examples: "tensura:slime=50000", "#tensura:divine=-1", "#tensura:spiritual=evolution", "#tensura:daemon=100k-2m".
+	#A min-max cap grows along a race line, so give it to a race tag that covers a whole line, not to one race.
+	raceCaps = []
+	#EP a player earns while at their cap: "save" (kept aside and given back as soon as the cap goes up)
+	#or "lose" (thrown away). Players already above their cap keep what they have but gain no more.
+	whenAtCap = "save"
+	#With whenAtCap = "save": the most EP a player can have saved. "100%" = as much as their cap,
+	#a number ("500k") = that much, -1 = no limit. EP earned past it is lost. EP set aside by whenOverCap = "trim"
+	#is always kept in full.
+	saveLimit = "100%"
+	#With whenAtCap = "save": how much of the EP earned at the cap is saved, in percent. 50 = half, so
+	#farming at the cap is slower than earning below it; 100 = all of it. EP held back from an evolution,
+	#an awakening or a Harvest Festival is always saved in full.
+	saveRate = 50
+	#With whenAtCap = "save": whether saved EP also fills back EP a player loses below their cap (Tensura's
+	#death penalty, EP drained by a skill, an admin lowering it). false = saved EP only comes back when the cap
+	#goes up, so lost EP has to be earned again.
+	refillLostEp = true
+	#When a player's cap goes down below their EP (caps switched on, a lower config, a lost tag):
+	#"keep" (they keep their EP but gain no more) or "trim" (their EP is cut to the cap; the difference is saved
+	#and comes back when the cap goes up). /powerlimits ep trim <players> trims by hand.
+	whenOverCap = "keep"
+	#Ways to gain EP that ignore the cap: awakening (true demon lord / true hero), harvestFestival (the gift
+	#from a demon lord's Harvest Festival), evolution (the stats an evolution gives). Reincarnation and
+	#/powerlimits commands always ignore it.
+	skipCap = ["awakening", "harvestFestival"]
+	#Whether EP given by commands ignores the cap: Tensura's and vanilla commands typed by an op, and also
+	#command blocks, datapack functions and quest rewards that run a command. false = that EP is capped like
+	#any other gain (an op can still go past the cap with /powerlimits bypass).
+	commandsSkipCap = true
+	#Java class names (or parts of them) from other mods whose EP gains ignore the cap.
+	skipCapClasses = []
+	#What a player is told on the action bar when they reach their cap. Empty = the built-in text,
+	#"none" = no message. {cap} is replaced with their cap; & colour codes work.
+	atCapMessage = ""
+	#Whether players are told in chat when their cap goes up or down.
+	capChangeMessages = true

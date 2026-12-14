@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "NexusForge: disable recipes whose serializer/mod is not installed (V7 boot review)"
+  }
+}

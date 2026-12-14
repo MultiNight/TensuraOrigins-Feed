@@ -1,0 +1,103 @@
+[Promethean]
+	#Minimal aura.
+	minAura = 650.0
+	#Maximum aura.
+	maxAura = 1000.0
+	#Minimal magicule.
+	minMagicule = 80.0
+	#Maximum magicule.
+	maxMagicule = 120.0
+	#Bonus Size.
+	size = 0.0
+	#Bonus Max Health.
+	maxHealth = 0.0
+	#Bonus Max Spiritual Health.
+	maxSpiritualHealth = 0.0
+	#Bonus Attack Damage.
+	attack = 0.0
+	#Bonus Attack Speed.
+	attackSpeed = 0.0
+	#Bonus Knockback Resistance.
+	knockbackResistance = 0.0
+	#Bonus Movement Speed.
+	movementSpeed = 0.0
+	#Bonus Swimming Speed Multiplier.
+	swimSpeed = 0.0
+
+[Demigod]
+	#Minimal aura.
+	minAura = 150000.0
+	#Maximum aura.
+	maxAura = 150000.0
+	#Minimal magicule.
+	minMagicule = 90000.0
+	#Maximum magicule.
+	maxMagicule = 90000.0
+	#Bonus Size.
+	size = 0.0
+	#Bonus Max Health.
+	maxHealth = 70.0
+	#Bonus Max Spiritual Health.
+	maxSpiritualHealth = 300.0
+	#Bonus Attack Damage.
+	attack = 1.0
+	#Bonus Attack Speed.
+	attackSpeed = 0.2
+	#Bonus Knockback Resistance.
+	knockbackResistance = 0.1
+	#Bonus Movement Speed.
+	movementSpeed = 0.01
+	#Bonus Swimming Speed Multiplier.
+	swimSpeed = 0.1
+
+[Ascendant]
+	#Minimal aura.
+	minAura = 450000.0
+	#Maximum aura.
+	maxAura = 450000.0
+	#Minimal magicule.
+	minMagicule = 450000.0
+	#Maximum magicule.
+	maxMagicule = 450000.0
+	#Bonus Size.
+	size = 0.05
+	#Bonus Max Health.
+	maxHealth = 420.0
+	#Bonus Max Spiritual Health.
+	maxSpiritualHealth = 2600.0
+	#Bonus Attack Damage.
+	attack = 1.8
+	#Bonus Attack Speed.
+	attackSpeed = 0.45
+	#Bonus Knockback Resistance.
+	knockbackResistance = 0.2
+	#Bonus Movement Speed.
+	movementSpeed = 0.05
+	#Bonus Swimming Speed Multiplier.
+	swimSpeed = 0.5
+
+[Olympian]
+	#Minimal aura.
+	minAura = 1200000.0
+	#Maximum aura.
+	maxAura = 1200000.0
+	#Minimal magicule.
+	minMagicule = 1200000.0
+	#Maximum magicule.
+	maxMagicule = 1200000.0
+	#Bonus Size.
+	size = 0.1
+	#Bonus Max Health.
+	maxHealth = 850.0
+	#Bonus Max Spiritual Health.
+	maxSpiritualHealth = 5500.0
+	#Bonus Attack Damage.
+	attack = 2.8
+	#Bonus Attack Speed.
+	attackSpeed = 0.65
+	#Bonus Knockback Resistance.
+	knockbackResistance = 0.3
+	#Bonus Movement Speed.
+	movementSpeed = 0.09
+	#Bonus Swimming Speed Multiplier.
+	swimSpeed = 0.9

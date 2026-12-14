@@ -1,0 +1,144 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_undead"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "789708A4D1F60EFC"
+	images: [ ]
+	order_index: 23
+	quest_links: [ ]
+	quests: [
+		{
+			id: "01FA14E9708F6E07"
+			invisible: true
+			tasks: [{
+				id: "458367AAFA1319DB"
+				race: "tensura:ghoul"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7CB2AFE2AFFC6AC7"
+			invisible: true
+			tasks: [{
+				id: "4CB917FAF6F6CC70"
+				race: "tensura:wight"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3DB312D68D884529"
+			invisible: true
+			tasks: [{
+				id: "6477F146DFD777D2"
+				race: "tensura:wight_king"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "426616D9EE9329CB"
+			invisible: true
+			tasks: [{
+				id: "783D817F063EB402"
+				race: "tensura:spirit_skeleton"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "2CFB8D249A275042"
+			invisible: true
+			tasks: [{
+				id: "2E4FF934FE870911"
+				race: "tensura:divine_skeleton"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "28CF1C43B1BD9D98"
+			invisible: true
+			tasks: [{
+				id: "4485EB0B4BB3B71F"
+				race: "mysticism:revenant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0CDB6A52795EE4E3"
+			invisible: true
+			tasks: [{
+				id: "3D3C246CCD637C20"
+				race: "mysticism:remnant"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"01FA14E9708F6E07"
+				"7CB2AFE2AFFC6AC7"
+				"3DB312D68D884529"
+				"426616D9EE9329CB"
+				"2CFB8D249A275042"
+				"28CF1C43B1BD9D98"
+				"0CDB6A52795EE4E3"
+			]
+			dependency_requirement: "one_completed"
+			id: "6296C1F5FEE2504A"
+			rewards: [{
+				id: "223B3ECF82C7C7BC"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "4CDD2D8CFF46B4D0"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6296C1F5FEE2504A"]
+			id: "68CF4A6F93A4D4C6"
+			tasks: [{
+				id: "2B813D1CA7C08556"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6296C1F5FEE2504A"]
+			id: "497B03B863E0D272"
+			tasks: [{
+				id: "553763EB678506E0"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["497B03B863E0D272"]
+			id: "6FAD3673201A6DFA"
+			tasks: [{
+				id: "686AC87FC0E3B0DF"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

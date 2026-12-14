@@ -1,0 +1,86 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:circlet_of_warding"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:laurel_of_victory"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:helm_of_perseus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:aegis_medallion"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:amulet_of_zeus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:wheel_of_tyche"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:nightshade_vial"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:bottled_tempest"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:horn_of_amalthea"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:titans_grip"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:mirror_of_perseus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:nemean_claw"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:frostheart_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:zephyr_plume"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:voidglass_bracer"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:owl_of_athena"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:apple_of_the_hesperides"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:head_of_medusa"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tensura_olympus:lyre_of_orpheus"
+        }
+      ]
+    }
+  ]
+}

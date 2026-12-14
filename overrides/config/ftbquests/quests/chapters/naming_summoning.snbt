@@ -1,0 +1,66 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "naming_summoning"
+	group: ""
+	id: "1C636F4162FDF89D"
+	images: [ ]
+	order_index: 22
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:name_tag"
+			}
+			id: "5B3DAD5A1B7A7409"
+			rewards: [{
+				id: "7B24C6B6F43CD94A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400DE5C67F8DFAB0"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 19.0d
+		}
+		{
+			icon: {
+				id: "minecraft:name_tag"
+			}
+			id: "105835264275D910"
+			rewards: [{
+				id: "014DD8F49B5BCEFF"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "6C561C2F4EC7D616"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 19.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "tensura:summon_circle"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "630E33A88D30FBEE"
+			rewards: [{
+				id: "0820D18A9141DDAB"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "500167B2EDC4972F"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 19.0d
+		}
+	]
+}

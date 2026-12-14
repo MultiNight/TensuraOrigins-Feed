@@ -1,0 +1,1796 @@
+{
+	chapter.00083A6BF3C85AE6.title: "Bestienmenschen"
+	chapter.012ADBC3287EF451.title: "Lagerung"
+	chapter.0258645033A8996C.title: "Pflanzenwesen"
+	chapter.033826F6BF8D63AF.title: "Niedere Elementare"
+	chapter.0491331602ECD0B7.title: "Vampire"
+	chapter.05A898182EDB3302.title: "Rucksäcke"
+	chapter.05C56E51EEFFD145.title: "Beschwörungsverträge"
+	chapter.05ECEBC53DBDB508.title: "Wights"
+	chapter.070BE78E82BBE331.title: "Ueberleben"
+	chapter.0A348BDFE0D2DF65.title: "MineColonies - Gründe dein eigenes Dorf"
+	chapter.0B08C3FF48266A21.title: "Geisterwesen"
+	chapter.0C8237C2BEC3A252.title: "Harpyien und Vogelwesen"
+	chapter.0CCC32124BD8AB01.title: "Mystische Füchse"
+	chapter.0E0F93DDA9B9257C.title: "Banditenlager und Gilde"
+	chapter.0EA09EF85507AC9B.title: "Oger"
+	chapter.0F2A7E8FBCA3D77B.title: "Wyvern"
+	chapter.0FEDA95779A1326A.title: "Create-Technik"
+	chapter.10D7A63EF7AABD5C.title: "Die Welt"
+	chapter.136BF0168682BD6D.title: "Skillbücher"
+	chapter.15D6B6F0B5688B69.title: "Benennung und Beschwörung"
+	chapter.166146265DFFE8B6.title: "Kraefte"
+	chapter.17E100D2A2A325DE.title: "Echsenmenschen und Drachenblütige"
+	chapter.18D5EF783CFEE0E3.title: "Willkommen"
+	chapter.19F41573AC9703BF.title: "Drachoide"
+	chapter.19FDD0F9DD776156.title: "Schlangen und Wyrme"
+	chapter.1A3AEF518BFBA7A0.title: "Skill-Meisterschaft"
+	chapter.1A64CB0FA364A55F.title: "Entwicklung: Dämonenfürst"
+	chapter.1C07575C47E25ABC.title: "Technik und Magie"
+	chapter.1C636F4162FDF89D.title: "Beschwörung und Benennung"
+	chapter.1CEE1BA61EFBEDE8.title: "Schreckenswölfe"
+	chapter.1D0171C6217D3878.title: "Aberrationen"
+	chapter.1D9939110D35ACA3.title: "Menschen"
+	chapter.1F320F73FAEDBB12.title: "Dimensionen und Reisen"
+	chapter.1FDEE60C1B9AB0EF.title: "Tensura-Addons"
+	chapter.20C0F1A935DE421B.title: "Orks"
+	chapter.21990CAAFEA8CBBF.title: "Wolfslinien"
+	chapter.25B22E2B578972C8.title: "Arachniden"
+	chapter.264B87B19E9A076F.title: "Handel"
+	chapter.281BB12BDE17E0D0.title: "Oni-Linie"
+	chapter.2A31ABE5913D9EE4.title: "Weiser Mann"
+	chapter.2B3B77185C80EC4A.title: "Reinkarnation"
+	chapter.2BFD79DE32755BEA.title: "Ghule"
+	chapter.346403C8F6212EF6.title: "Abgestimmte Wyrme"
+	chapter.35AC4827773C2207.title: "Raubtier"
+	chapter.35DD6CAB350026D3.title: "Daemonen"
+	chapter.374E51FC1EB7D8E9.title: "Gebietsschutz"
+	chapter.37A30B55F0B7BF02.title: "Raphael"
+	chapter.380C8B4AE1D7A4DE.title: "Weltentwicklung"
+	chapter.3840F060A096D82E.title: "Tengu"
+	chapter.39225ABA62070974.title: "Eine Kolonie gründen"
+	chapter.396BAA37EDAC5609.title: "Gemeinschaft"
+	chapter.3AC640D054114023.title: "Niedere Engel"
+	chapter.3FC2A0916A9DDCA9.title: "Zivilisation"
+	chapter.40BF4E4B72FB3FD8.title: "Spieler-Labyrinthe"
+	chapter.40E7948CE06EC991.title: "Labyrinthe"
+	chapter.426A46D88AA15018.title: "Niedere mystische Füchse"
+	chapter.43B0C5F10E20C082.title: "Diplomatie"
+	chapter.457E5F34988E3338.title: "Plünderung und Absorption"
+	chapter.4C8D962CA038E9B3.title: "NPC-Familien"
+	chapter.4CF8F0F450F30113.title: "Ciel"
+	chapter.5490C92B6AF3349C.title: "Urdämonen"
+	chapter.54E994B0EA2AA202.title: "Tensura-Grundlagen"
+	chapter.55B1D2ED8085B013.title: "Raphael"
+	chapter.55C9BE41AA14D551.title: "Elementargeister"
+	chapter.55F9E384B7334FA4.title: "Entwicklung: Ciel"
+	chapter.585571520E850F36.title: "Eingeschränkte Menschen"
+	chapter.5AF78E2E2382BC47.title: "Drachen"
+	chapter.5BD181D33E7C630B.title: "Riesen"
+	chapter.5E5EE4C6D3BA0E60.title: "Meervölker"
+	chapter.5F04E99AC8C313D0.title: "Königreiche"
+	chapter.6081A61A2C5D77AE.title: "Phantome"
+	chapter.613C037379FD3862.title: "Entwicklung: wahrer Held"
+	chapter.62C566C1DB22B98E.title: "Grabsteine"
+	chapter.63EF180325165F8B.title: "Wirtschaft und Handel"
+	chapter.65955D4C63D172AC.title: "True Dragons"
+	chapter.65CC3E78A64EB6C8.title: "Ursprung und Gefallene"
+	chapter.66CF89E11511199D.title: "Slime-Linie"
+	chapter.66D125519719BAB3.title: "Entwicklungen"
+	chapter.6AD7BB4BE95DE36D.title: "Ramiris-Dungeon"
+	chapter.6D4CC4EE5918594C.title: "Zwerge"
+	chapter.6F3B93599B3A3C6F.title: "Eberwesen"
+	chapter.702863DAAE9600CB.title: "Königreiche aufbauen"
+	chapter.71E3A572D98349BB.title: "Engel"
+	chapter.721C85DB8490DE61.title: "Golems"
+	chapter.74EDE3D6A0B2035B.title: "Goblins"
+	chapter.756502DA79699AA2.title: "Der Dämonenfürst"
+	chapter.757850CD39DB9311.title: "Elfen"
+	chapter.762B128C605C12A3.title: "Insektenlinien"
+	chapter.789708A4D1F60EFC.title: "Untote"
+	chapter.790C356C98B8B678.title: "Niedere Wyvern"
+	chapter.79107CCC45553081.title: "Puppen"
+	chapter.7A899E33169A5383.title: "Lehmgolems"
+	chapter.7A8F711D3F5A2E8C.title: "Seeleninsekten"
+	chapter.7CA1757B9D5D1CCC.title: "Chimären"
+	chapter.7E15E9994BEBA5EF.title: "Echsenmenschen"
+	quest.0005A19BAD7C234F.title: "Formen der Linie"
+	quest.004C6C8D734E51FF.title: "Den Samen des Dämonenfürsten meistern"
+	quest.0052778A99DDBD2B.title: "Erkennung: Mystical Blue Fang"
+	quest.00566D3E1B6C5932.title: "Erkennung: Frost Wolf"
+	quest.0063C1F3EFE325AC.title: "Formen der Linie"
+	quest.00686D502FB37DE8.title: "Erkennung: Merfolk"
+	quest.00CFF7BF52A93428.title: "Erkennung: Clay Golem"
+	quest.00DAA175367F8FB2.title: "Erkennung: Seraph Of Origin"
+	quest.00EB03BF60C336BB.title: "Das erste Lager errichten"
+	quest.00F0538D1D865991.title: "Erkennung: Enlightened Merfolk"
+	quest.01270EA9DA1AE937.title: "Material bereitstellen"
+	quest.01F32580A1E1951D.title: "Erkennung: Vampire Lord"
+	quest.01FA14E9708F6E07.title: "Erkennung: Ghoul"
+	quest.02183C91CC257EAA.title: "Forschung"
+	quest.021B6BBA424565B7.title: "Erkennung: Adaptive Chimeran"
+	quest.0235E1AE03D1A4A0.title: "Absorption meistern"
+	quest.0257F44B1D2FB4D4.title: "Krieg"
+	quest.0267312E4D82FCBB.title: "Erkennung: Predator Chimera"
+	quest.026FD613CE4487B6.title: "Eigenschaften"
+	quest.02D182EF70C39528.title: "Erkennung: Greater Elemental"
+	quest.02DC9C9D0E19C62F.title: "Keine Untoten"
+	quest.030C9423C2D3C637.title: "Formen der Linie"
+	quest.0364D5B720A0C3FC.title: "Deine Linie"
+	quest.0394BBD5012D5F92.title: "Erkennung: Titan"
+	quest.03FBD03AC4D1AB06.title: "Den Raphael-Skill erlangen"
+	quest.03FD160507271E50.title: "Erkennung: Origin Arch Angel"
+	quest.041209AF68EB4D2C.title: "Den Etagenwächtern gegenübertreten"
+	quest.04339BF837373F52.title: "Die Wyvern-Linie vereinen"
+	quest.043CD3011700EBBD.title: "Deine Linie"
+	quest.043D7A0336EAEFDE.title: "Erkennung: Mystic Angel"
+	quest.04609A99B2928377.title: "Erkennung: Attuned Wyrm"
+	quest.04B5B76D4FE69888.title: "Addon-Tränke brauen"
+	quest.052757CB753491F3.title: "Erkennung: Insect"
+	quest.05F9C7E845761819.title: "Plünderung verstehen"
+	quest.06617F6BD945BF98.title: "Die Golem-Linie vollenden"
+	quest.069578AA97641094.title: "Erkennung: True Dragonoid"
+	quest.06BB1C1724FA41B4.title: "Deine Linie"
+	quest.06CDF3988AF0E380.title: "Deine Linie"
+	quest.06D707FB80116CEE.title: "Erkennung: Purple Fang"
+	quest.06ED3D8767ACFB8B.title: "Erkennung: Mystic Dragon"
+	quest.06F234E53C86B0D2.title: "Erkennung: Lesser Angel"
+	quest.0720E656EEDC0B6C.title: "Meisterschaft"
+	quest.07470C01B2024D5C.title: "Erkennung: Arch Angel"
+	quest.07A113D29AB5D496.title: "Den Ciel-Skill erlangen"
+	quest.07A670E5BB18965B.title: "Erkennung: Elemental Lord"
+	quest.07A768EA6B75954E.title: "Formen der Linie"
+	quest.07C60F485BD60BB8.title: "Formen der Linie"
+	quest.07EDA0CD800AEF43.title: "Eigenschaften"
+	quest.089AA7CD8B3F9A18.title: "Erkennung: Black Fang"
+	quest.08B30F1DC1336ED8.title: "Erkennung: Ancient Nature Spirit"
+	quest.08D1F2F0AF5BA3E6.title: "Erkennung: Sky Dragon"
+	quest.091A4363E980D68B.title: "Deine Linie"
+	quest.093C2310D0C02E57.title: "Erkennung: Blood Dragon"
+	quest.098D4900B6EAF61F.title: "Einen Pakt mit einem Urdämon schließen"
+	quest.09D82A0109114B02.title: "Erkennung: True Dragon"
+	quest.09FD078B7834244D.title: "Die erste Entwicklung vollziehen"
+	quest.0A05832E178B5CBA.title: "Eigenschaften"
+	quest.0A10A3ABAB69339D.title: "Erkennung: Divine Purple Centipede"
+	quest.0A51783C2752FCC4.title: "Aufstieg"
+	quest.0A88B50C6C7A6D3E.title: "Erkennung: Spirit Boar"
+	quest.0A98B273B2DAB8A0.title: "Einführung in die Ghule"
+	quest.0AD6CDEE597ED891.title: "Erkennung: Wind Soul Insect"
+	quest.0AEA1E18AC5872EB.title: "Das Versorgungslager aufstellen"
+	quest.0B328F210812CCAB.title: "Erkennung"
+	quest.0B5C33F34C84314D.title: "Erkennung: Mystical Black Fang"
+	quest.0B61552CF4F68B4F.title: "Raphael"
+	quest.0B9E59194FD6EF9C.title: "Erkennung: Fallen"
+	quest.0BCEBB7AC4870870.title: "Erkennung: Ascended"
+	quest.0BD43A58B55452A3.title: "Erkennung: Green Fang"
+	quest.0C2B57510237F45B.title: "Den Dämonenfürsten stärken"
+	quest.0C631D9E1607C6CF.title: "Erkennung: Orc"
+	quest.0CAFD5F1841D3676.title: "Erkennung: Divine Elf"
+	quest.0CDB6A52795EE4E3.title: "Erkennung: Remnant"
+	quest.0D0FE6AE1796ADDB.title: "Das Königreich regieren"
+	quest.0D365539D6CB9E3E.title: "Eigenschaften"
+	quest.0D744BBC30A2DBDA.title: "Erkennung: Attuned Wyrm"
+	quest.0D9E025C5A1215F2.title: "Erkennung: Antumbra Spirit Wolf"
+	quest.0DD7382FC678F807.title: "Erkennung: Divine Yellow Centipede"
+	quest.0DF74C3D75955E8F.title: "Tod und Wiedergeburt"
+	quest.0E104FADA4EAB646.title: "Verträge erneuern"
+	quest.0E15360E580F498C.title: "Erkennung: Reaper Aberration"
+	quest.0E17D5B139FD4097.title: "Erkennung: Dragon Beast"
+	quest.0E28F3DA63B46FCD.title: "Erkennung: Blue Centipede Savant"
+	quest.0E714E558D193C51.title: "Deine Linie"
+	quest.0EB1B88A065DA2EE.title: "Erkennung: Demon Slime"
+	quest.0ED7FC6AE7F2AFD1.title: "Eigenschaften"
+	quest.0EE01CED278ECD2D.title: "Den Samen des Dämonenfürsten erlangen"
+	quest.0F0CAD1D6C50841F.title: "Erkennung: Direwolf"
+	quest.0F17E33D052B587A.title: "Erkennung: Mystic Oni"
+	quest.0F1CA20DF74ADF6E.title: "Erkennung: Fallen Cherub Of Origin"
+	quest.0F315770D707FAD9.title: "Deine Linie"
+	quest.0F32872A9476E28D.title: "Erkennung: Violence Deity"
+	quest.0F5C32E6C5BE9C1D.title: "Die Wiedergeburt vollenden"
+	quest.0F6AE0FA36CAAE74.title: "Das erste Tor des Dungeons erreichen"
+	quest.0FCD9AD38A3CDD99.title: "Erkennung: Divine Majin Elemental"
+	quest.0FD84153463651C9.title: "Erkennung: Divine Bird"
+	quest.100932D3325BE184.title: "Den Rucksack aufrüsten"
+	quest.101448F3ACDBC109.title: "Die Landschaft erkunden"
+	quest.1030BC2B77E6315B.title: "Erkennung: Divine Queen Wasp"
+	quest.104CDCBBEF3942DA.title: "Erkennung: Angel Dragon"
+	quest.105835264275D910.title: "Ein benanntes Wesen beschwören"
+	quest.10871288E27D8C32.title: "Erkennung"
+	quest.10A12B93E2980D65.title: "Town Hall erhalten"
+	quest.10BC9ACE041C5621.title: "Formen der Linie"
+	quest.10CCB5AE34783EC0.title: "Erkennung: Greater Doll"
+	quest.111C28A2009188AD.title: "Den Weg des wahren Helden vollenden"
+	quest.11264FD62EC87C44.title: "Erkennung: Volcanic Spirit Wolf"
+	quest.119895A12CFBD315.title: "Erkennung: Mystical Light Fang"
+	quest.119FC9227D1D9AEE.title: "Erkennung: Divine Beast"
+	quest.11EE20742CD6F423.title: "Eigenschaften"
+	quest.124EB051957D2C04.title: "Erkennung: §9Ninehead"
+	quest.1283C17290CDF43F.title: "Erkennung: Dwarf Saint"
+	quest.130ADA6E91F79263.title: "Erkennung: Dragonoid"
+	quest.13488331A841DFCF.title: "Erkennung: Rimefang Drake"
+	quest.13AAAC542F6E436C.title: "Vertiefung: Lehmgolems"
+	quest.13D93153DD0DCD66.title: "Einführung in die niederen Elementare"
+	quest.13F471B16306D833.title: "Erkennung: Cherub Of Origin"
+	quest.14433385501C347E.title: "Den ersten Rucksack herstellen"
+	quest.1471B01E5505E2FC.title: "Einführung in die Orks"
+	quest.149629B32E2C8EA6.title: "Erkennung: Aspect Dragon"
+	quest.14B6EC922CF78BF0.title: "Erkennung: Lesser Mystic Fox"
+	quest.14EA0B532C4E46AF.title: "Das Königreich ausbauen"
+	quest.14F6B0B08879CB1C.title: "Im großen Stil handeln"
+	quest.150D988CD0C769D2.title: "Erkennung: Restricted Human"
+	quest.150FB2B00917C9E0.title: "Erkennung: Dragonewt"
+	quest.152FE8E385460481.title: "Deine Linie"
+	quest.15558CF2DFC5FB10.title: "Deine Linie"
+	quest.1568842F8EAFC8DC.title: "Erkennung: Bound Enlightenment"
+	quest.157157991C1B2DE9.title: "Eine Familie großziehen"
+	quest.1577A221497A6668.title: "Ein Rathaus für das Königreich errichten"
+	quest.1625155CAA02A515.title: "Einführung in die abgestimmten Wyrme"
+	quest.16A6FE152850F063.title: "Erkennung: Elf"
+	quest.16ECF1DCC4FA2671.title: "Erkennung: Eternal Colossus"
+	quest.17214E7823283490.title: "Erkennung"
+	quest.175855B2C0606625.title: "Die erste Etagenbelohnung abholen"
+	quest.176137F4EE44458B.title: "Erkennung: Primordial Chimera"
+	quest.17693139FD2ECC5C.title: "Erkennung: Devil Doll"
+	quest.17764E02701D00B9.title: "Vertiefung: Oger"
+	quest.1785367D491D992D.title: "Erkennung: Fallen Of Origin"
+	quest.178ADEC3D25A8488.title: "Monster und Ressourcen"
+	quest.17D613C40A14F80B.title: "Wege und Warp"
+	quest.17DED37B3C7E74CE.title: "Erkennung: Whole"
+	quest.17F55CDAD3C0D39E.title: "Mit Knochen zähmen"
+	quest.1822B42E33A63976.title: "Erkennung: Water Soul Insect"
+	quest.1841BF249649A00F.title: "Erkennung: Scorch Dragon"
+	quest.1868535C9531377B.title: "Ciel erwecken"
+	quest.188D02E96D1165AC.title: "Eigenschaften"
+	quest.1898C3B48A59B9BC.title: "Erkennung: Divine Fish"
+	quest.1917DC8FC535F797.title: "Erkennung: Divine Hardshell Ant"
+	quest.1986B2AA1EC5D6A8.title: "Deine Linie"
+	quest.19CD955DF8B10574.title: "Erkennung: Ice Dragon"
+	quest.19CF410CC1225629.title: "Erkennung: True Dragonewt"
+	quest.1A04C179E0817C95.title: "Formen der Linie"
+	quest.1A0C4F40866786B2.title: "Den Dämonenfürsten erwecken"
+	quest.1A43AAFEECA1CC77.title: "Raubtier"
+	quest.1A7C93F994F5E4DE.title: "Erkennung: §dLesser §5Mystic Fox"
+	quest.1AF8AC22B1EFCD81.title: "Das Land entwickeln"
+	quest.1B142755F0C73F98.title: "Erkennung: Poison Soul Insect"
+	quest.1B176EF99DA7D99C.title: "Erkennung: Frost Dragon"
+	quest.1B5C9EF003D8BA2E.title: "Die Kochhütte einrichten"
+	quest.1BD16090F0774771.title: "Reinkarnation"
+	quest.1C2A96FBCC24CF00.title: "Aufstieg"
+	quest.1C3E5FD2C4C04944.title: "Erkennung: Eclipse Broodmother"
+	quest.1C78BBD04C29B635.title: "Etage zehn erreichen"
+	quest.1C7C7A574397B5C0.title: "Erkennung: Dwarf"
+	quest.1C9A1DFCD6240DF9.title: "Erkennung: Attuned Wyrm"
+	quest.1CDF3BA4D9F9425A.title: "Erkennung: Mystic Chimeran"
+	quest.1D125AF749833D61.title: "Erkennung: Divine Excelsius"
+	quest.1D1A7FDA0077B730.title: "Vertiefung: Echsenmenschen"
+	quest.1D78F09A4C8B8CF6.title: "Die ersten Münzen verdienen"
+	quest.1DAFE313C6B47AA6.title: "Erkennung: Fallen Dragon"
+	quest.1E5369DABD6C4D0A.title: "Das Rathaus errichten"
+	quest.1E5950FE42294BED.title: "Erkennung: Iron Colossus"
+	quest.1EC53BE9CCD47C9C.title: "Erkennung: Phantom"
+	quest.1ED621B6FD03DD84.title: "Aufstieg"
+	quest.1F402011D5AE73A1.title: "Erkennung: Spatial Soul Insect"
+	quest.1F9AB41291183025.title: "Vertiefung: Ghule"
+	quest.1FC037EC95D919F3.title: "Eine Rasse wählen"
+	quest.1FF2431BB11612EB.title: "Erkennung: Fallen Origin Arch Angel"
+	quest.200038FB4AC8FC24.title: "Formen der Linie"
+	quest.201E6FD60EEB1008.title: "Erkennung: Beastfolk"
+	quest.2020F6CB8848D18C.title: "Eigenschaften"
+	quest.202D620E882D18BA.title: "Materialien für das Versorgungslager sammeln"
+	quest.20BEE193226CAA74.title: "Erkennung: Queen Wasp Insectar"
+	quest.20ED6E26DD836156.title: "Untergebene"
+	quest.20FCA15264D4A454.title: "Erkennung: Harpy Queen"
+	quest.21159FAB9F426389.title: "Erkennung: Abyss Chimera"
+	quest.21328E94B2D085A6.title: "Erkennung: Soul Chimera"
+	quest.21AC8A8973487061.title: "Erkennung: Nivalis Frost Wolf"
+	quest.21BB8B618C64C532.title: "Erkennung: Spirit Oni"
+	quest.21DF53717ECB8BAA.title: "Die erste Flamme entzünden"
+	quest.2224EAC11604762F.title: "Erkennung: Silk Sovereign"
+	quest.222AA5FC65737AEE.title: "Erkennung: Army Wasp"
+	quest.223A951B6BD5FCEF.title: "Erkennung: Greater Pyre Wyrm"
+	quest.2290F29E570E2A03.title: "Eigenschaften"
+	quest.22DB2BDEE210E445.title: "Rucksaecke"
+	quest.230FB830DCF6572B.title: "Formen der Linie"
+	quest.232688DB6034E8BE.title: "Mit dem Handelswagen fahren"
+	quest.236617D15D41A983.title: "Erkennung: Spirit Beast"
+	quest.23E8E323E0128BCA.title: "Erkennung: Chaos Metalloid"
+	quest.23ED2AEB4F65A2B9.title: "Erkennung: Restricted Saint"
+	quest.241DF17D930F052F.title: "Formen der Linie"
+	quest.24CFED4C2C73163A.title: "Neue Standorte für Königreiche finden"
+	quest.24D2A13556473D5B.title: "Erkennung: Purple Fang"
+	quest.24D4E9934B9FE17A.title: "Erkennung: Blazing Scorch Wolf"
+	quest.250648FA3193A5D6.title: "Landschaft"
+	quest.2539718BFED4DEE8.title: "Erkennung: Dragon Fish"
+	quest.25B58557DE60FA4C.title: "Erkennung: Divine Oni"
+	quest.25F82194E2E02DCC.title: "Erkennung: Siege Chimera"
+	quest.261C76E3E66ED783.title: "Erkennung: Treant"
+	quest.264B7EEA3AB34DFB.title: "Erkennung: Divine Lixivant Mantis"
+	quest.26A65366BEDFE23D.title: "Familienbande knüpfen"
+	quest.270C058AAD5689E7.title: "Ciel"
+	quest.270DF1810A1F5B74.title: "Erkennung: Sundeity Loong"
+	quest.2739EAD28F5ADFE7.title: "Erkennung: Adamant Chimera"
+	quest.2769D43BBBC24CDB.title: "Erkennung: Chimeran"
+	quest.27752112DC53B37B.title: "Erkennung: Lesser Pyre Wyrm"
+	quest.27DDC380742AC2DB.title: "Erkennung: Fallen Dragon"
+	quest.27FF34616B3890E9.title: "Erkennung: Fallen Seraph Of Origin"
+	quest.27FFA0C2AD9A6563.title: "Aufstieg"
+	quest.28201B56D3FA9B1A.title: "Erkennung: Greater Angel"
+	quest.282A7472E10C6D23.title: "Formen der Linie"
+	quest.282CCC5D4DED8D50.title: "Weiser Mann"
+	quest.286966EBEC5582F0.title: "Erkennung: Calamity Chimera"
+	quest.28CBB4D22E2A81C9.title: "Erkennung: Lesser Pyre Wyrm"
+	quest.28CF1C43B1BD9D98.title: "Erkennung: Revenant"
+	quest.2923DE073056E6F6.title: "Das Handbuch"
+	quest.295C2205C5564607.title: "Erkennung: Cherub"
+	quest.29CC2A44F00C3058.title: "Eigenschaften"
+	quest.29D40A172311BDA3.title: "Erkennung: Leviathan Chimera"
+	quest.29E3C40477C3AEDC.title: "Erkennung: God Slime"
+	quest.2A04A07EABD2893F.title: "Beschwoerungen"
+	quest.2A7C301DDA163DE2.title: "Erkennung: Primordial Devil Lord"
+	quest.2AA45490A9E7E5FE.title: "Eigenschaften"
+	quest.2AED8B9A57A05BC3.title: "Erkennung: Molten Spirit Wolf"
+	quest.2B241498B99C4CFD.title: "Erkennung: Light Fang"
+	quest.2B2C0DFC38DEA5AD.title: "Deine Linie"
+	quest.2B2D8F47513CC884.title: "Ursprünge der Chimären"
+	quest.2B8744DA5569EB04.title: "Eigenschaften"
+	quest.2B9BAE848F00508B.title: "Erkennung: Divine Singularity Scorpion"
+	quest.2BA845BD9487895A.title: "Erkennung: Tempest Leviathan"
+	quest.2BDD8891EF2A7D54.title: "Erkennung: Divine Dragon"
+	quest.2BF16F3BA53437B2.title: "Deine Linie"
+	quest.2BF7C553FF2DEC50.title: "Formen der Linie"
+	quest.2C0A4ADEDA9E3C7A.title: "Eigenschaften"
+	quest.2C0FEF8C8B4F8E50.title: "Erkennung: Forgotten"
+	quest.2C2969D427F30581.title: "Erkennung: Storm Spirit Wolf"
+	quest.2C48201B9EBE6A62.title: "Erkennung: Orc Disaster"
+	quest.2C6BABFA947335E2.title: "Erkennung: Dragon Boar"
+	quest.2CFB8D249A275042.title: "Erkennung: Divine Skeleton"
+	quest.2D3FD7DA3A349ADB.title: "Vertiefung: Orks"
+	quest.2D58159FBCCF2508.title: "Erkennung: Lesser Wyvern"
+	quest.2D59F580BA3BAACE.title: "Storage Controller"
+	quest.2D6DFBE65555B874.title: "Gegen Banditen bewaffnen"
+	quest.2D93417098C967B3.title: "Erkennung: Divine Human"
+	quest.2DADBA207B8F2B13.title: "Untergebene ausbilden"
+	quest.2DDFD18388CDED26.title: "Deine Linie"
+	quest.2E89659C55AABC90.title: "Einen Vertrag erfüllen"
+	quest.2F008012FEA25DD4.title: "Erkennung: Mystical Darkness Fang"
+	quest.2F36016C9F14C986.title: "Den Königreichshandel aufbauen"
+	quest.2F8A71CBD4256A96.title: "Erkennung: Ancient Giant"
+	quest.2FB8B305741ADD01.title: "Erkennung: Mystical Green Fang"
+	quest.2FD6FFB56C24E319.title: "Bindungen zu Königreichen knüpfen"
+	quest.2FDF5EC674CBE7B4.title: "Formen der Linie"
+	quest.2FF2922649BEFA91.title: "Erkennung: Giant"
+	quest.2FF900903FCC5693.title: "Den wahren Helden ausbrüten"
+	quest.306304991A86AAB0.title: "Erkennung: Ether Chimera"
+	quest.307BEEC09F81EB62.title: "Die Nistgründe der Wyvern"
+	quest.308BB6546944DDB0.title: "Deine Linie"
+	quest.3108F9EDC93ACA68.title: "Sich auf Ciel vorbereiten"
+	quest.317FAD6BAA7726BD.title: "Einführung in die Lehmgolems"
+	quest.319811731A536963.title: "Raphael erlernen"
+	quest.31E4F44765FCEA64.title: "Erkennung: Angel Dragon"
+	quest.32B27895693E5BAE.title: "Erkennung: Plague Chimera"
+	quest.32C16F37CB10B8CC.title: "Banditenlager"
+	quest.32DF7037E9D94386.title: "Erste Schritte"
+	quest.331FAA18D4641AFC.title: "Erkennung: Arch Daemon"
+	quest.335759712B6584E8.title: "Erkennung: Divine Fox"
+	quest.33667FC8AFBA5819.title: "Die ersten Ressourcen abbauen"
+	quest.33CF41F46B381CB9.title: "Über Benennung nachlesen"
+	quest.33D42DAB4E5B67A2.title: "Bauwerke und Nester finden"
+	quest.3407C523A900B941.title: "Erkennung: Origin Arch Angel"
+	quest.342BC8E2D2D4AFB6.title: "Bürger anwerben"
+	quest.34E4E6FCDAC6C139.title: "Erkennung: Yellow Centipede Savant"
+	quest.34F01C6482C2134F.title: "Ein Drachenei finden"
+	quest.3529395ADFC98739.title: "Die ersten Wahrzeichen finden"
+	quest.353B3D33A6025938.title: "Einführung in die Schreckenswölfe"
+	quest.357707B0F08C4F01.title: "Erkennung: Dragon Bird"
+	quest.35BA201A7CE0DA3B.title: "Erkennung: Army Wasp Savant"
+	quest.35BE47A535A559F2.title: "Strukturen und Nester"
+	quest.35ED140C0B321996.title: "Die erste Familie kennenlernen"
+	quest.361EA075C34C9D33.title: "Erkennung: Mystical Black Fang"
+	quest.3643EB1BF93A2B81.title: "Erkennung: Chaos Doll"
+	quest.365E95EE59C0613A.title: "Gemeinschaftsbande knüpfen"
+	quest.36B0889E6419DF6C.title: "Vertiefung: abgestimmte Wyrme"
+	quest.36B2F070F07E70DE.title: "Den Smaragdvorrat auffüllen"
+	quest.36D050C114E1E3BA.title: "Erkennung: Stag Beetle Savant"
+	quest.36D9AA2EDAF4340D.title: "Monster jagen und Rohstoffe sammeln"
+	quest.37ACA08C67462943.title: "Erkennung: Sproutling"
+	quest.37D8488C82439C6E.title: "Erkennung: Paralysis Soul Insect"
+	quest.37FB39BFCC8F4693.title: "Die erste Siedlung gründen"
+	quest.3818F6B13E254194.title: "Erkennung: Dragon Giant"
+	quest.38B50C9ECAD80B09.title: "Erkennung: Metal Slime"
+	quest.38E26ADC18A3D2ED.title: "Erkennung: Amped Guitar Wolf"
+	quest.3907A865183A9D0C.title: "Erkennung: Arachne"
+	quest.3918D596E4232FAC.title: "Vertiefung: Goblins"
+	quest.3947327693A506F4.title: "Erkennung: Corrosion Soul Insect"
+	quest.3960A5D7FBDBDD82.title: "Einführung in die Echsenmenschen"
+	quest.3A4B420FA9FA3961.title: "Den Addon-Leitfaden lesen"
+	quest.3A818F2ACD51E36D.title: "Upgrades"
+	quest.3A9C7E1B5D2F4086.title: "Zuhause und Rueckkehr"
+	quest.3ABC13574D9E0040.title: "Aufstieg"
+	quest.3AED333282D04BFE.title: "Erkennung: Elf Saint"
+	quest.3B1EFE973170BB8B.title: "Erkennung: Scorchtail Salamander"
+	quest.3B4547487E32940E.title: "Vertiefung: niedere Engel"
+	quest.3B591C6EC1949B8B.title: "Erkennung: Ogre"
+	quest.3B5C7A7085A78A8D.title: "Aufstieg"
+	quest.3BCCF86E11B942AF.title: "Erkennung: Celestial Dragon"
+	quest.3C7D4848F776EE38.title: "Erkennung: Orc Lord"
+	quest.3CD4195AC9801551.title: "HUD, Menue und Vanities"
+	quest.3CDCCB242F9D8F60.title: "Erkennung: Planet Spirit Wolf"
+	quest.3D23813951474149.title: "Vertiefung: niedere Elementare"
+	quest.3D7E0888EA767D79.title: "Erkennung: Regenerator Chimera"
+	quest.3D8B0F273E419949.title: "Erkennung: Apex Chimera"
+	quest.3DA1D8290745241A.title: "Verwaltung"
+	quest.3DB312D68D884529.title: "Erkennung: Wight King"
+	quest.3E25CAE997D4DC71.title: "Erkennung: Death Oni"
+	quest.3E3BEC146CE15198.title: "Blätter treiben"
+	quest.3E5D9EC0A530D579.title: "Erkennung: Adamant Colossus"
+	quest.3F1D84876B080C4D.title: "Formen der Linie"
+	quest.3F34BE70BB7C5DE9.title: "Erkennung: Devil Lord"
+	quest.3F98D9C84A147507.title: "Erkennung: Grand Automaton"
+	quest.3FC063DE1ACBED68.title: "Erkennung: Gale Spirit Wolf"
+	quest.3FFAC0A64B886F4D.title: "Allgemeine Baumaterialien sammeln"
+	quest.3FFADA55180BC529.title: "Entwicklungsvoraussetzungen prüfen"
+	quest.402DF3047D6E2B1B.title: "Einer Gemeinschaft beitreten"
+	quest.406401E7B056354D.title: "Aufstieg"
+	quest.4066649486EC0E86.title: "Aufstieg"
+	quest.40949235178542E4.title: "Deine Linie"
+	quest.410AB4F8BFE68228.title: "Die Weltentwicklung abschließen"
+	quest.41896F16D075EE2F.title: "Deine Linie"
+	quest.418A7686D1FB4914.title: "Erkennung: Lesser Wyvern"
+	quest.41F43BF9A6BBC26E.title: "Das Dungeon kartieren"
+	quest.421160E776E250DB.title: "Formen der Linie"
+	quest.4216495E9446D200.title: "Erkennung: Enflamed Aberration"
+	quest.4222D439922AA757.title: "Erkennung: Elder Dragon"
+	quest.4230DD582314A0D2.title: "Todesnotiz"
+	quest.4249F716CD050CEC.title: "Formen der Linie"
+	quest.426616D9EE9329CB.title: "Erkennung: Spirit Skeleton"
+	quest.430864485975B9E3.title: "Aufstieg"
+	quest.4314E1FBF437952C.title: "Erkennung: Fallen Cherub"
+	quest.43199255F8965E1D.title: "Naming"
+	quest.432AF6F69D8A917D.title: "Eigenschaften"
+	quest.432BB0DF0628A546.title: "Erkennung: Fallen Seraph Of Origin"
+	quest.43599F395D73EEEA.title: "Das Rathaus fertigstellen"
+	quest.437503CA7936948A.title: "Erkennung: Pure Dragon"
+	quest.445AAE3648753F88.title: "Aufstieg"
+	quest.4466D5F7309E2C04.title: "Das erste Skillbuch sammeln"
+	quest.44966C18686E3C2D.title: "Erkennung: Drone Beetle Insectar"
+	quest.45098D8A187675AF.title: "Erkennung: Star King Dragon"
+	quest.452CE465512A4FD7.title: "Eigenschaften"
+	quest.4579B7B789F3A750.title: "Eigenschaften"
+	quest.459BC07E5BE1CAAC.title: "Erkennung: Human"
+	quest.45C9343A14DA6093.title: "Einführung in die Goblins"
+	quest.45DF2F0A636F9752.title: "Gilde und Abenteuer"
+	quest.45FBCAB109AFADF1.title: "Erkennung: Death Dragon"
+	quest.4637A4F02AAC09B4.title: "Das erste eigene Labyrinth errichten"
+	quest.46BD261BC7B4D1F9.title: "Erkennung: Magic Spirit Wolf"
+	quest.46F26FE311E09DE6.title: "Erkennung: Divine Stag Beetle"
+	quest.4704032AFEC3EB8B.title: "Erkennung: Elemental Dragon"
+	quest.473CEF8994D73D43.title: "Volle Meisterschaft erreichen"
+	quest.477D31F0A429109A.title: "Erkennung: Steel Soul Insect"
+	quest.477F94B15C365216.title: "Erkennung: Divine Giant"
+	quest.47BDE347FFEBABC2.title: "Erkennung: Drone Beetle Savant"
+	quest.4809EE5A4CF77549.title: "Aufstieg"
+	quest.48C0FC3D4B02FA74.title: "Erkennung: Primordial Arch Daemon"
+	quest.48E7E2831DBD0984.title: "Aufstieg"
+	quest.493BD9C28BEE6330.title: "Das eigene Labyrinth meistern"
+	quest.4955A5CF8CE88744.title: "Aufstieg"
+	quest.4957D906869D4BB7.title: "Erkennung: Arch Fallen Of Origin"
+	quest.497B03B863E0D272.title: "Aufstieg"
+	quest.49C585CF1586F9E1.title: "Eigenschaften"
+	quest.49E89BA8073E9F87.title: "Aufstieg"
+	quest.49EDC1E0A2B70569.title: "Die Lagergrenze sichern"
+	quest.4A086BD7EB0F8198.title: "Das Ei des wahren Helden erlangen"
+	quest.4A1767DD060A5FBA.title: "Formen der Linie"
+	quest.4A627443FD18895B.title: "Formen der Linie"
+	quest.4A9BCD66EAC94A19.title: "Erkennung: Direwolf"
+	quest.4AE4F578E49176E0.title: "Erkennung: Cherub Of Origin"
+	quest.4AF5ED302AFCBB17.title: "Erkennung: Blue Fang"
+	quest.4B0DECDD0DBDEC34.title: "Erkennung: Divine Preying Mantis"
+	quest.4B1DD06B56E53CD7.title: "Erkennung: Fallen Cherub Of Origin"
+	quest.4B23185ED721406F.title: "Erkennung: Astral Chimera"
+	quest.4B634F3EBCD1FFD9.title: "Die Rückkehr durch das Portal abpassen"
+	quest.4B6FF0ECAFDB8244.title: "Den Raphael-Weg vollenden"
+	quest.4B911E141449198D.title: "Erkennung: Venom Chimera"
+	quest.4B9390E4183F3499.title: "Erkennung: Living Construct"
+	quest.4B99665B700A7EB3.title: "Den ersten Vertrag unterzeichnen"
+	quest.4BBC4F90E0F6A071.title: "Erkennung: High Orc"
+	quest.4BD2C2C1C388FFAD.title: "Einführung in die niederen Wyvern"
+	quest.4BDE6C85D9A96CE6.title: "Erkennung: Dragon Oni"
+	quest.4CE041F7DD976517.title: "Erkennung: Medium Elemental"
+	quest.4CE53A935C899A78.title: "Einführung in die niederen mystischen Füchse"
+	quest.4D06B0145F9DA743.title: "Erkennung"
+	quest.4D2D61E74EAFD595.title: "Erkennung: Soul Aberration"
+	quest.4D3B82967770D292.title: "Erkennung: Queen Wasp"
+	quest.4D7A03CF610F32AE.title: "Vertiefung: Wights"
+	quest.4DABF5A152EF4AA8.title: "Erkennung: Rimefang Drake"
+	quest.4DAFC10CCC312505.title: "Erkennung: Spirit Bird"
+	quest.4DC8E24E637BFA34.title: "Erkennung: Primordial Daemon Lord"
+	quest.4DD7B9F0FD153832.title: "Erkennung: Flame Dragon"
+	quest.4DFDA539C2DFB932.title: "Vertiefung: Schreckenswölfe"
+	quest.4E2E0061D26B2E99.title: "Erkennung: Frostcoil Sea Serpent"
+	quest.4E2F894AAF686146.title: "Einführung in die eingeschränkten Menschen"
+	quest.4E3840FEC4FFEE30.title: "Erkennung: Greater Daemon"
+	quest.4EC925D7A63365D7.title: "Massengüter lagern"
+	quest.4ECE2B126445647C.title: "Erkennung: Insect Dragon"
+	quest.4EE92CBC024F7814.title: "Materialien für das Rathaus sammeln"
+	quest.4F075C1CE817619B.title: "Ciel meistern"
+	quest.4F1DC5B5C7173770.title: "Erkennung: Drone Beetle"
+	quest.4F4F31D66496D620.title: "Erkennung: Vampire Overcomer"
+	quest.50AEAE247955C5DC.title: "Walpurgis"
+	quest.50D71785D24D9031.title: "Erkennung: Hardshell Ant Savant"
+	quest.50D7D0AFA7482143.title: "Formen der Linie"
+	quest.50F564D8E721C1A4.title: "Deine Linie"
+	quest.50FCB8BD3C5BAC80.title: "Erkennung: Divine Inferius"
+	quest.512499AA2DCB728A.title: "Erkennung: Fallen Lesser Angel"
+	quest.51A54C7BA11D06D4.title: "Werkzeug für das Lager sammeln"
+	quest.51A9CA028373E2B3.title: "Erkennung: Arcane Chimera"
+	quest.51B227846128BD2D.title: "Magicule-Vergiftung"
+	quest.51B96581DA5D19D7.title: "Einen Portalrahmen bauen"
+	quest.51DFEC1F428A48B5.title: "Erkennung: Vampire"
+	quest.520DCC1BCA05E19A.title: "Deine Linie"
+	quest.523F72124F73A01D.title: "Das Königreich verteidigen"
+	quest.526A320B68527B42.title: "Erkennung: Army Wasp Insectar"
+	quest.527DD37F1F50DB1B.title: "Erkennung: Enlightened Ogre"
+	quest.52816700533C63C4.title: "Erkennung: Lightning Dragon"
+	quest.528A304859B01573.title: "Aufstieg"
+	quest.535F3099D4A30D60.title: "Eigenschaften"
+	quest.53AC535B5873D742.title: "Erkennung: Divine Drone Beetle"
+	quest.53F4C806B1BAC7BC.title: "Erkennung: Merfolk Saint"
+	quest.54080868B2BBA00E.title: "Aufstieg"
+	quest.54206D078A2DA200.title: "Deine Linie"
+	quest.5448751A48AE7994.title: "Vertiefung: Phantome"
+	quest.54602A35FCDB57C8.title: "Erkennung: Arachnid"
+	quest.54A860E81E05CF93.title: "Erkennung: Greater Wyvern"
+	quest.551E339C564B9B0A.title: "Gräber ausheben"
+	quest.552476021BB8D76A.title: "Erkennung: Flame Soul Insect"
+	quest.55727363DB8522F6.title: "Erkennung: Brood Sovereign"
+	quest.5585A8DD134E10CF.title: "Erkennung: Fire Ant Savant"
+	quest.55AC13369F564EF4.title: "Deine Linie"
+	quest.55B18684664E8840.title: "Schutzzonen"
+	quest.55F926EA8B70FBB4.title: "Erkennung: Mystical Black Fang"
+	quest.562A3901E9102CA4.title: "Ein Versorgungslager aufstellen"
+	quest.562C3A60BFAC7F25.title: "Erkennung: Dryad"
+	quest.566C6413077D36CA.title: "Erkennung: Goblin"
+	quest.5681FBB037451D4E.title: "Vertiefung: eingeschränkte Menschen"
+	quest.569A6E0231078BFC.title: "Vertiefung: niedere Wyvern"
+	quest.577EF18361AFE2C4.title: "Einführung in die Phantome"
+	quest.578D233F0AC80661.title: "Materialien für das Lagerhaus sammeln"
+	quest.57ED2F75DA138FAB.title: "Eigene Labyrinthe"
+	quest.580B3558F8875379.title: "Den Keimlingen begegnen"
+	quest.584C24218DB4B8B3.title: "Erkennung: Undying Chimera"
+	quest.589E2D0C4AD9F53E.title: "Deine Linie"
+	quest.58F1A252420A5976.title: "Erkennung: Orc"
+	quest.595BACB681F3E31B.title: "Aufstieg"
+	quest.597C560A818C4447.title: "Erkennung: Lizardman"
+	quest.5998CB59A4C7DE21.title: "Training und Meisterschaft"
+	quest.59C46A09AB2FFCEB.title: "Erkennung: Hobgoblin"
+	quest.59DAAAD1CACCD3B9.title: "Aufstieg"
+	quest.5A03C735625A6483.title: "Erkennung: Feral Chimeran"
+	quest.5A2D61FAC55AA2F3.title: "Erkennung: Goblin"
+	quest.5A357C68ED5CEEBB.title: "Erkennung: Lightning Soul Insect"
+	quest.5A373C977E9341AE.title: "Erkennung: Magic Golem"
+	quest.5A4D0A86B82B8192.title: "Eigenschaften"
+	quest.5AA87C155D658AD2.title: "Dem Pfad der mystischen Füchse folgen"
+	quest.5ABA5F67A92D8E38.title: "Erkennung: Fallen Greater Angel"
+	quest.5AF2087D3AA91E37.title: "Erkennung: Lizardman"
+	quest.5B3DAD5A1B7A7409.title: "Das erste Wesen benennen"
+	quest.5B447A4168B95431.title: "Magicule-Engineering"
+	quest.5B76CBFD93CBA87B.title: "Einführung in die Wights"
+	quest.5B92D05F951A5E66.title: "Mastery"
+	quest.5BCD3CE14DF46FF5.title: "Erkennung: Empyrean Chimera"
+	quest.5BD69A542D9901EC.title: "Erkennung: Ultimate Slime"
+	quest.5C0018FB216901FB.title: "Erkennung: Divine Dwarf"
+	quest.5C0AEA0D81881D07.title: "Erkennung: Fallen Origin Arch Angel"
+	quest.5C7553EECDC211A4.title: "Erkennung: Lightning Aberration"
+	quest.5CF9D81637BA869B.title: "Create"
+	quest.5CFC01E140AEBD85.title: "Deine Linie"
+	quest.5D1D2A9B51259FFF.title: "Erkennung: Fantasy Soul Insect"
+	quest.5D2128CF093DC753.title: "Die Reinkarnation betreten"
+	quest.5D9B48EFD309160C.title: "Erkennung: Clay Golem"
+	quest.5DC0F1132A8C1224.title: "Erkennung: Mystical Red Fang"
+	quest.5E4A06F45C5E2B5A.title: "Formen der Linie"
+	quest.5E6C4C588C333B23.title: "Das Reich der Blitzdrachen"
+	quest.5E78B811055229D8.title: "Erkennung: Majin Lord"
+	quest.5EE13B2A0BD3B4AC.title: "Formen der Linie"
+	quest.5F173D03E265E8A3.title: "Die ersten Etagen erkunden"
+	quest.5F46375D075DFAC3.title: "Das Addon-Portal finden"
+	quest.5F804AA68F27E233.title: "Erkennung: Divine Vampire"
+	quest.5FB161355EE8360B.title: "Den ersten Bürger unterbringen"
+	quest.5FD9FD71F9367977.title: "Existenzpunkte (EP)"
+	quest.5FF2D579458B7182.title: "Einführung in die Oger"
+	quest.6018B2EE8D8715F2.title: "Erkennung: Greater Glacier Wyrm"
+	quest.6031C937589AAE04.title: "Erkennung: Fallen Seraph"
+	quest.605E93FBCE116F4E.title: "Erkennung: Heavenly Restriction"
+	quest.607BE780D22FBA39.title: "Erkennung: World Tree Guardian"
+	quest.60D264751911643C.title: "Grabsteine"
+	quest.61000B3B8912CD83.title: "Erkennung: Tengu Saint"
+	quest.610F09BDD9B8B034.title: "Die Kolonie erleuchten"
+	quest.614758A2A699F906.title: "Erkennung: Scorch Wolf"
+	quest.616CDD17345278D7.title: "Erkennung: Fallen Arch Angel"
+	quest.6180A0B2C500D360.title: "Aufstieg"
+	quest.61B052D621D8BC41.title: "Erkennung: Harpy"
+	quest.620CC8A03ECCBB8C.title: "Formen der Linie"
+	quest.62237066B66FD878.title: "Skillbücher lesen"
+	quest.622485C39051938E.title: "Die Welt formen"
+	quest.62344D00610326C5.title: "Himmelsdrachen über dir"
+	quest.6253D3176C6CE0B3.title: "Formen der Linie"
+	quest.626397D08E8AE2FB.title: "Erkennung: Enlightened Hobgoblin"
+	quest.6282EFFFBDDF510E.title: "Erkennung: Darkness Fang"
+	quest.6296C1F5FEE2504A.title: "Deine Linie"
+	quest.62B1050541FF3137.title: "Das Kolonie-Banner hissen"
+	quest.62BCA690D403D12B.title: "Erkennung: General"
+	quest.62D8504205B46EF9.title: "Eine Handelstruhe füllen"
+	quest.62DCD934C656AB0A.title: "Erkennung: Dragon Wolf"
+	quest.62FD012BCEB7C306.title: "Den Einflussbereich der Siedlung erweitern"
+	quest.630E33A88D30FBEE.title: "Das beschworene Wesen binden"
+	quest.636B2FCF7281832A.title: "Aufstieg"
+	quest.638E382428A2112F.title: "Erkennung: Human Saint"
+	quest.63F56C14608BF5B6.title: "Aufstieg"
+	quest.649C2781EC465041.title: "Eigenschaften"
+	quest.64CC2A60F26B92BC.title: "Erkennung: Divine Fighter"
+	quest.652881ECB64BF103.title: "Die tieferen Etagen überleben"
+	quest.653D2C82B2FD49E0.title: "Voelker und Familien"
+	quest.654AFBEA5509D1CB.title: "Mit der Kolonie handeln"
+	quest.658C989643438C75.title: "Erkennung: Brown Fang"
+	quest.65A21ECC1376CD79.title: "Entwicklung verstehen"
+	quest.65CF487A7BF7BFCE.title: "Erkennung: Sky Chimera"
+	quest.6625E169879D0F56.title: "Aufstieg"
+	quest.66A76841D245E079.title: "Erkennung: Mystic Angel Of Origin"
+	quest.66E61F2604E03488.title: "Erkennung: Ocean Spirit Wolf"
+	quest.670C51A18DE948DB.title: "Erkennung: Lesser Glacier Wyrm"
+	quest.6723B59F32DAE684.title: "Materialien für die Bauhütte sammeln"
+	quest.673407063D4F3003.title: "Meisterschaft"
+	quest.673DCD59EB93E0CA.title: "Erkennung: Tempest Chimera"
+	quest.678B2EC49D49971C.title: "Erkennung: Mystical Red Fang"
+	quest.67BF7262BA6C997B.title: "Erkennung: Ghoul"
+	quest.67DF8A638494E417.title: "Erkennung: Staff Officer"
+	quest.687ED84110507B3E.title: "Addon-Ausrüstung schmieden"
+	quest.689AA058CF2D4ABB.title: "Wurzeln schlagen"
+	quest.68CF4A6F93A4D4C6.title: "Eigenschaften"
+	quest.691EF0939C91CB20.title: "Erkennung: Frostwrought Leviathan"
+	quest.693B5A9E50FF0E37.title: "Die Siedlung wachsen lassen"
+	quest.697CDBF7086A986E.title: "Eigenschaften"
+	quest.699C47794D71C947.title: "Einführung in die niederen Engel"
+	quest.69B0661D8A0DD797.title: "Erkennung: Greater Giant"
+	quest.69C1313D2A691526.title: "Erkennung: Daemon Lord"
+	quest.69E4E5D0C8FDF6E0.title: "Erkennung: Mountain Spirit Wolf"
+	quest.6A01ECA90A536384.title: "Erkennung: Phantom"
+	quest.6A0B8E0F8234C189.title: "Erkennung: §6Ninetail"
+	quest.6A136F2B27DCB940.title: "Deine Linie"
+	quest.6A3127B51DB62664.title: "Standort wählen"
+	quest.6A312B7863ACE8B8.title: "Eigenschaften"
+	quest.6A39D9E4F579639D.title: "Eigenschaften"
+	quest.6A45356AE8019BC0.title: "Erkennung: Dissonance Deity"
+	quest.6A8E69C2FFB06D4B.title: "Erkennung: Arch Doll"
+	quest.6AE34D133B2B458E.title: "Sich auf Raphael vorbereiten"
+	quest.6AF79524B937CC8F.title: "Skill-Meisterschaft studieren"
+	quest.6B06DB9C86701DB6.title: "Aufstieg"
+	quest.6B140E755FF0687B.title: "Erkennung: Mystical Brown Fang"
+	quest.6B35D8BBB6B6FFE8.title: "Erkennung: Gravity Soul Insect"
+	quest.6B40F8AAB236343A.title: "Schleimessenz sammeln"
+	quest.6B44295976737CF2.title: "Erkennung: Balanced Dragon"
+	quest.6BAB264B8997FFDB.title: "Vertiefung: Drachoide"
+	quest.6BC46146F591BF89.title: "Eigenschaften"
+	quest.6BDF647AF63DEA42.title: "Erkennung: Divine Automaton"
+	quest.6BEF74A4A2C4B12D.title: "Formen der Linie"
+	quest.6C2B56B767ABB58F.title: "Erkennung: Scorchtalon Wyvern"
+	quest.6C367F233DFA1055.title: "Das Labyrinth betreten"
+	quest.6C6AD567E8509CC6.title: "Erkennung: Ogre"
+	quest.6C95E86A62B98098.title: "Erkennung: Wicked Oni"
+	quest.6CA01E6F96D15772.title: "Erkennung: Greater Arachnid"
+	quest.6D01BBB4F676F03B.title: "Erste Chunks beanspruchen"
+	quest.6D1A2EC18069E090.title: "Erkennung: Divine Fighter"
+	quest.6D2F867F7B8C3DA1.title: "Vertiefung: niedere mystische Füchse"
+	quest.6D6A5B07877EBB78.title: "Erkennung: Dragonoid"
+	quest.6DBDC08695D40473.title: "Skills"
+	quest.6E2B876947B738A5.title: "Erkennung: Divine Tengu"
+	quest.6E43BB66E8427F4A.title: "Erkennung: Kijin"
+	quest.6E4ED01A84D57EC8.title: "Erkennung: Field Officer"
+	quest.6E5EFBB005DE4567.title: "Deine Linie"
+	quest.6E6375CC0FD3A4B3.title: "Erkennung: Daemon Doll"
+	quest.6E8952D8E357B9AA.title: "Einen Urdämon beschwören"
+	quest.6E896F60F239F1C9.title: "Einführung in die Drachoide"
+	quest.6EB339E760C0A87F.title: "Resistenzen"
+	quest.6EC29D9F08E81A36.title: "Erkennung: Chimera Overlord"
+	quest.6ED65C332ED010D9.title: "Regeln und Belohnung"
+	quest.6EDE8A596B901139.title: "Erkennung: Daemon Dragon"
+	quest.6EE7E55C08C6E7DC.title: "Erkennung: §5Greater §dMystic Fox"
+	quest.6F01F0E5AD33141C.title: "Erkennung: Seraph Of Origin"
+	quest.6F4F66D18DBDBD0D.title: "Erkennung: Earth Soul Insect"
+	quest.6F6C9CDF264BFEC4.title: "Aufstieg"
+	quest.6F8C5F885435A6B8.title: "Erkennung: Purple Centipede Savant"
+	quest.6FAD21E6608B46FC.title: "Die Item-Übertragung automatisieren"
+	quest.6FAD3673201A6DFA.title: "Formen der Linie"
+	quest.6FB7443A3E1A5B53.title: "Erkennung: Black Fang"
+	quest.6FCD6C44EA62115C.title: "Erkennung: Fallen Lord Of Origin"
+	quest.705016C364887AE6.title: "Erkennung: Glacier Spirit Wolf"
+	quest.707FF455E66EE09A.title: "Die Siedlung schützen"
+	quest.7095D50561AB1787.title: "Erkennung: Divine Fire Ant"
+	quest.70AD0608CB3B501D.title: "Erkennung: Lesser Angel"
+	quest.70B2D0F629081924.title: "Erkennung: Tempest Star Wolf"
+	quest.70C213997FDB0D62.title: "Tiefer hinabsteigen"
+	quest.70E3D69E73A0C57E.title: "Erkennung: Lesser Daemon"
+	quest.70FACD6A2C06326C.title: "Erkennung: Restricted Human"
+	quest.7119AF486772A4DF.title: "Dem Kriegsruf folgen"
+	quest.7120A51AB6D765FA.title: "Erkennung: Ancient Dragon"
+	quest.7130EAF5D45853B7.title: "Erkennung: Sunfire Lindwurm"
+	quest.7158F85BA0141162.title: "Erkennung: Guitar Wolf"
+	quest.71743C8CD1410206.title: "Erkennung: Divine Majin Elemental"
+	quest.71A11F0FD880F044.title: "EP-Meilenstein"
+	quest.71BCE5B7F094A455.title: "Drachengebiet beanspruchen"
+	quest.71D1DD4E274C8192.title: "Erkennung: Wight"
+	quest.71FB15FEF43B9CD5.title: "Skillbücher verwenden"
+	quest.722C58C024724A1B.title: "Die erste Create-Maschine bauen"
+	quest.72969B25AC04F5AB.title: "Erkennung: Mystic Angel Of Origin"
+	quest.72976B7DDEC0EF24.title: "Erkennung: Divine Tengu"
+	quest.72CBB60862671FED.title: "Deine Linie"
+	quest.72CF84FFB960A5F0.title: "Erkennung: Empty"
+	quest.72D80F151C188ED4.title: "Erkennung: String Spirit Wolf"
+	quest.730B4234DDF0A3CF.title: "Erkennung: Wasp"
+	quest.732FEB2DE8EA9DDA.title: "Aufstieg"
+	quest.73900DB2F310C06C.title: "Den ersten Vertrag verfassen"
+	quest.74413826686DA02F.title: "Erkennung: Insect"
+	quest.7457AE46A48558FB.title: "Eigenschaften"
+	quest.74822F98455DFF4E.title: "Deine Linie"
+	quest.74912643444B9A1F.title: "Erkennung: Hobgoblin Saint"
+	quest.74A4321C724BCDE2.title: "Die Urdämonen entdecken"
+	quest.74CDCD66013620EA.title: "Erkennung: Dragonoid"
+	quest.74FE64698345CD54.title: "Deine Linie"
+	quest.755212A83E152083.title: "Erkennung: Star Wolf"
+	quest.7561CFD000698498.title: "Erkennung: Mystical Green Fang"
+	quest.75918BDBDA6F696E.title: "Erkennung: Red Fang"
+	quest.7682060A77DFAADD.title: "Erkennung: Scorch Wolf"
+	quest.76A8301D088248B5.title: "Deine Linie"
+	quest.76DDA8DE280BA169.title: "Das Spinnennetz weben"
+	quest.76E770EF5AF176B1.title: "Die Bauernhütte einrichten"
+	quest.77484D31186D114C.title: "Deine Linie"
+	quest.77972003024961BA.title: "Das erste Königreich gründen"
+	quest.77BF61AF97EAEB3C.title: "Eigenschaften"
+	quest.77D9FC72AE26D42F.title: "Seltene Monster"
+	quest.78018525A7C0AD47.title: "Aufstieg"
+	quest.78ACDE6624CA2DEA.title: "Erkennung: Slime"
+	quest.790A19B48360DD5E.title: "Den ersten Gegner absorbieren"
+	quest.791C9FBF39C8EE75.title: "Erkennung: Lesser Elemental"
+	quest.795938832C26A065.title: "Dem Pfad der Chimären folgen"
+	quest.79C777C1882EB6E0.title: "Erkennung: Divine Blue Centipede"
+	quest.7A5C81EBAF126FD2.title: "Erkennung: Blue Fang"
+	quest.7A80DB3369FF2F56.title: "Erkennung: Divine Wolf"
+	quest.7B0F2560B09E8FF8.title: "Erkennung: Seraph"
+	quest.7B221901867F5476.title: "Formen der Linie"
+	quest.7B745A87F3399376.title: "Erkennung: Star Soul Insect"
+	quest.7BEC1BBC6446CD48.title: "Erkennung: Beast Lord"
+	quest.7C45CDEECCE979D6.title: "Erkennung: Penumbra Spirit Wolf"
+	quest.7C51E3C8FEF0A715.title: "Benennung"
+	quest.7CB2AFE2AFFC6AC7.title: "Erkennung: Wight"
+	quest.7CCEC1A94445909A.title: "Eigenschaften"
+	quest.7CDDA73AF784E253.title: "Erkennung: Lesser Elemental"
+	quest.7D12F2A582574038.title: "Ursprünge der mystischen Füchse"
+	quest.7D35B92B82C69C52.title: "Erkennung: Tengu"
+	quest.7D885BB454F9DB27.title: "Zum Keimling erblühen"
+	quest.7D9F116D52247873.title: "Erkennung: Divine Boar"
+	quest.7DE59BE4646B77D9.title: "Eigenschaften"
+	quest.7E0239C41571C6BF.title: "Erkennung: Tempest Star Wolf"
+	quest.7E048A28A7A8070E.title: "Erkennung: Divine Army Wasp"
+	quest.7E09042EC948A748.title: "Erkennung: Dragon"
+	quest.7E13273AE6966F2C.title: "Erkennung: Storm Dragon"
+	quest.7E26D76D0C525CD9.title: "Kolonielieferungen automatisieren"
+	quest.7E5FEF3600E25C2C.title: "Erkennung: Divine Elemental"
+	quest.7E627045E85BDA17.title: "Den Weg des Dämonenfürsten vollenden"
+	quest.7E73FD39C58A7B74.title: "Erkennung: Queen Wasp Savant"
+	quest.7EBF5140BC60D01F.title: "Aufstieg"
+	quest.7EECB10A4AD376E8.title: "Erkennung: Divine Loxodrome Scorpion"
+	quest.7F17D710EA04BF0A.title: "Erkennung: Rimeblight Hydra"
+	quest.7F681263AE8D3BD7.title: "Formen der Linie"
+	quest.7F812F779D9B261A.title: "Raphael meistern"
+	quest.7FB561BB6674600E.title: "Erkennung: Mystical Purple Fang"
+	quest.7FEAD77486D26FF3.title: "Erkennung: Carapace Chimeran"
+	quest.0005A19BAD7C234F.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Divine Giant, Dragon Giant"
+	]
+	quest.0052778A99DDBD2B.quest_desc: [
+		"Die Universität (blockhutuniversity) erforscht Boni:"
+		"mehr Arbeiter, schnelleres Bauen, bessere Wachen."
+		"Forschung kostet Ressourcen und Zeit."
+	]
+	quest.0063C1F3EFE325AC.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Beastfolk, Beast Lord, Spirit Beast, Divine Beast, Dragon Beast"
+	]
+	quest.01270EA9DA1AE937.quest_desc: [
+		"Die Hut-Benachrichtigung listet benötigte Blöcke."
+		"Lege sie ins Hut-Inventar oder in die nächste Truhe - der"
+		"Builder holt sie sich selbst, sobald alles da ist."
+	]
+	quest.02183C91CC257EAA.quest_desc: [
+		"Die Universität (blockhutuniversity) erforscht Boni:"
+		"mehr Arbeiter, schnelleres Bauen, bessere Wachen."
+		"Forschung kostet Ressourcen und Zeit."
+	]
+	quest.0257F44B1D2FB4D4.quest_desc: [
+		"Kriege zwischen Nationen folgen Regeln: Erklärung,"
+		"Verlauf, Waffenstillstand, Frieden. Spieler-Claims bleiben"
+		"unter allen Umständen geschützt - keine Offline-Eroberung."
+	]
+	quest.026FD613CE4487B6.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+		"- Heilt nicht durch Nahrung - andere Wege der Regeneration noetig."
+	]
+	quest.02DC9C9D0E19C62F.quest_desc: [
+		"Mumien und Pharaos sind Untote - sie zählen NICHT als"
+		"Humanoide und geben keinen Fortschritt für"
+		"Humanoid-Kill-Bedingungen."
+	]
+	quest.030C9423C2D3C637.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Phantom, Forgotten, Empty, Ascended, Whole, Bound Enlightenment, Heavenly Restriction, Dissonance Deity, Violence Deity, Majin Lord, Divine Excelsius, Divine Inferius, Divine Majin Elemental, Divine Tengu, General, Field Officer, Staff Officer, Fallen"
+	]
+	quest.0364D5B720A0C3FC.quest_desc: [
+		"Geisterwesen in Insektenform - jedes einem Aspekt der Welt gewidmet."
+	]
+	quest.043CD3011700EBBD.quest_desc: [
+		"Beseelte Puppen - künstliche Körper mit echtem Geist, einst gebaut, nun lebendig."
+	]
+	quest.06BB1C1724FA41B4.quest_desc: [
+		"Verkörperte Elemente - die reinsten Geister der Naturkräfte."
+	]
+	quest.06CDF3988AF0E380.quest_desc: [
+		"Ein Körper aus Ton und Magie - erschaffen, nicht geboren."
+		"Golems kennen weder Hunger noch Schmerz, nur Zweck."
+	]
+	quest.06D707FB80116CEE.quest_desc: [
+		"Die Tensura-Backpack-Expansion passt die Rucksäcke an"
+		"Magicules und die hohen Stackgrößen dieser Welt an."
+	]
+	quest.0720E656EEDC0B6C.quest_desc: [
+		"Dieser Skill wächst durch Nutzung. Erreiche Meisterschaft"
+		"und seine Wirkung vervielfacht sich. Diese Quest erfüllt"
+		"sich automatisch, sobald du ihn meisterst."
+	]
+	quest.07A768EA6B75954E.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Dwarf, Dwarf Saint, Divine Dwarf"
+	]
+	quest.07C60F485BD60BB8.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Arachnid, Greater Arachnid, Arachne, Brood Sovereign,"
+		"Eclipse Broodmother, Silk Sovereign"
+	]
+	quest.07EDA0CD800AEF43.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Bestienblut: tierische Sinne und Instinkte."
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Menschenaehnlich: kann sich unter Humanoiden bewegen."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+		"- Drachenblut: verwandt mit den Wahren Drachen."
+	]
+	quest.091A4363E980D68B.quest_desc: [
+		"Uralte Wesen aus der Geisterwelt - Hierarchien von geringen Daemonen bis zu den Urbösen."
+	]
+	quest.09FD078B7834244D.quest_desc: [
+		"Es gibt Gegenpole fuer jede Kraft: Wahre Helden unter den"
+		"Menschen, Wahre Drachen als aeonsalte Naturgewalten."
+		"Solche Gipfel existieren auch fuer Spieler - aber der Weg"
+		"ist steiler als jeder Berg dieser Welt."
+	]
+	quest.0A05832E178B5CBA.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Kann frei fliegen - die Welt von oben gehoert dir."
+		"- Erscheint in geistiger Form."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+	]
+	quest.0A51783C2752FCC4.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.0AEA1E18AC5872EB.quest_desc: [
+		"Setze den Aufsteller auf freiem, ebenem Boden und"
+		"wähle im Ghost-Vorschau-Modus eine Richtung. Häufige"
+		"Fehler: Wasser-/Lava-Blöcke oder Unebenheit im Bereich -"
+		"die Fehlermeldung sagt dir was fehlt."
+	]
+	quest.0B5C33F34C84314D.quest_desc: [
+		"Verbessere Rathaus und Gebäude über deren Interfaces:"
+		"höhere Stufen = mehr Bürger, mehr Arbeiter, mehr Platz."
+		"Das Rathaus-Level deckelt die anderen Gebäude."
+	]
+	quest.0B61552CF4F68B4F.quest_desc: [
+		"Raphael - die evolvierte Form von Great Sage. Weisheit,"
+		"die den Verstand der Welt übersteigt."
+	]
+	quest.0D0FE6AE1796ADDB.quest_desc: [
+		"Warehouse + Courier + Postbox (blockpostbox) ergeben"
+		"die Selbstversorgung: Arbeiter bestellen selbst, was sie"
+		"brauchen."
+	]
+	quest.0D365539D6CB9E3E.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+		"- Drachenblut: verwandt mit den Wahren Drachen."
+	]
+	quest.0D744BBC30A2DBDA.quest_desc: [
+		"Geschützt: Blöcke, Truhen, Sophisticated-Behälter,"
+		"Türen, Maschinen. NICHT geschützt: dein eigener Leichtsinn"
+		"- TNT/Feuer außerhalb der Flags wirkt weiter."
+	]
+	quest.0DF74C3D75955E8F.quest_desc: [
+		"Der Tod ist nicht das Ende - aber er hat Konsequenzen."
+		"Mit PlayerRevive wirst du zunaechst nur kampfunfaehig:"
+		"Mitspieler koennen dich wiederbeleben!"
+		"Freiwillige Wiedergeburt (Reinkarnation) ist jederzeit moeglich"
+		"und ermoeglicht einen Neuanfang mit neuer Rasse - dein Wissen"
+		"aus diesem Handbuch bleibt dir erhalten."
+	]
+	quest.0E714E558D193C51.quest_desc: [
+		"Die ikonischste Existenz dieser Welt! Slimes sind formlose Wesen voller Potenzial - die Linie, der die groesste Legende entsprang."
+	]
+	quest.0ED7FC6AE7F2AFD1.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Kann frei fliegen - die Welt von oben gehoert dir."
+		"- Erscheint in geistiger Form."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+		"- Drachenblut: verwandt mit den Wahren Drachen."
+	]
+	quest.0F315770D707FAD9.quest_desc: [
+		"Die vermeintlich schwächste Rasse - doch Menschen erzeugen Helden, Heilige und die ehrgeizigsten Nationen."
+	]
+	quest.10A12B93E2980D65.quest_desc: [
+		"Die Truhe des Supply Camps enthält das Rathaus-Schild"
+		"(blockhuttownhall) und ein Build Tool. Ohne Rathaus kann"
+		"die Kolonie nicht offiziell gegründet werden."
+	]
+	quest.10BC9ACE041C5621.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Merfolk, Enlightened Merfolk, Merfolk Saint, Divine Fish, Dragon Fish"
+	]
+	quest.11EE20742CD6F423.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Daemonennatur: uralte Wesen aus dem Reich der Geister."
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Kann frei fliegen - die Welt von oben gehoert dir."
+		"- Erscheint in geistiger Form."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+	]
+	quest.13488331A841DFCF.quest_desc: [
+		"Waystones und das Warp-Pad in der Welt erlauben"
+		"sichere Fernreisen zwischen entdeckten Punkten."
+	]
+	quest.14433385501C347E.quest_desc: [
+		"Rucksäcke sind tragbares Lager: mehr Inventar,"
+		"Upgrade-Slots und Auto-Funktionen unterwegs."
+	]
+	quest.152FE8E385460481.quest_desc: [
+		"Langlebige, magiebegabte Waldmenschen mit stolzer Tradition."
+	]
+	quest.15558CF2DFC5FB10.quest_desc: [
+		"Die Linie des Ursprungs - und jene, die davon abfielen. Geheimnisvoll und mächtig."
+	]
+	quest.178ADEC3D25A8488.quest_desc: [
+		"Tensura-Monster durchstreifen viele Biome: Schleime,"
+		"Direwoelfe, Rieseninsekten und weit Schlimmeres. Sie droppen"
+		"besondere Materialien - auch Tensura-Erze und Pflanzen"
+		"kommen in der Welt vor."
+		"Die Magicule-Konzentration variiert von Chunk zu Chunk"
+		"und praegt, welche Wesen wo gedeihen."
+	]
+	quest.17D613C40A14F80B.quest_desc: [
+		"Waystones ermoeglichen schnelles Reisen zwischen entdeckten"
+		"Punkten. Baue sie in deinen Siedlungen und vernetze dein Reich."
+		"Chunky generiert die Welt im Hintergrund vor - damit bleiben"
+		"die Server-TPS auch bei Erkundungszuegen stabil."
+	]
+	quest.1868535C9531377B.quest_desc: [
+		"Dieser Skill wächst durch Nutzung. Erreiche Meisterschaft"
+		"und seine Wirkung vervielfacht sich. Diese Quest erfüllt"
+		"sich automatisch, sobald du ihn meisterst."
+	]
+	quest.188D02E96D1165AC.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Drachenblut: verwandt mit den Wahren Drachen."
+	]
+	quest.1986B2AA1EC5D6A8.quest_desc: [
+		"Schlangenhafte Grosswesen - von Frostwürmern der Tiefsee bis zum Sonnendrachen."
+	]
+	quest.1A04C179E0817C95.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Human, Human Saint, Divine Human, Divine Fighter, Hobgoblin Saint"
+	]
+	quest.1A43AAFEECA1CC77.quest_desc: [
+		"Predator ist die verschlingende Kraft: nimm Materie und"
+		"Fähigkeiten in dich auf, analysiere und mache sie zu deinen."
+		"Die zentrale Triebkraft der Slime-Linie."
+	]
+	quest.1BD16090F0774771.quest_desc: [
+		"Willkommen in der Welt von Tensura! Du wurdest reinkarniert."
+		"Beim ersten Beitritt waehlst du deine Rasse - oder sie wird"
+		"zufaellig bestimmt. Diese Entscheidung praegt alles: deine"
+		"Faehigkeiten, deine Evolution, deinen Weg."
+		"Dieses Handbuch erkennt deine Rasse automatisch und oeffnet"
+		"passende Kapitel. Du musst nichts freischalten - spiele einfach."
+	]
+	quest.1C2A96FBCC24CF00.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.1E5369DABD6C4D0A.quest_desc: [
+		"Setze das Rathaus an einem zentralen Punkt und öffne"
+		"sein Interface: \"Gründen\" legt deine Kolonie offiziell an"
+		"und dich zum Bürgermeister. Der Bereich wird fortan vom"
+		"Kolonie-Schutz erfasst."
+	]
+	quest.1ED621B6FD03DD84.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.200038FB4AC8FC24.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Dragon Wolf, Divine Wolf, Antumbra Spirit Wolf, Gale Spirit Wolf, Glacier Spirit Wolf, Magic Spirit Wolf, Molten Spirit Wolf, Mountain Spirit Wolf, Ocean Spirit Wolf, Penumbra Spirit Wolf, Planet Spirit Wolf, Storm Spirit Wolf, String Spirit Wolf, Volcanic Spirit Wolf"
+	]
+	quest.2020F6CB8848D18C.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Kann frei fliegen - die Welt von oben gehoert dir."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+	]
+	quest.20ED6E26DD836156.quest_desc: [
+		"Benannte und beschworene Diener folgen Befehlen,"
+		"verteidigen dich und reisen mit. Ihre Loyalität hängt"
+		"von deiner Behandlung ab."
+	]
+	quest.2290F29E570E2A03.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+		"- Drachenblut: verwandt mit den Wahren Drachen."
+	]
+	quest.22DB2BDEE210E445.quest_desc: [
+		"Sophisticated Backpacks erweitern dein Inventar enorm -"
+		"mit Upgrades fuer automatisches Aufsammeln, Komprimierung"
+		"und mehr. Die Tensura-Backpack-Erweiterung ergaenzt eigene"
+		"Upgrades."
+		"Standardtaste: B (frei belegbar in den Steuerungseinstellungen)."
+	]
+	quest.230FB830DCF6572B.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Harpy, Harpy Queen, Spirit Bird, Divine Bird, Dragon Bird"
+	]
+	quest.241DF17D930F052F.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Lizardman, Dragonewt, True Dragonewt, Dragonoid, True Dragonoid"
+	]
+	quest.250648FA3193A5D6.quest_desc: [
+		"Die Welt ist gewaltig: Oh The Biomes Weve Gone und Tectonic"
+		"formen ueber hundert Biome - von sanften Wiesen bis zu"
+		"schroffen Gebirgen. Darin eingebettet liegen die mystischen"
+		"Tensura-Biome wie der Ancient Forest."
+		"Flache Weiten eignen sich fuer Siedlungen und Koenigreiche."
+	]
+	quest.270C058AAD5689E7.quest_desc: [
+		"Ciel - die endgültige Stimme. Der Gipfel der analytischen"
+		"Linie, ein eigenständiges Bewusstsein."
+	]
+	quest.27FFA0C2AD9A6563.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.282A7472E10C6D23.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Divine Dragon, Angel Dragon, Blood Dragon, Daemon Dragon, Death Dragon, Dragonoid, Elemental Dragon, Fallen Dragon, Insect Dragon, Mystic Dragon, Pure Dragon, True Dragon"
+	]
+	quest.282CCC5D4DED8D50.quest_desc: [
+		"Du besitzt Great Sage - die analytische Begleitstimme!"
+		"Sie analysiert die Welt, beantwortet Fragen und unterstützt"
+		"dich mit Menüs (standardmäßig Taste B oder G konfliktfrei"
+		"vorbelegt)."
+	]
+	quest.28CBB4D22E2A81C9.quest_desc: [
+		"Die Hölle bindet deine Rückkehr: das letzte benutzte"
+		"Portal merkt sich der Link-Service - du kommst genau"
+		"dorthin zurück, wo du herkamst."
+	]
+	quest.2923DE073056E6F6.quest_desc: [
+		"Kapitel erscheinen automatisch links, wenn sie relevant werden:"
+		"- Rassenkapitel: sobald du die Rasse besitzt"
+		"- Skillkapitel: sobald du den Skill erlernst"
+		"- Bei Wiedergeburt oder Evolution passt sich alles an"
+		"Quests mit Haekchen bestaetigst du per Klick. Viele andere"
+		"erfuellen sich von selbst - einfach durch Spielen."
+	]
+	quest.29CC2A44F00C3058.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Wechselwarm: Kaelte macht traege, Waerme gibt Kraft."
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+		"- Drachenblut: verwandt mit den Wahren Drachen."
+	]
+	quest.2A04A07EABD2893F.quest_desc: [
+		"Maechtige Wesen koennen Geister, Daemonen und andere Entitaeten"
+		"beschwoeren und binden. Beschworene Diener kaempfen fuer dich -"
+		"und manche Faehigkeiten lassen sich ueber sie wirken."
+		"Geister spielen in der Magie dieser Welt eine zentrale Rolle."
+	]
+	quest.2AA45490A9E7E5FE.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Menschenaehnlich: kann sich unter Humanoiden bewegen."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+	]
+	quest.2B2C0DFC38DEA5AD.quest_desc: [
+		"Menschen mit Bestienblut - tierische Kraft in humanoider Gestalt, organisiert in Stämmen und Reichen."
+	]
+	quest.2B8744DA5569EB04.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Kann unter Wasser atmen."
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Menschenaehnlich: kann sich unter Humanoiden bewegen."
+		"- Braucht Feuchtigkeit - Trockenheit schadet auf Dauer."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+		"- Drachenblut: verwandt mit den Wahren Drachen."
+	]
+	quest.2BF16F3BA53437B2.quest_desc: [
+		"Der Neunschwänzige beginnt als kleiner Fuchs mit einem"
+		"einzigen Schweif - jede Stufe fügt Macht und Schweife."
+	]
+	quest.2BF7C553FF2DEC50.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Lesser Daemon, Greater Daemon, Arch Daemon, Daemon Lord, Devil Lord, Primordial Arch Daemon, Primordial Daemon Lord, Primordial Devil Lord"
+	]
+	quest.2C0A4ADEDA9E3C7A.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+		"- Drachenblut: verwandt mit den Wahren Drachen."
+	]
+	quest.2D59F580BA3BAACE.quest_desc: [
+		"Der Controller verlinkt alle angrenzenden Behälter zu"
+		"einem Netz - ein Zugriffspunkt für dein ganzes Lager."
+	]
+	quest.2DADBA207B8F2B13.quest_desc: [
+		"Better Subordinates: echte Untergebene koennen trainiert"
+		"werden, Skills lernen und Mastery aufbauen - ueber die"
+		"nativen Tensura-Befehle. Klone und Doppelgaenger zaehlen"
+		"nicht als vollwertige Untergebene."
+	]
+	quest.2DDFD18388CDED26.quest_desc: [
+		"Kriegerische Riesenwesen - eine Linie, die einst fast ausgeloescht wurde und groesste Krieger hervorbrachte."
+	]
+	quest.2FB8B305741ADD01.quest_desc: [
+		"Der Controller verlinkt alle angrenzenden Behälter zu"
+		"einem Netz - ein Zugriffspunkt für dein ganzes Lager."
+	]
+	quest.2FD6FFB56C24E319.quest_desc: [
+		"Der Kurier (blockhutdeliveryman) transportiert Güter"
+		"zwischen Hütten und Lager - erst ab hier läuft die"
+		"Versorgung automatisch."
+	]
+	quest.2FDF5EC674CBE7B4.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Death Oni, Spirit Oni, Divine Oni, Dragon Oni"
+	]
+	quest.308BB6546944DDB0.quest_desc: [
+		"Spinnengestaltige Jäger des Jura-Waldes - schnell, giftig und"
+		"Meister des Hinterhalts. Arachniden spinnen Netze und legen"
+		"ihre Beute in Fäden lahm."
+	]
+	quest.319811731A536963.quest_desc: [
+		"Dieser Skill wächst durch Nutzung. Erreiche Meisterschaft"
+		"und seine Wirkung vervielfacht sich. Diese Quest erfüllt"
+		"sich automatisch, sobald du ihn meisterst."
+	]
+	quest.32C16F37CB10B8CC.quest_desc: [
+		"Über der Welt verteilt existieren Raider-Lager. Das"
+		"Reich entdeckt sie automatisch; geleerte Lager werden"
+		"mit der Zeit wieder besiedelt - ohne Welt-Reset."
+	]
+	quest.32DF7037E9D94386.quest_desc: [
+		"Dein Spawn ist rassenangepasst und gesichert. Die ersten Minuten:"
+		"- Orientiere dich in deinem Startgebiet"
+		"- Sammle Grundressourcen wie in jedem Minecraft"
+		"- Beachte die Magicule-Konzentration deiner Umgebung (HUD)"
+		"- Hohe Magicule-Zonen sind fuer schwache Wesen GIFTIG"
+		"Rassenspezifische Staerken und Schwaechen findest du in deinem"
+		"Rassenkapitel, sobald es erscheint."
+	]
+	quest.342BC8E2D2D4AFB6.quest_desc: [
+		"Neue Bürger wandern ein, wenn Betten frei sind, oder"
+		"werden geboren, wenn Familien wohnen. Über das Rathaus"
+		"siehst du Bedarf und Zufriedenheit."
+	]
+	quest.35BE47A535A559F2.quest_desc: [
+		"Die Welt beherbergt Orte der Tensura-Legenden:"
+		"- Doerfer von Goblins, Zwergen, Orks und Echsenmenschen"
+		"- Nester gefaehrlicher Bestien (Schwarze Spinne, Riesenameise)"
+		"- Verliese und Labyrinthe mit eigenen Gesetzen"
+		"- Magier-Tuerme und verwunschene Staetten"
+		"Manche Orte sind offizielle Schutzzonen - Grieﬁng ist dort"
+		"unmoeglich (siehe Kapitel Zivilisation)."
+	]
+	quest.365E95EE59C0613A.quest_desc: [
+		"Mit FTB Teams kannst du dich mit anderen zusammentun:"
+		"gemeinsamer Questfortschritt, gemeinsame Erfolge."
+		"Wichtig: Deine Rassenkapitel ergeben sich immer aus deiner"
+		"eigenen Rasse - niemand kann sie dir erspielen."
+	]
+	quest.37FB39BFCC8F4693.quest_desc: [
+		"Suche eine freie, möglichst flache Fläche mit Wasser,"
+		"Wald und Erzreichweite in der Nähe. Achte auf:"
+		"- Abstand zu anderen Kolonien und geschützten Gebieten"
+		"  (Claims, kanonische Orte, Spawn-Schutzzone)."
+		"- Genug Platz für spätere Mauern und Felder."
+	]
+	quest.3A818F2ACD51E36D.quest_desc: [
+		"Upgrade-Items erweitern Behälter: Hopper-Upgrade"
+		"(automatischer Transfer), Stack-Upgrade (mehr Items pro"
+		"Slot), Void-, Magnet- und Filter-Upgrades."
+	]
+	quest.3A9C7E1B5D2F4086.quest_desc: [
+		"Serverseitige Befehle fuer dein Zuhause - ganz ohne OP-Rechte:"
+		"/sethome - speichert dein Zuhause inkl. Dimension"
+		"/home - teleportiert dich nach Hause (30s Cooldown)"
+		"/back - zur letzten Position vor Teleport oder Tod (15s Cooldown)"
+		"/delhome - loescht dein gespeichertes Zuhause"
+		"Regeln: nicht im Kampf, nicht im Labyrinth, nicht ohne"
+		"Koerper (spiritual form). Zuhause, Rueckkehrpunkt und"
+		"Cooldowns ueberleben Logout und Serverneustart."
+	]
+	quest.3ABC13574D9E0040.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.3B5C7A7085A78A8D.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.3CD4195AC9801551.quest_desc: [
+		"Tensura HUD zeigt EP/Magicules, Skill-Slots (Tasten"
+		"4-8) und Cooldowns im TEMPEST-Layout; MainMenu ersetzt"
+		"den Titel-Screen; MoreVanities liefert Extra-Modelle"
+		"fuer Tensura-Ausruestung. Alles rein visuell."
+	]
+	quest.3DA1D8290745241A.quest_desc: [
+		"Im Rathaus verwaltest du Bürger, Berechtigungen"
+		"(Freunde/Banliste), Bauaufträge und Ereignis-Log. Das"
+		"Clipboard zeigt offene Material-Anforderungen."
+	]
+	quest.3F1D84876B080C4D.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Army Wasp, Army Wasp Insectar, Army Wasp Savant, Blue Centipede Savant, Divine Army Wasp, Divine Blue Centipede, Divine Drone Beetle, Divine Fire Ant, Divine Hardshell Ant, Divine Lixivant Mantis, Divine Loxodrome Scorpion, Divine Preying Mantis, Divine Purple Centipede, Divine Queen Wasp, Divine Singularity Scorpion, Divine Stag Beetle, Divine Yellow Centipede, Drone Beetle, Drone Beetle Insectar, Drone Beetle Savant, Fire Ant Savant, Hardshell Ant Savant, Purple Centipede Savant, Queen Wasp, Queen Wasp Insectar, Queen Wasp Savant, Stag Beetle Savant, Wasp, Yellow Centipede Savant"
+	]
+	quest.3FFADA55180BC529.quest_desc: [
+		"Daemonenlords stehen an der Spitze der Monsterwelt. Der Weg"
+		"dorthin ist lang, gefaehrlich und an gewaltige Bedingungen"
+		"geknuepft. Geruechte sprechen von Seelenmassen, die geerntet"
+		"werden muessen..."
+	]
+	quest.402DF3047D6E2B1B.quest_desc: [
+		"Simple Voice Chat ermoeglicht Sprachkommunikation in der Welt:"
+		"- Nachbarschaftssprache: 48 Bloecke Reichweite"
+		"- Fluestern: 12 Bloecke (linke Alt-Taste)"
+		"- Sprachgruppen fuer private Kanaele"
+		"- Feststelltaste: Push-to-Talk, Komma: Gruppenmenue"
+		"Ein Mikrofon ist nicht erforderlich - hoeren kann jeder."
+	]
+	quest.406401E7B056354D.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.4066649486EC0E86.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.40949235178542E4.quest_desc: [
+		"Bewohner der Meere und Seen - im Wasser unangefochten, an Land oft unterschätzt."
+	]
+	quest.41896F16D075EE2F.quest_desc: [
+		"Schwärme und Königinnen - Insektenlinien von Armseligkeit bis göttlicher Form."
+	]
+	quest.421160E776E250DB.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Corrosion Soul Insect, Earth Soul Insect, Fantasy Soul Insect, Flame Soul Insect, Gravity Soul Insect, Lightning Soul Insect, Paralysis Soul Insect, Poison Soul Insect, Spatial Soul Insect, Star Soul Insect, Steel Soul Insect, Water Soul Insect, Wind Soul Insect"
+	]
+	quest.4230DD582314A0D2.quest_desc: [
+		"Die Todesnotiz in deinem Inventar zeigt die"
+		"Koordinaten deines Grabsteins - folge ihr zurück."
+	]
+	quest.4249F716CD050CEC.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Arch Doll, Chaos Doll, Daemon Doll, Devil Doll, Greater Doll, Chaos Metalloid"
+	]
+	quest.430864485975B9E3.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.43199255F8965E1D.quest_desc: [
+		"Monster benennen verleiht ihnen Macht - und bindet"
+		"sie an dich. Benannte Kreaturen werden stärker, treuer"
+		"und zählen zu deiner Gefolgschaft."
+	]
+	quest.432AF6F69D8A917D.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Kann frei fliegen - die Welt von oben gehoert dir."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+	]
+	quest.445AAE3648753F88.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.452CE465512A4FD7.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Kann gleiten - weite Spruenge werden zum Mittelstreckenflug."
+		"- Daemonennatur: uralte Wesen aus dem Reich der Geister."
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Kann frei fliegen - die Welt von oben gehoert dir."
+		"- Drachenblut: verwandt mit den Wahren Drachen."
+		"- Untot: immun gegen vieles, was Lebende bedroht - aber Heilung wirkt anders."
+	]
+	quest.4579B7B789F3A750.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+	]
+	quest.45DF2F0A636F9752.quest_desc: [
+		"All The Adventure ergaenzt die Abenteurer-Gilde um"
+		"Raenge und Pruefungen im NATIVE_TENSURA-Preset - das"
+		"NexusForge-Gildenbrett bleibt das Hauptsystem."
+	]
+	quest.4809EE5A4CF77549.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.48E7E2831DBD0984.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.4955A5CF8CE88744.quest_desc: [
+		"Die Arachnid-Linie steigt von der gewöhnlichen Spinne zur"
+		"Arachne auf und gipfelt in den Seiden-Souveränen - die"
+		"Brutmutter legt ganze Ebenen in Fäden."
+	]
+	quest.497B03B863E0D272.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.49C585CF1586F9E1.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Kann frei fliegen - die Welt von oben gehoert dir."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+	]
+	quest.49E89BA8073E9F87.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.4A1767DD060A5FBA.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Divine Elemental, Divine Majin Elemental, Elemental Lord, Greater Elemental, Lesser Elemental, Medium Elemental"
+	]
+	quest.4A627443FD18895B.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Arch Angel, Cherub, Fallen Arch Angel, Fallen Cherub, Fallen Greater Angel, Fallen Lesser Angel, Fallen Seraph, Greater Angel, Lesser Angel, Mystic Angel, Seraph, Angel Dragon, Cherub Of Origin, Fallen Cherub Of Origin, Fallen Origin Arch Angel, Fallen Seraph Of Origin, Mystic Angel Of Origin, Origin Arch Angel, Seraph Of Origin"
+	]
+	quest.4AF5ED302AFCBB17.quest_desc: [
+		"Wachtürme (guardtower) und Kaserne (barracks) stellen"
+		"Wachen, die dein Dorf gegen Monster und Raids schützen."
+		"Platziere sie an Toren und Mauern."
+	]
+	quest.50AEAE247955C5DC.quest_desc: [
+		"Der Rat der Demon Lords tagt in einer geschützten"
+		"Halle - eingeladen wird nur, wer die Weltpolitik"
+		"verdient hat."
+	]
+	quest.50D7D0AFA7482143.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Elf, Elf Saint, Divine Elf"
+	]
+	quest.50F564D8E721C1A4.quest_desc: [
+		"Geisterwesen vielfältigster Art - manche entstanden aus Menschen, manche aus dem Gefüge der Welt selbst."
+	]
+	quest.51B227846128BD2D.quest_desc: [
+		"Magicules sind die Lebensenergie dieser Welt - aber in hoher"
+		"Konzentration giftig fuer schwache Wesen. Symptome: Schaden,"
+		"bis zum Tod - und beim Respawn beginnt die Schleife erneut!"
+		"Gegenmittel:"
+		"- Halte dich von dichten Magicule-Zonen fern (HUD beachten)"
+		"- Manche Rassen vertragen mehr, manche weniger"
+		"- Resistenzen und Wachstum helfen mit der Zeit"
+	]
+	quest.520DCC1BCA05E19A.quest_desc: [
+		"Stolze Berggeister mit langer Tradition."
+	]
+	quest.528A304859B01573.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.535F3099D4A30D60.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Kann gleiten - weite Spruenge werden zum Mittelstreckenflug."
+		"- Wechselwarm: Kaelte macht traege, Waerme gibt Kraft."
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Kann frei fliegen - die Welt von oben gehoert dir."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+	]
+	quest.54080868B2BBA00E.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.54206D078A2DA200.quest_desc: [
+		"Ein Wesen aus vielen - die Chimäre vereint Züge mehrerer"
+		"Bestien in einem Körper und passt sich jeder Beute an."
+	]
+	quest.551E339C564B9B0A.quest_desc: [
+		"Grabstein abbauen gibt alle Items zurück. Fremde"
+		"Grabsteine sind geschützt - nur der Eigentümer öffnet"
+		"sein Grab."
+	]
+	quest.55AC13369F564EF4.quest_desc: [
+		"Himmlische Hierarchien - und ihre Gefallenen. Von geringen Engeln bis zu Seraphim."
+	]
+	quest.55B18684664E8840.quest_desc: [
+		"Bedeutende Orte dieser Welt stehen unter permanentem Schutz:"
+		"Explosionen, Zerstoerung, entwendete Tiere, feindliche Magie -"
+		"alles wird von den Zonen abgewehrt. Der Schutz wirkt"
+		"mehrschichtig, auch gegen Faehigkeiten, die sonst alles"
+		"umgehen."
+		"Admins koennen weitere Zonen mit /nexusforge zoneclaim"
+		"einrichten - etwa fuer Anime-Schauplaetze oder Hauptstaedte."
+	]
+	quest.57ED2F75DA138FAB.quest_desc: [
+		"Mächtige Wesen können eigene Labyrinthe errichten -"
+		"mit Etagen, Fallen und Bossen. Das ist Endgame und"
+		"kostet enorme Ressourcen."
+	]
+	quest.589E2D0C4AD9F53E.quest_desc: [
+		"Das Drachenblut in all seinen Formen - von Drachengeschöpfen bis zum Wahren Drachen, einer Naturgewalt."
+	]
+	quest.595BACB681F3E31B.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.5998CB59A4C7DE21.quest_desc: [
+		"Skills verbessern sich durch aktiven Einsatz. Wer seine"
+		"Faehigkeiten trainiert, steigert ihre Meisterschaft - mit"
+		"spuerbar staerkeren Effekten."
+		"Manche Skills lassen sich nur unter bestimmten Bedingungen"
+		"oder in bestimmten Formen einsetzen."
+	]
+	quest.59DAAAD1CACCD3B9.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.5A4D0A86B82B8192.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Anpassung: jede Stufe übernimmt Stärken anderer Kreaturen."
+		"- Drei Pfade: Raubtier (offensiv), Panzer (defensiv),"
+		"  Mystik (magisch) - deine Kämpfe formen deine Evolution."
+	]
+	quest.5B447A4168B95431.quest_desc: [
+		"Tensura Magicule Engineering verbindet Create mit den"
+		"Kraeften dieser Welt. Maschinen, die Magicules nutzen,"
+		"verarbeiten oder erzeugen - eine Liga jenseits einfacher"
+		"Mechanik."
+		"Auch Create New Tempest bringt tensurische Technologie."
+	]
+	quest.5B92D05F951A5E66.quest_desc: [
+		"Skills wachsen durch ECHTE Nutzung: jede erfolgreiche"
+		"Aktivierung füttert Mastery (oder Lernpunkte bei Modi)."
+		"AFK ohne Input lernt nichts - nur aktive Spieler wachsen."
+	]
+	quest.5CF9D81637BA869B.quest_desc: [
+		"Die Create-Mod eroeffnet Maschinenbau: Foerderbaender,"
+		"Rotationskraft, automatisierte Fabriken, Zuege und mehr."
+		"Zahlreiche Addons erweitern das System - von Copycats bis"
+		"Steam n Rails."
+		"In dieser Welt verbindet sich Ingenieurskunst mit Magicules"
+		"zu einzigartigen Maschinen."
+	]
+	quest.5CFC01E140AEBD85.quest_desc: [
+		"Nachtwesen mit uralter Macht - manche haben sogar ihre Schwäche gegen das Licht überwunden."
+	]
+	quest.5DC0F1132A8C1224.quest_desc: [
+		"Die Todesnotiz in deinem Inventar zeigt die"
+		"Koordinaten deines Grabsteins - folge ihr zurück."
+	]
+	quest.5E4A06F45C5E2B5A.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Slime, Metal Slime, Demon Slime, God Slime, Ultimate Slime"
+	]
+	quest.5EE13B2A0BD3B4AC.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Arch Fallen Of Origin, Cherub Of Origin, Fallen Cherub Of Origin, Fallen Dragon, Fallen Lord Of Origin, Fallen Of Origin, Fallen Origin Arch Angel, Fallen Seraph Of Origin, Mystic Angel Of Origin, Origin Arch Angel, Seraph Of Origin"
+	]
+	quest.5FD9FD71F9367977.quest_desc: [
+		"EP messen die schiere Existenzmasse eines Wesens. Sie wachsen"
+		"durch Kaempfe, Training und besondere Ereignisse. EP bestimmen,"
+		"wie gefaehrlich du bist - und wie andere dich einschaetzen."
+		"Die erste Quest hier zeigt deinen EP-Fortschritt automatisch."
+	]
+	quest.60D264751911643C.quest_desc: [
+		"Stirbst du, legt ein Grabstein dein Inventar sicher"
+		"an deiner Todesstelle ab - nichts despawnt, nichts geht"
+		"verloren."
+	]
+	quest.614758A2A699F906.quest_desc: [
+		"Grabstein abbauen gibt alle Items zurück. Fremde"
+		"Grabsteine sind geschützt - nur der Eigentümer öffnet"
+		"sein Grab."
+	]
+	quest.6180A0B2C500D360.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.620CC8A03ECCBB8C.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Spirit Boar, Divine Boar, Dragon Boar"
+	]
+	quest.6253D3176C6CE0B3.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Tengu, Tengu Saint, Divine Tengu"
+	]
+	quest.6296C1F5FEE2504A.quest_desc: [
+		"Der Tod war nicht das Ende. Untote Linien - von Ghulen bis zum Wight-Koenig."
+	]
+	quest.636B2FCF7281832A.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.63F56C14608BF5B6.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.649C2781EC465041.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Menschenaehnlich: kann sich unter Humanoiden bewegen."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+	]
+	quest.653D2C82B2FD49E0.quest_desc: [
+		"Die intelligen Voelker organisieren sich in Familien und"
+		"Gemeinschaften. Wer Monster benennt, begruendet eine Familie -"
+		"mit wachsender Zahl an Untergebenen folgen irgendwann Dörfer,"
+		"Staedte, Nationen."
+		"Auch die Menschen dieser Welt (MCA) leben in eigenen Doerfern"
+		"mit Familien, Handwerk und Handel."
+	]
+	quest.65A21ECC1376CD79.quest_desc: [
+		"Fast jede Rasse kann sich weiterentwickeln. Evolutionen sind"
+		"der zentrale Aufstiegspfad dieser Welt - sie veraendern Gestalt,"
+		"Faehigkeiten und EP dramatisch."
+		"Dein Rassenkapitel beschreibt, was ueber deine Linie bekannt"
+		"ist. Manche Evolutionsbedingungen sind Geheimwissen - Geruechte"
+		"verbreiten sich unter Spielern schneller als jedes Handbuch."
+	]
+	quest.6625E169879D0F56.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.6723B59F32DAE684.quest_desc: [
+		"Das Builder-Hut (blockhutbuilder) ist dein wichtigstes"
+		"Gebäude: der Builder errichtet alle weiteren Gebäude für"
+		"dich - wenn er Material und Werkzeug hat."
+	]
+	quest.673407063D4F3003.quest_desc: [
+		"Dieser Skill wächst durch Nutzung. Erreiche Meisterschaft"
+		"und seine Wirkung vervielfacht sich. Diese Quest erfüllt"
+		"sich automatisch, sobald du ihn meisterst."
+	]
+	quest.68CF4A6F93A4D4C6.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Erscheint in geistiger Form."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+		"- Heilt nicht durch Nahrung - andere Wege der Regeneration noetig."
+		"- Untot: immun gegen vieles, was Lebende bedroht - aber Heilung wirkt anders."
+	]
+	quest.693B5A9E50FF0E37.quest_desc: [
+		"MineColonies lässt dich eine richtige Stadt gründen und"
+		"verwalten - mit echten Bürgern, die arbeiten, bauen und"
+		"deine Stadt versorgen. Auf diesem Server ist die Mod mit"
+		"Tensura verbunden: dein Dorf kann zu einer eigenen Nation"
+		"heranwachsen und mit den Anime-Königreichen interagieren."
+	]
+	quest.697CDBF7086A986E.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Kann frei fliegen - die Welt von oben gehoert dir."
+		"- Erscheint in geistiger Form."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+		"- Drachenblut: verwandt mit den Wahren Drachen."
+	]
+	quest.6A136F2B27DCB940.quest_desc: [
+		"Echsenwesen, in denen Drachenblut fliessen kann - manche steigen zu wahren Drachennachkommen auf."
+	]
+	quest.6A3127B51DB62664.quest_desc: [
+		"Suche eine freie, möglichst flache Fläche mit Wasser,"
+		"Wald und Erzreichweite in der Nähe. Achte auf:"
+		"- Abstand zu anderen Kolonien und geschützten Gebieten"
+		"  (Claims, kanonische Orte, Spawn-Schutzzone)."
+		"- Genug Platz für spätere Mauern und Felder."
+	]
+	quest.6A312B7863ACE8B8.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Menschenaehnlich: kann sich unter Humanoiden bewegen."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+	]
+	quest.6A39D9E4F579639D.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Kann frei fliegen - die Welt von oben gehoert dir."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+	]
+	quest.6B06DB9C86701DB6.quest_desc: [
+		"Vom bescheidenen Clay Golem über den Magic Golem zum"
+		"Living Construct - und weiter zu Automaten und Kolossen,"
+		"die allein Festungen niederreißen können."
+	]
+	quest.6BC46146F591BF89.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Fuchsfeuer: täuschende Flammen und Illusionen."
+		"- Seelenband: die höchsten Stufen greifen nach Seelen."
+		"- Schweife = Macht: jeder Schweif ein eigener Strom."
+	]
+	quest.6BEF74A4A2C4B12D.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Frostcoil Sea Serpent, Frostwrought Leviathan, Rimeblight Hydra, Scorchtalon Wyvern, Sundeity Loong, Sunfire Lindwurm"
+	]
+	quest.6DBDC08695D40473.quest_desc: [
+		"Skills sind die besonderen Faehigkeiten dieser Welt:"
+		"- Intrinsische Skills: angeboren, rassenbedingt"
+		"- Erlernte Skills: durch Training, Beobachtung, Raub"
+		"- Einzigartige Skills: extrem selten und maechtig"
+		"Skills wachsen durch Benutzung - Meisterschaft steigert"
+		"ihre Wirkung deutlich."
+	]
+	quest.6E5EFBB005DE4567.quest_desc: [
+		"Meister der Schmiedekunst und Technologie - ihre Waren sind in der ganzen Welt begehrt."
+	]
+	quest.6EB339E760C0A87F.quest_desc: [
+		"Jeder Reinkarnierte besitzt angeborene Resistenzen - gegen"
+		"physischen Schaden, Schmerz, Hitze, Kaelte, Magie und mehr."
+		"Sie wirken passiv und machen dich zaeher als jeden Menschen."
+		"Weitere Resistenzen ergeben sich aus Rasse, Skills und Training."
+	]
+	quest.6ED65C332ED010D9.quest_desc: [
+		"Tod im Labyrinth gibt deine Items am Eingang zurück."
+		"Ruhezonen sichern den Fortschritt. Die Schätze steigen"
+		"mit der Tiefe."
+	]
+	quest.6F6C9CDF264BFEC4.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.6FAD3673201A6DFA.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Ghoul, Wight, Wight King, Spirit Skeleton, Divine Skeleton, Revenant, Remnant"
+	]
+	quest.6FB7443A3E1A5B53.quest_desc: [
+		"Baue weitere Produktionshütten: Miner, Förster,"
+		"Sägewerk (sawmill), Steinmetz (stonemason), Schmelzhütte"
+		"(smeltery), Schmied (blacksmith)."
+	]
+	quest.70B2D0F629081924.quest_desc: [
+		"Claim-Flags steuern den Zugriff: wer bauen, Truhen"
+		"öffnen oder mit Türen/Redstone interagieren darf."
+		"Alliierte siehst du über FTB Teams."
+	]
+	quest.71A11F0FD880F044.quest_desc: [
+		"Sammle 1.000 EP. Diese Quest erfuellt sich automatisch,"
+		"sobald deine Existenz diese Schwelle erreicht."
+	]
+	quest.72CBB60862671FED.quest_desc: [
+		"Wolfswesen aller Elemente - vom Sturmgeistwolf bis zum Drachenwolf."
+	]
+	quest.732FEB2DE8EA9DDA.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.74413826686DA02F.quest_desc: [
+		"Der Kurier (blockhutdeliveryman) transportiert Güter"
+		"zwischen Hütten und Lager - erst ab hier läuft die"
+		"Versorgung automatisch."
+	]
+	quest.7457AE46A48558FB.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Kann gleiten - weite Spruenge werden zum Mittelstreckenflug."
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Kann frei fliegen - die Welt von oben gehoert dir."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+		"- Drachenblut: verwandt mit den Wahren Drachen."
+	]
+	quest.74822F98455DFF4E.quest_desc: [
+		"Ebergestaltige Linien - stur, zäh und mit gewaltiger Lebenskraft."
+	]
+	quest.74FE64698345CD54.quest_desc: [
+		"Geflügelte Linien - die Lüfte sind ihr Revier, ihre Koeniginnen sind legendär."
+	]
+	quest.76A8301D088248B5.quest_desc: [
+		"Gigantische Linien von gewaltiger physischer Macht."
+	]
+	quest.76E770EF5AF176B1.quest_desc: [
+		"Errichte Farmen (blockhutfarmer + Feld) und weitere"
+		"Arbeiterhütten: Förster (lumberjack), Miner, Fischer..."
+		"Jeder Beruf braucht sein eigenes Hut-Gebäude."
+	]
+	quest.77484D31186D114C.quest_desc: [
+		"Fehlgeburten der Magie - unstete, gefährliche, faszinierende Existenzen."
+	]
+	quest.77BF61AF97EAEB3C.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Kann frei fliegen - die Welt von oben gehoert dir."
+		"- Erscheint in geistiger Form."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+	]
+	quest.77D9FC72AE26D42F.quest_desc: [
+		"Manche wilden Kreaturen spawnen als verstaerkte"
+		"Unique-Varianten mit mehr EP und Attributen. Der Extra-"
+		"Skill appraisal_eye analysiert sie aus der Ferne."
+		"Kanonische Einzelcharaktere sind ausgeschlossen."
+	]
+	quest.78018525A7C0AD47.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.7B221901867F5476.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Vampire, Vampire Lord, Vampire Overcomer, Divine Vampire"
+	]
+	quest.7C51E3C8FEF0A715.quest_desc: [
+		"Namen haben Macht in dieser Welt. Ein Monster, das einen"
+		"Namen erhaelt, waechst gewaltig - oft mit Evolution."
+		"Der Namensgeber investiert einen Teil seiner eigenen Kraft."
+		"Benennungen sind die Grundlage von Familien, Untergebenen"
+		"und irgendwann ganzer Nationen."
+	]
+	quest.7CCEC1A94445909A.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Goettliche Natur: die hoechste Daseinsform dieser Welt."
+		"- Kann frei fliegen - die Welt von oben gehoert dir."
+		"- Geistwesen: nicht mehr an einen sterblichen Koerper gebunden."
+	]
+	quest.7DE59BE4646B77D9.quest_desc: [
+		"Was diese Linie auszeichnet:"
+		"- Konstrukt: kein natürlicher Hunger, hohe Widerstandskraft."
+		"- Langsam, aber nahezu unaufhaltsam."
+		"- Magiekerne: höhere Stufen speichern enorme Magicules."
+	]
+	quest.7EBF5140BC60D01F.quest_desc: [
+		"Diese Linie kennt Aufstiegsformen. Evolution wird durch die"
+		"Evolutionsmechanik der Welt ausgelöst - Voraussetzungen sind"
+		"im Kapitel Evolutionen des Handbuchs beschrieben."
+	]
+	quest.7F681263AE8D3BD7.quest_desc: [
+		"Zur dieser Linie gehören:"
+		"Enflamed Aberration, Lightning Aberration, Reaper Aberration, Soul Aberration"
+	]
+}

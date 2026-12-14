@@ -1,0 +1,51 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "welt"
+	group: "20A7AB306EC6F70E"
+	id: "10D7A63EF7AABD5C"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "101448F3ACDBC109"
+			tasks: [{
+				id: "5945E1A608836153"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["250648FA3193A5D6"]
+			id: "3529395ADFC98739"
+			tasks: [{
+				id: "0145CB54805D8BFF"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["35BE47A535A559F2"]
+			id: "33D42DAB4E5B67A2"
+			tasks: [{
+				id: "4FD37D060784D4E2"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["178ADEC3D25A8488"]
+			id: "36D9AA2EDAF4340D"
+			tasks: [{
+				id: "6B78E476FA1D67D5"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

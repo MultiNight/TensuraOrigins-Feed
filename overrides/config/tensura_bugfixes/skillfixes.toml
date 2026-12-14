@@ -1,0 +1,1443 @@
+[apotheosis]
+	#Empty salvaging slots never match recipes or produce materials.
+	rejectEmptySalvage = true
+
+#Magic Bullet and Maximum Magic Bullet can no longer crash the server while you hold them.
+#A holdTime / holdTimeMastered below 10 in config/tensura/ability/battlewill_config.toml is treated as 10
+#(one power level per 10 ticks, the fastest the skill can charge). The same guard covers Dark Eight Palms,
+#Death March Dance and Ogre Sword Cannon (same formula), and Elephant Stampede, whose holdTime below 1 is
+#treated as 1.
+[magic_bullet]
+	#Floor the charge interval at 1 tick per 0.1 power (Elephant Stampede: one volley per tick at most).
+	#Off = stock: a value below 10 (Elephant Stampede: below 1) crashes on the first held tick that uses it.
+	holdTimeGuard = true
+
+#elitetensura Brain is a monster-AI skill that does nothing for a player.
+#Its own 'players lose it' guard never ran; this section lets it run. Mobs keep Brain.
+[brain]
+	#true: a player who holds elitetensura:brain loses it at the next 5-second skill tick, with the addon's own
+	#'How did you get this skill?' message. false: stock behaviour (the player keeps a skill that does nothing).
+	#Default: true.
+	playerGuard = true
+
+#Skill Numbers text (the cost line in the skill menu). Display only.
+[skill_numbers]
+	#true: the 'Base cost' line and the one-line summary read modes 0..N-1, the way Tensura numbers them, so the
+	#first mode's cost is shown and no nonexistent mode is asked for. false: the pre-1.4.1 behaviour
+	#(modes 1..N: the first mode is missing and the summary shows the second mode). Default: true.
+	costZeroBasedModes = true
+	#With costZeroBasedModes on: a skill whose mode 0 has no name while mode N has one numbers its modes 1..N
+	#(blensura's Subspace, False Reading, Subordinate Management), and is read as modes 1..N, so its last mode
+	#is listed too (Subspace: Remove All 800 MP). false: every skill is read as 0..N-1 (the last blensura mode
+	#is missing). Default: true.
+	costDetectOneBasedModes = true
+
+#mysticism Hidden Ruler (Copy / Paste). Fixes addon defects only: copy chances, cooldowns and copy
+#permanence stay mysticism's own values (config/mysticism/ability/skill/unique_config.toml [HiddenRuler]).
+[hidden_ruler]
+	#true: Copy refuses targets in #tensura:no_skill_plunder (players and the protected bosses) with a chat line,
+	#and never picks a skill in #tensura:no_plundering - the same rules Gluttony, Imitator and Magewolves follow.
+	#false: stock (Hidden Ruler copies from players and protected bosses, and copies tagged skills). Default: true.
+	respectPlunderTags = true
+	#true: adds the returns the addon forgot. Copy stops at 'You have too many Copied skills!' (the 5-slot bank
+	#cap now holds) and at 'nothing to copy' (no IllegalArgumentException); Paste with an empty bank shows
+	#'There are no skills in Hidden Ruler's bank!' instead of throwing, and 'The target already knows' no longer
+	#rolls on (a failed roll used to delete the bank entry). false: stock. Default: true.
+	missingReturns = true
+	#true: every committed Copy or Paste attempt charges the magicule cost the mysticism toml already lists
+	#(copyCost / pasteCost, 1,000 each in this pack), exactly like any other skill (cost reductions apply,
+	#creative mode pays nothing, a player who cannot pay gets the 'lack magicule' message and nothing happens).
+	#false: stock (both modes are free). Default: true.
+	chargeConfiguredCosts = true
+
+#foxablazeultimate Manas: Ciel. Operator tools only; the survival awakening route is unchanged.
+[ciel]
+	#true: '/tensura edit ability grant <player> foxablazeultimate:ciel' works. The grant goes through fox's own
+	#acquisition wrapper with the soul-bound tag, so fox's sweep keeps it and fox's one-owner-per-world rule
+	#(gamerule raphaelTrulyUnique) still applies. A refused grant prints the reason in chat to the operator.
+	#false: the grant is refused as in stock, but the command names the reason (operator grants are switched
+	#off) instead of Tensura's misleading 'already has Ciel' line. Default: true.
+	operatorGrant = true
+	#true: whenever foxablazeultimate refuses to let a player learn one of its ultimates (Ciel outside the
+	#awakening, a copied fox ultimate, a Wisdom-family skill owned by another player), the player also gets the
+	#reason as a chat line, not only on the action bar. false: stock (action bar only). Default: true.
+	refusalChatLine = true
+
+#Element boosts for magic-only spells.
+#Tensura never applies Lightning/Darkness/Water/Ice Manipulation or Domination to a hit that is pure
+#Aspectual magic, so spells such as Thunder, Thunder Rain, Purple Lightning, Static Chain, Water Cutter,
+#Acid Shell and the Icicle/Ice spells ignored those skills completely. With this on, those spells are
+#multiplied by your boost the same way Tensura multiplies its other element spells (Manipulation x1.5,
+#Domination x2.0). Hits that Tensura already boosts are never touched, so nothing is boosted twice.
+#Iron's Spellbooks spells are handled by defence.toml [irons_elements] and are skipped here.
+[element_boosts]
+	#Master switch. false = stock Tensura behaviour (these spells get no element boost). Default true.
+	enabled = true
+	#What happens when a spell lists more than one boost (Purple Lightning: lightning and darkness).
+	#"strongest" = only the higher of your boosts counts (Lightning Domination + Darkness Domination = x2.0).
+	#"multiply"  = the boosts multiply (x2.0 * x2.0 = x4.0). Default "strongest".
+	stacking = "strongest"
+	#Which spells get which boost, one "key=boost1,boost2" per line.
+	#key: a skill id such as tensura:thunder (it contains a ':'), matched against the skill that caused the hit;
+	#     or a damage message id such as ascension.purple_lightning (no ':').
+	#boost: lightning, darkness, water, cold (= Ice Manipulation/Domination and the other cold boosts),
+	#       flame, wind, earth, light, space, gravity, sound, illusion, heat, holy,
+	#       or any attribute id such as tensura:lightning_boost.
+	#Only hits Tensura itself does not boost are affected: adding a spell that already has a boosted element
+	#part boosts only its magic part. Remove a line to take a spell back to stock.
+	#1.5.0: the ice spells read only the cold boosts (Ice Manipulation/Domination, Cryogenic Cessation), and the
+	#magic half of Thunder Lance, Thunder Orb and Black Lightning reads the lightning boost. An existing file keeps
+	#its old list: the pack ships the new file.
+	entries = ["ascension:purple_lightning=lightning,darkness", "tensura:thunder=lightning", "tensura:thunder_rain=lightning", "elitetensura:static_chain=lightning", "tensura:water_cutter_aspectual=water", "tensura:acid_shell=water", "tensura:icicle_lance=cold", "tensura:icicle_rain=cold", "tensura:icicle_spear=cold", "tensura:ice_breaker=cold", "tensura:ice_blizzard=cold", "tensura:thunder_lance=lightning", "tensura:thunder_orb=lightning", "tensura:black_lightning=lightning"]
+
+#Purple Lightning cooldown.
+#Purple Lightning copies Tensura's Thunder spell but never started a cooldown, so it could be cast again
+#the moment the previous cast finished. With this on it gets Thunder's cooldown after every successful cast.
+[purple_lightning]
+	#true = Purple Lightning goes on cooldown after each cast. false = stock (no cooldown). Default true.
+	enabled = true
+	#Cooldown in seconds while Purple Lightning is not mastered.
+	#-1 = use Thunder's value from config/tensura/ability/magic/aspectual_config.toml [Thunder] cooldown (3 in this pack).
+	#0 = no cooldown.
+	# Default: -1
+	# Range: -1 ~ 3600
+	cooldown = -1
+	#Cooldown in seconds once Purple Lightning is mastered.
+	#-1 = use Thunder's cooldownMastered from the same file (1 in this pack). 0 = no cooldown.
+	# Default: -1
+	# Range: -1 ~ 3600
+	cooldownMastered = -1
+
+#Limits on Tensura flying projectiles (spells, slashes, bullets). The Severance Cutter stops 64 blocks
+#from where it was fired (every skill that fires it: Absolute Severance, Yog-Sotohort, Void Sovereign,
+#Void Edge, ...). No flying projectile can freeze at the edge of the loaded area or be saved in flight.
+[projectile_caps]
+	#Apply the per-type caps in typeCaps. Off = stock: only each projectile's own lifetime stops it.
+	enabled = true
+	#Per-type caps, "<entity id>=<blocks>,<ticks>". blocks = straight-line distance from the point where
+	#the projectile started flying; ticks = age. 0 = no limit for that part. The projectile's own lifetime
+	#still applies when it is shorter. Default: tensura:severance_cutter=64,100.
+	typeCaps = ["tensura:severance_cutter=64,100"]
+	#Remove a Tensura flying projectile instead of letting it fly into a chunk where no player keeps
+	#entities ticking (it would freeze there, be saved into the region file and resume later).
+	#Off = stock.
+	discardAtSimulationEdge = true
+	#Never write an in-flight Tensura flying projectile into a region file: when its chunk unloads it is
+	#gone instead of coming back later. Off = stock (saved and resumed).
+	dontSaveFlyingProjectiles = true
+
+#Ruling 9 - boss health bars.
+#trnightmare names every sentient boss on its first tick and then hides the boss bar of any boss
+#that has a name, so Veldora, Velzard, Velgrynd, Yuuki, the Primordials, Gii, Frey, Kokuyou, Agera
+#and the rest never showed one (only Milim did). A few big bosses from other mods have no bar at all.
+[boss_bars]
+	#Show a trnightmare sentient boss's bar to every player tracking it (the same range as the
+	#Wither's) while it is hostile. Arios, Glenda, Raymond and Veldanava stay hidden (their author
+	#hides them on purpose) and Milim keeps her own rule. false = stock trnightmare (hidden).
+	fixSentientBossBars = true
+	#Hide the bar while the boss is friendly: following or staying for a player (trnightmare
+	#friendship), a Yuuki/Masayuki/Milim ally, calmed, a player's own dragon clone, or owned by a
+	#player (named, charmed, summoned). Applies to the extra bars below too.
+	hideWhenFriendly = true
+	#Give the entity types listed in extraBossBars a boss bar of their own.
+	extraBossBarsEnabled = true
+	#Entity types that get a boss bar from this mod: "<entity id>" or "<entity id>|<colour>|<style>".
+	#colour: PINK, BLUE, RED, GREEN, YELLOW, PURPLE, WHITE (default RED).
+	#style: PROGRESS, NOTCHED_6, NOTCHED_10, NOTCHED_12, NOTCHED_20 (default PROGRESS).
+	#A type whose entity already carries a boss bar of its own is skipped automatically, so a bar is
+	#never shown twice. Shown to every player tracking the entity, like the Wither's.
+	extraBossBars = ["tensura:orc_lord|RED|NOTCHED_10", "tensura_kumodesu:queen_taratect|PURPLE|NOTCHED_10"]
+
+#Megiddo fires wherever the sky shows daylight, never takes magicules for a cast or beam that cannot
+#fire, and tells you why it did nothing.
+[megiddo]
+	#In a dimension with a fixed time of day, the lens fires when that dimension has a sky, the lens
+	#sees it (sky light 14 or more) and the sky is bright (sky darkness below 4, i.e. a fixed daytime).
+	#Off = stock: never fires in any fixed-time dimension.
+	fixedTimeDaylight = true
+	#Check sunlight (and Nether evaporation) BEFORE the summon cost and before each Single-Target beam's
+	#cost and cooldown. A cast that cannot fire costs nothing; a refused beam says why on the action bar
+	#(not in chat, so tapping at night cannot flood it). Off = stock: magicules are spent first.
+	precheckBeforeSpending = true
+	#Action-bar messages for failures that were silent: tapping with no target under the crosshair,
+	#and Auto Target lenses that cannot fire (once per lens). Off = stock: silent.
+	feedback = true
+	#1.5.0 owner ruling: with fixedTimeDaylight on, weather never blocks the lens in a fixed-time dimension
+	#(the daylight test ignores rain and thunder there; a thunderstorm used to darken the fixed noon sky past
+	#the limit). The overworld is unchanged: rain still blocks it. false = 1.4.1 (a thunderstorm blocks it).
+	fixedTimeIgnoresWeather = true
+
+#Ruling 12(1) - creative and spectator players cannot be hurt by other things' attacks.
+#Vanilla protects creative players from everything except damage types tagged
+#bypasses_invulnerability, and many Tensura and trnightmare skills use exactly those types
+#(soul scatter, void, nuclear, imaginary pierce, curse, ...). Azathoth's Darkest Void killed
+#creative players that way. With this on, a creative or spectator player takes no damage that has
+#an attacker or a projectile behind it - including their own. /kill and falling into the void
+#still work.
+[creative_safety]
+	#Master switch. false = vanilla rules (bypass-invulnerability damage still hurts).
+	enabled = true
+	#Some skills fake 'fell out of the world' damage with no attacker. With this on, that damage type
+	#only hurts a creative or spectator player who really is below the world (64 blocks under the
+	#lowest block), so the real void still kills. (Skills that then set health to 0 directly, such as
+	#tensuramoreskills' World Erase, are not damage and are not covered by this section.)
+	voidOnlyBelowWorld = true
+	#Also block spiritual-HP damage that has an attacker. Tensura already does this for creative
+	#players; this adds spectators.
+	spiritualDamage = true
+
+#Azathoth, God of The Void (trnightmare). Stops Void God from killing creative players, its own
+#caster's friends and pets, and from one-shotting players.
+#"Protected" below means: players in creative or spectator mode; the caster itself; the caster's
+#own subordinates, tamed pets and summons; the caster's FTB Teams party members and FTB allies
+#(and their pets); anyone on the caster's scoreboard team; and every player while the server's
+#PvP setting is off and the caster is a player (or a player's summon).
+#Survival enemies with PvP on, wild mobs and bosses are still hit exactly as before.
+[void_god]
+	#Client rendering: keep Darkest Void visible when the camera is inside its charged or launched sphere.
+	#Repairs the fullscreen mask's camera transform; the outside lens, hitbox and gameplay are unchanged.
+	#Default: true
+	insideCameraLensFix = true
+	#Darkest Void's black hole (held, thrown, and the Soul Nucleation weapon hole) and Beelzebuth's
+	#black hole no longer pull, drain, damage, curse or rob protected targets.
+	#false = stock trnightmare: the hole hits every living thing in range except the caster.
+	#Default: true
+	blackHoleTargetFilter = true
+	#Imaginary Space (Shift + mode) no longer drags protected targets into the caster's private dimension.
+	#Protected targets simply stay outside. Pulled enemies are returned when you leave: see [trn_ultimates]
+	#imaginarySpaceReturnGuests.
+	#false = stock trnightmare: everything within 6 blocks is taken along, creative players included.
+	#Default: true
+	imaginarySpacePullFilter = true
+
+#trnightmare area skills that hit everyone around the caster. With a switch on, that skill skips
+#"protected" targets: creative/spectator players, the caster itself, the caster's own subordinates,
+#pets and summons, FTB Teams party members and allies (and their pets), scoreboard teammates, and
+#every player while server PvP is off and the caster is a player.
+#Enemies, wild mobs and bosses take exactly the stock damage.
+[trnightmare_aoe]
+	#Drill Break, Death Streak and Gravity Collapse skip protected targets, including their pull and collision checks.
+	newSpellProtectedTargets = true
+	#Tempter / Azazel "End of World" (collapse of the inner world): stock kills or soul-scatters every
+	#living thing in the inner world, including visiting creative players, the caster's own pets and
+	#allies, and hits the caster itself for 500 / 1500 soul damage. On: protected targets and the caster
+	#are skipped. Default: true
+	endOfWorldFilter = true
+	#Samael "Death World": stock drags creative/spectator players into the inner world and executes
+	#every guest without an Ultimate once per second. On: protected targets are not dragged in, and a
+	#guest who is protected (for example switched to creative) is not cursed or damaged. Default: true
+	deathWorldFilter = true
+	#Belial "Nihilistic End" (nuclear + void blast over the whole inner world): stock hits creative
+	#guests too. On: protected targets are skipped. Default: true
+	nihilisticEndFilter = true
+	#Witch's Envy "Deadly Ramble": stock burns the spiritual HP of everything within 8 blocks, allies,
+	#pets and spectators included, ignoring PvP. On: protected targets are skipped. The caster's own
+	#spiritual-HP cost (rambleSelfShpFraction) is the skill's price and is kept. Default: true
+	deadlyRambleFilter = true
+	#Deadly Poison "Deadly Domain" (the 100% Lethal Dose burst): stock hits every non-ally within 16
+	#blocks with curse damage that ignores creative mode. On: protected targets are skipped.
+	#Default: true
+	deadlyDomainFilter = true
+
+#Possession (pack 1.5.0) - the creature you possess turns back when you leave it, and no empty 'shell of you'
+#is left behind. Covers every body-takeover skill: Possession, Possession Magic, Dragon Possession, Goddess
+#Incarnation and Divine Wisdom Core's hijack (they all run Tensura's possess / leave-body code).
+#Stock, taking over a creature killed it on the spot (its loot dropped), and leaving it spawned a static clone
+#with your skin, the creature's stats and ALL the gear you were wearing. The first such clone ever made became
+#your permanent 'original body'; later ones despawned after 5 minutes, but their timer restarted on every
+#chunk reload or server restart, so they piled up. Every key below off = that stock behaviour.
+[possession]
+	#The creature you take over is stored (all of its data: name, owner, villager trades, skills, magicules) instead
+	#of being killed, and it comes back alive where you leave its body, with the same share of its health that you
+	#had left. Status effects and fire go back to it, as they went to the shell before. Stored on the player
+	#(NeoForgeData.PlayerPersisted.tensura_rebalanced_possession), so it survives relogging, server restarts and
+	#leaving the End. If you die inside it, it dies with you (as before). If the same creature is somehow already
+	#loaded again (a crash between saves), it is not duplicated. Bosses (all of them: see hostDenyList below), the
+	#dragotite bone golem and hostDenyList are never stored: possessing them still kills them as before. No loot
+	#drops any more from a possessed creature (it is not killed). Default: true
+	restoreHost = true
+	#Leaving a body that is not your own (any possessed creature, including bosses and hostDenyList creatures that
+	#still die) leaves no clone behind, and you keep the gear you wear. Races that start as a spirit (angels,
+	#daemons, phantoms, elementals, wisps, ...: race tag #tensura:spawn_as_spiritual) never have a body of their
+	#own, so they never leave one either. Leaving your OWN body still leaves it behind with your gear, as before.
+	#A body you took over before 1.5.0 counts as borrowed too when your original body is still alive (checked
+	#once, the first time you join with 1.5.0). Default: true
+	noShellForBorrowedBody = true
+	#Extra creatures that are never stored by restoreHost: they die when possessed, as before (and still leave no
+	#clone when noShellForBorrowedBody is on). Entity ids ("minecraft:wither") or entity type tags
+	#("#c:bosses"). Always denied besides this list: every boss - trnightmare's sentient bosses and dragon
+	#clones (Milim, Masayuki / Rudra, Yuuki, Veldanava, the True Dragons, the Primordials, ...), #c:bosses (the
+	#Ender Dragon, the Wither, ...), every boss tracked in world.toml, [boss_targeting] additionalBosses and every
+	#boss listed in [boss_revives] bosses -, trorigins:dragotite_bone_golem (trorigins brings it back itself) and,
+	#when trorigins is not installed, tensura:bone_golem (Tensura then brings it back itself). Default: []
+	hostDenyList = []
+	#Your 'original body' record is cleared when you step back into that body or when it dies, so the next time
+	#you leave your own body it becomes your permanent body again. Stock never cleared it: after the first return
+	#even your real body despawned 5 minutes after you left it and dropped your gear. Default: true
+	originalBodyBookkeeping = true
+	#Every clone's despawn countdown is saved with it (trb_lifeTicks), so a chunk reload or restart no longer
+	#starts it over. Affects every Tensura clone with a timer (possession shells, Body Double, Doppelganger, ...).
+	#Default: true
+	persistBodyTimers = true
+	#Old possession shells left by earlier versions (a static clone made by a possession skill that has a despawn
+	#timer, i.e. not anyone's permanent body, and not a Mind Projection body) are removed when their chunk loads;
+	#the gear inside them drops on the ground where they stood. Default: true
+	cleanupLegacyShells = true
+
+#Tensura skills that crashed the server or threw errors: Reflector's Full Counter, skill-less clones
+#(Body Double, Doppelganger, Mirage, Summon Otherworlder, Possession) and Shadow Striker's Shadow Slash.
+[tensura_crash_guards]
+	#Reflector Full Counter (mode 1) never counters damage you caused yourself (your own splash potion, arrow
+	#or /damage) and never starts a counter while another counter is being dealt. Stock countered again and
+	#again: the damage grew x2.5 per level until it was Infinity and the server crashed (StackOverflowError),
+	#and two Full Counter holders hitting each other crashed the same way. A normal counter is unchanged: the
+	#attacker takes 2.5x the hit once and Full Counter goes on cooldown. Off = stock.
+	reflectorCounterGuard = true
+	#Body Double, Doppelganger, Mirage, Summon Otherworlder and Possession treat a clone or magic circle that
+	#carries no skill (for example tensuramoreskills' archive clones) as 'not my clone / not my circle' instead
+	#of throwing. Stock: such a clone dying near a Body Double or Doppelganger holder crashed the server
+	#('Ticking entity'), and aiming Mirage, Doppelganger or Summon Otherworlder at one kicked the player
+	#(singleplayer: crash). Off = stock.
+	skilllessCloneGuard = true
+	#Shadow Striker 'Shadow Slash' (the extra mode Ancient Artifacts' Shadowbind Bracelet adds): with nothing
+	#under the crosshair within 30 blocks it says 'no target' and costs nothing. Stock charged the cost, threw
+	#an error and left a PERMANENT +1 Resistance Degradation on you. Any leftover of that bonus (the
+	#ancient_artifacts:degrade modifier, which Ancient Artifacts only ever means to hold for one hit) is also
+	#removed after every Shadow Striker press and when a player logs in. Off = stock.
+	shadowSlashNoTarget = true
+
+#Tensura area skills that hit the caster's own pets, subordinates and allies, or creative / spectator players.
+#'Protected' below means: creative or spectator players, your own pets / subordinates / summons, your allies
+#(team, FTB party and allies), and other players while the server's PvP is off. Enemies and bosses are still hit.
+[tensura_targeting]
+	#Breaths (Flame / Ice / Thunder / Fire Breath, Black Flame, Flame / Water / Wind Manipulation and
+	#Domination, Wind Gust and every other breath built on Tensura's breath entity) no longer burn protected
+	#targets. Stock spared only the caster and creative players (Paralysing and Poisonous Breath already
+	#spared allies). Off = stock.
+	breathSparesProtected = true
+	#Swipe no longer yanks and hurts protected targets on its line. When only protected targets are on the
+	#line you warp instead, as with an empty line. Off = stock (creative and spectator players, pets and allies
+	#were teleported to you and hurt).
+	swipeSparesProtected = true
+	#Suppressor's Spatial Blockade (mode 0, 25 blocks) no longer puts its teleport lock on protected targets.
+	#Stock already skipped allies, but locked creative / spectator players and players while PvP is off.
+	#Off = stock.
+	spatialBlockadeSparesProtected = true
+	#Elemental Transform held auras (Earth, Flame, Water, Wind, Darkness, Light, Space Transform) no longer hit
+	#protected targets or put their status effect (Burden, Paralysis, Darkness, ...) on them. Stock skipped
+	#allies only, so creative / spectator players and PvP-off players were debuffed. Off = stock.
+	elementalTransformSparesProtected = true
+	#Megiddo's lenses no longer pick protected targets for Auto Target, and a beam no longer hurts protected
+	#targets standing on its path. Off = stock.
+	megiddoSparesProtected = true
+	#Megiddo Auto Target never picks an armor stand. Stock spent the lenses' charges on armor stands (0 damage).
+	#Off = stock.
+	megiddoSkipArmorStands = true
+	#Megiddo Auto Target never picks villagers or wandering traders. Default false = stock (villagers are
+	#targets). Turn on to keep Auto Target away from villages.
+	megiddoSkipVillagers = false
+	#Spectators are immune to spiritual-HP damage and to magicule / aura / EP drains, exactly like creative
+	#players already are in Tensura. [creative_safety] spiritualDamage already covers spiritual damage that
+	#has an attacker; this adds attacker-less spiritual damage and every energy drain, with or without an
+	#attacker (Darkest Void, Soul Drain, a sourceless Infinite Imprisonment, barrier suppression ...), which
+	#used to kill spectators through 'soul consumed'. Off = stock.
+	spectatorsLikeCreative = true
+
+#Bewilder's Area charm (mode 1) and Villain's area charm (mode 1).
+[tensura_charm]
+	#Bewilder Area no longer mind-controls protected targets: your own pets / subordinates / summons, your
+	#allies (team, FTB party and allies), creative / spectator players and, while PvP is off, other players.
+	#Stock charmed (and billed) all of them. Your current thralls are still refreshed (bewilderAreaRefreshesOwnThralls).
+	#Off = stock.
+	bewilderAreaSparesProtected = true
+	#Bewilder Area bills its magicule cost only for creatures it can actually charm (not spiritual, no
+	#Rampage, no toggled Spiritual Attack Nullification, not immune by tag, and within the gates.toml
+	#[bewilder] EP gate). Creatures the EP gate turns away are named on the action bar ('too strong').
+	#Stock billed every living thing in the radius. Off = stock.
+	bewilderAreaBillsCharmableOnly = true
+	#Villain's area charm skips a creature that shakes off Mind Control, or that is already your permanent
+	#subordinate, and goes on with the rest. Stock stopped at the first such creature, so everyone after it
+	#in the (already paid for) list was left alone. Off = stock.
+	villainAreaContinue = true
+	#With bewilderAreaSparesProtected on: creatures YOU already mind-controlled are still re-charmed by the Area
+	#charm (their Mind Control starts again at 5 minutes and they are billed like any charmable target), as in
+	#stock - Area is how you keep an army charmed. false: your current thralls count as 'your own creatures' and
+	#are skipped, so they turn hostile again when their 5 minutes run out (the first 1.4.1 build).
+	bewilderAreaRefreshesOwnThralls = true
+	#Bewilder Area never takes a creature that belongs to ANOTHER player: their tamed pets, named subordinates,
+	#summons, or a creature they mind-controlled - with PvP on or off, the same rule as Villain's charm. Stock took
+	#them over, and a tamed Tensura pet without a name was left wild (ownerless) when the charm ended. Enemy
+	#PLAYERS themselves are unchanged (charmable in PvP, spared while PvP is off). Off = stock.
+	bewilderAreaSparesOthersCreatures = true
+
+#Tensura skills whose magicule cost was never charged, charged twice, or charged for a cast that did nothing.
+#Every cost here is the skill's own value from config/tensura/ability/**: cost reductions apply, creative players
+#pay nothing, and a player who cannot pay gets the usual 'lack magicule' message and nothing happens.
+[tensura_costs]
+	#Starved: Corrosion (mode 0) costs its magiculeCostCorrosion (200 MP) per second of hold, like Gluttony's
+	#and Gourmet's Corrosion. Stock put the cost on Stomach (mode 1, which never charges), so Corrosion was free.
+	#Off = stock.
+	starvedCorrosionCost = true
+	#Berserk: turning Mad Ogre (mode 1) on costs its magiculeCostMadOgre (5,000 MP). Stock never charged it.
+	#Turning it off and the mastered orb volleys stay free. Off = stock.
+	berserkMadOgreCost = true
+	#Anti-Magic Area (20,000 MP), Anti-Shock Area (15,000), Curse (10,000), Healing Rain (5,000), Antidote (2,500),
+	#Float (100) and Burden (50) charge their configured magiculeCost when the cast completes. Stock never charged
+	#any of them. Antidote only charges when it actually has something to cure. Also turns on the cooldowns below.
+	#Off = stock (free, and Curse / Antidote / Float / Burden have no cooldown).
+	chargeFreeSpells = true
+	#Healing, Recovery and Full Recovery heal in proportion to the magicules you could pay: with half the cost
+	#you heal half. Stock subtracted a fraction below 1 HP from the heal, so a caster with 1 MP still healed
+	#almost the full amount (Full Recovery: 3,998 of 3,999 HP) for free. Off = stock.
+	healingScalesWithMissingMp = true
+	#Explosion: placing a Trap (mode 1) charges once, the same as a Strike of that level (3,000 MP x the level
+	#multiplier). Stock charged that and then the base 3,000 again (6,000 MP for a level-1 trap). Off = stock.
+	explosionTrapSingleCharge = true
+	#Lust: Rebirth (mode 2) is not implemented by Tensura ('Coming Soon'), so pressing it no longer costs 3,000 MP.
+	#Off = stock.
+	lustRebirthFree = true
+	#Lust: Embracing Drain (mode 3) charges its 500 MP once per press. Stock charged 500 when pressed and 500
+	#again when a target was embraced (1,000 per embrace). Off = stock.
+	lustEmbraceSingleCharge = true
+	#Severer: turning on Severance (mode 2) costs its magiculeCostSeverance (200 MP). Stock never charged it.
+	#Off = stock.
+	severerSeveranceCost = true
+	#Traveler: Stardust Rain (mode 4) with no target in range says so and costs nothing. Stock took the full
+	#5,000 MP + 5,000 AP first. (While the mode is still being learned, stock behaviour is kept.) Off = stock.
+	travelerRainNeedsTarget = true
+	#Usurper: Rob / Copy / Force Takeover with nothing targeted within 10 blocks says so and costs nothing.
+	#Stock charged 1,000 / 1,000 / 5,000 MP silently. Off = stock.
+	usurperNeedsTarget = true
+	#Mental Crush: a target with Spiritual Attack Nullification switched on refuses the spell before the
+	#30,000 MP are taken (stock took them and then refused). Off = stock.
+	mentalCrushRefusalFree = true
+
+#Other Tensura skill bugs: buffs that stayed after running out of energy, landmines that never expire,
+#Degenerate's free boss execute + skill plunder, and the mastered Titanification / Giantification that never grew.
+[tensura_misc]
+	#Universal Perception, Aura Sword and Diamond Path: when they switch themselves off because you ran out of
+	#magicules / aura, their buffs are removed too, as when you switch them off by hand. Stock kept Universal
+	#Perception's senses for ever with no upkeep (the same bug as the old Magic Sense one), and the Aura Sword /
+	#Diamond Path effect for up to 12 more seconds. Off = stock.
+	autoToggleOffCleanup = true
+	#Skill landmines (Fusionist 'Fuse', Explosion 'Trap', and any other armed mine a skill placed) disappear
+	#landmineMaxAgeTicks after they were placed, counted in world time, so time spent unloaded counts too. Stock
+	#mines lasted for ever and were saved in the world (a second Fuse press after the first mine's chunk
+	#unloaded left the old one behind). Timed mines (Chain Explosion) and Tensura Barriers' nuclear blast go off
+	#on their own and are not touched. Off = stock.
+	landmineLifetime = true
+	#Lifetime of a skill landmine in ticks (20 ticks = 1 second). Default 12000 = 10 minutes. Range 20 to 100,000,000.
+	# Default: 12000
+	# Range: 20 ~ 100000000
+	landmineMaxAgeTicks = 12000
+	#A skill landmine whose owner is not in the world (logged off, other dimension) is inert: walking into it
+	#or hitting it does not set it off. Stock treated a missing owner as 'everyone is an enemy', so an orphaned
+	#mine blew up the owner's friends and pets. Only while landmineLifetime is on, and only for a mine that will
+	#expire or go off by itself - so an inert mine can never be left in the world for good. Off = stock.
+	orphanMinesInert = true
+	#Titanification / Giantification mastered: if you never picked a size with the scroll wheel, the transform
+	#uses the maximum size (6 / 3), as the code intends. Stock read the missing size as 0, so the mastered
+	#transform did not grow at all. Off = stock.
+	titanSizeFallback = true
+	#Soul points never go below zero. Tensura stores whatever a caller passes, so an addon that subtracts a
+	#cost without checking the balance (Ascension's Ringed Conclave did) left players with negative souls.
+	#A negative balance already saved reads as 0 and is stored as 0 on its next change. Off = stock.
+	soulPointsFloor = true
+
+#trnightmare skills that crash the server or loop on themselves. Each switch below only adds a guard;
+#the skill still works normally for the case it was written for.
+[trn_crash_guards]
+	#Saint Chi Release only runs its passive tick and its press for PLAYERS. Stock: a clone from Body
+	#Double (or any mob) that copied a toggled Saint Chi crashes the server every 5 seconds with a
+	#ClassCastException, and the saved clone crashes the world again on every load. Default: true
+	saintChiNonPlayer = true
+	#Chaos Strikes: the bonus elemental hit can no longer trigger another Chaos Strikes proc inside itself.
+	#Stock: one weak hit chains about 100 procs in the same tick and spends up to 500,000 MP. With this on
+	#a hit gives at most one proc, and the 3-proc counter starts again each time you toggle the skill on.
+	#Default: true
+	chaosStrikesRecursion = true
+	#Stripes "Force": the reflected 30% no longer reflects again (it is dealt once, as 'reflected' damage by
+	#the Stripes holder, so PvP rules and kill credit work). Stock: two Force holders reflect back and forth
+	#until the server crashes with a StackOverflowError. Default: true
+	stripesReflect = true
+	#Amatsumara 'Refine' (repeat crafting menu) and Universal Shapeshift 'Shapeshift' no longer throw a
+	#NullPointerException on first use. Stock: Refine never opens, and Shapeshift fails for a player who has
+	#never used Discover. Default: true
+	menuNullGuards = true
+
+#trnightmare intrinsic, extra and Laguna skills that do not do what they say. Off = stock trnightmare.
+[trn_skills]
+	#Saint Chi Release (toggled) ADDS its small aura regeneration every 5 seconds, as its config says,
+	#never above your max aura. Stock: it SETS your current aura to 5 (10 mastered) every 5 seconds, so
+	#600,000 aura drops to 10 and no aura art can be used. Default: true
+	saintChiAura = true
+	#Saint Chi, Hellblaze, Holy Magic Release and Dark Magic Release boost only the holder who toggled them
+	#on. Stock: the 'released' flag is shared by every holder on the server, so one player's toggle boosts
+	#everyone who has the skill (and anyone's toggle-off switches it off for all). Default: true
+	releaseFlagsPerHolder = true
+	#Fire / Water / Poison / Steel Ki Release: the x2 element damage and the +200 / +400 battlewill bonus
+	#apply to damage the holder DEALS while the skill is toggled. Stock: they apply to damage the holder
+	#TAKES (the holder takes double fire/water/poison/earth damage and deals nothing extra). Default: true
+	kiReleaseAttackerSide = true
+	#Hellblaze charges the magicule costs its config lists: Breath 50 and Ball 100 MP per press, 5 MP per
+	#Black Burn proc (the Black Burn on-hit now fires while you can pay, not only when you are out of MP).
+	#A press you cannot pay for does nothing, and a Breath press that does not breathe (with hellblazeModes
+	#off, every other one) costs nothing. Stock: every mode is free and Black Burn never fires.
+	#Default: true
+	hellblazeCosts = true
+	#Hellblaze's mode key cycles 0 -> 1 -> 2 -> 3 -> 0 (and back), and every Breath press breathes. Stock: the
+	#cycle runs 1 -> 2 -> 3 -> 4 -> 1, so mode 0 (Breath) is lost after the first press of the key and mode 4
+	#is refused; the Breath fires only every other press. Default: true
+	hellblazeModes = true
+	#Dark Chi Release press ('soul strike', 120% of the target's max HP): it no longer picks your own pets,
+	#subordinates, allies, creative players or (with PvP off) other players, and its cooldown uses the
+	#config's ticks (300 / 200 ticks = 15 / 10 s). Stock: it targets your own allies and the cooldown is
+	#300 / 200 SECONDS. Default: true
+	darkChiFix = true
+	#Avalon (Handled): cancel an incoming hit with the configured chance (dodgeChance / 150 = 33%).
+	#Stock: the roll is inverted and cancels 67% of ALL incoming damage. Default: true
+	avalonRoll = true
+	#Avalon, Future Attack Prediction and Maximum Will never cancel /kill, the void, or any other
+	#'bypasses invulnerability' damage that has no attacker. Stock: they can cancel /kill and the void.
+	#Default: true
+	dodgeIgnoresKill = true
+	#Sword Saint (toggled) no longer rewrites damage it RECEIVES. Stock: every hit taken by the holder is
+	#turned into dodge-proof, resistance-piercing light damage (the holder's own resistances and
+	#nullifications stop working), and the shared vanilla damage sources (fall, lava, fire, magic) stay
+	#changed for every player until a restart. The holder's own attacks keep the bonus. Default: true
+	swordSaintIncoming = true
+	#Dragon Possession copies only skills Tensura's own Possession may copy: nothing from a target in
+	##tensura:no_skill_plunder (players, protected bosses) and never a skill in #tensura:no_plundering.
+	#Stock: it copies every skill the target has. Default: true
+	dragonPossessionPlunderTags = true
+	#Hand of Destruction 'Divine Darkness' beams get a real range (handOfDestructionRange) and no
+	#explosion. Stock: the caster's yaw is passed as the beam range and the PITCH as the explosion radius,
+	#so looking down makes power-30 to 90 explosions every few ticks. Default: true
+	handOfDestructionBeam = true
+	#Beam range in blocks for handOfDestructionBeam. Default: 40.0 (range 1 - 128).
+	# Default: 40.0
+	# Range: 1.0 ~ 128.0
+	handOfDestructionRange = 40.0
+	#Hand of Destruction gets its second mode (Divine Darkness styles: Barrage, Back Shot, Swarm; Shift +
+	#press switches style). Stock: the skill has one mode, so the styles can never be selected. Only takes
+	#effect together with handOfDestructionBeam.
+	#Known limitation, why this is off: the addon's beam keeps ONE beam per skill instance, so Barrage and
+	#Swarm (24 beams each) and Back Shot all fire the same single forward beam from your eyes for the
+	#same 3.5% max-MP cost - the second mode adds nothing but a mode switch. The mode count is also read
+	#by the client's skill screens: set this the same on the server and on every client.
+	#Default: false
+	handOfDestructionStyles = false
+	#Hand of Creation gets its Recycle and Energy Engine modes (stock: unreachable, the skill has one mode).
+	#Energy Engine is capped at 100% of max magicules here (its config allows 250%, which can poison you).
+	#Default: false (not reviewed live; the owner decides).
+	handOfCreationModes = false
+	#These trnightmare cooldowns are read as the TICKS their config says ('Cooldown (ticks)'), rounded up to
+	#whole seconds: Saint Chi Release press 80 / 40 ticks = 4 s / 2 s (stock 80 s / 40 s), Hellblaze Limited
+	#Hell Flare 2 ticks = 1 s (stock 2 s), Giant Dance and Heavy Metal 780 / 960 ticks = 39 s / 48 s after
+	#transforming and 600 ticks = 30 s after ending it early (stock 13 / 16 / 10 min), Assault Mode 1,200
+	#ticks = 60 s (stock 20 min), Magic Regeneration 1,800 ticks = 90 s (stock 30 min), and Dragon Factor
+	#Haki's Corrosion lock on the target's Infinite Regeneration 200 ticks = 10 s, the length of its Rotting
+	#effect (stock 200 s). Stock: the numbers are used as seconds (20 times too long). Default: true
+	lowTickCooldowns = true
+	#Beast Domination (Divine Fox) has 800 mastery and gains a point every 10 seconds while it is toggled on
+	#and commands at least one beast clone. Beast Unification allows one more clone per 100 Beast Domination
+	#mastery, up to 9. Stock: neither skill ever gains mastery, so the documented clone growth is unreachable
+	#and the limit stays at 1. Default: true
+	beastDominationMastery = true
+	#1.5.0 (live fix): Heavy Metal's metal body (trnightmare:metal_mode: +10 attack, +30.1 armour, no knockback)
+	#lasts its full duration (180 s, 360 s mastered) instead of ending one tick after the press, and its after-
+	#effects (half your current Magicule and Aura, Weakness II, Fragility II, Paralysis II for 600 s) come when it
+	#ends. trnightmare returns "remove me" from the effect's tick (a 1.20 -> 1.21 port slip). false = stock (the
+	#metal body ends at once and the after-effects follow immediately).
+	heavyMetalLasts = true
+
+#trnightmare battlewill arts. Off = stock trnightmare.
+[trn_battlewill]
+	#Charge each art exactly the aura its config lists, once:
+	#  Night Strike 2,000 AP per stage (stock 4,000 AP + 6,000 MP), Air Palm 700 AP (stock 1,400),
+	#  Gravity Hammer 1,200 AP (stock 2,400 when it hits), Oni Pyre 300 AP per pillar (stock: 300 AP + 300 MP
+	#  per pillar),
+	#  Maximum Will 3,000 AP per second held (stock 3,000 AP + 3,000 MP; the mastered 1,000 MP/s stays),
+	#  Battle Mode 500 AP per second locked on (stock: charged in MP and AP).
+	#Default: true
+	chargeConfiguredCost = true
+	#Battle Mode's lock-on drain runs every skill tick (every 5 seconds, 5 x 500 AP) for everyone. Stock: the
+	#drain is gated on a per-second timer that almost never lines up with the 5-second skill tick, so the
+	#lock is free for about 19 in 20 players. Default: true
+	battleModeDrain = true
+	#Maximum Will's 33% / 66% dodge only works while the key is really held (checked every tick). Stock: the
+	#flag is cleared only on release, so logging out (or dying) while holding leaves a permanent free dodge
+	#of every hit. Default: true
+	maximumWillStaleDodge = true
+
+#trnightmare spells. Off = stock trnightmare.
+[trn_magic]
+	#Forbidden Magic: casting takes the 4 SECONDS its config says (stock: 4 ticks), each cast costs the
+	#configured 8,000 magicules (stock: free), and the blast belongs to the caster (stock: ownerless, so no
+	#PvP check and no kill credit). Default: true
+	forbiddenMagic = true
+	#Nuclear Flame's impact hit and its lingering nuclear blast (both up to 128 blocks at full charge) skip
+	#protected targets: creative/spectator players, the caster's pets, subordinates and summons, FTB party
+	#members and allies, scoreboard teammates, and other players while server PvP is off. The (capped)
+	#explosion itself still hurts whatever stands next to the impact. Stock: it hits everything but the
+	#caster. Default: true
+	nuclearFlameFilter = true
+	#Magic Shield lasts about the 200 ticks (10 s) it is written for. Stock: its timer counts down once per
+	#5-second skill tick, so the shield lasts 1,000 seconds per free cast. Default: true
+	magicShieldDuration = true
+	#Earth Dig and Earth Tunnel break only blocks the Tensura grief rules allow: the skillGriefing gamerule
+	#(mobGriefing for mobs) and the skill-grief event that claim mods use. Stock: up to 900 / 3,375 blocks
+	#per cast, with drops and chest contents, ignoring both. Default: true
+	earthMagicGriefRules = true
+	#Devour (blood magic) only copies resistance skills a thief may take: nothing from a target in
+	##tensura:no_skill_plunder (players, protected bosses) and never a skill in #tensura:no_plundering.
+	#Stock: a Devour kill copies every resistance and nullification of anything, bosses and players
+	#included. Default: true
+	devourPlunderTags = true
+	#Dark Melt Slash casts in the 6 SECONDS its config says. Stock: 6 ticks. Default: true
+	darkMeltSlashCastTime = true
+	#Freezing Flame / Belial 'White Flare' burst skips protected targets (see nuclearFlameFilter). Stock: it
+	#only skips the caster's scoreboard/Tensura allies. Default: true
+	whiteFlareFilter = true
+
+#trnightmare unique and ultimate skills. Off = stock trnightmare.
+[trn_ultimates]
+	#Metatron 'Melt Cut' and Surya 'Dis-coat / Melt' finish a target through a real (holy / disintegration)
+	#hit instead of calling die() and setHealth(). Stock: the target 'dies' (loot, XP, death event) but stays
+	#alive, up to 4 death events for one mob, totems and revive skills are skipped, and the 50-HP chip
+	#ignores barriers, resistances and i-frames. Default: true
+	meltKillsProperly = true
+	#Susanoo 'Minus Break' (its second mode) counters while that mode is in a slot: the next hit from a
+	#living attacker does no damage, cuts the attacker's max HP and is reflected x5, then the counter waits
+	#its configured 25 s cooldown. Stock: dead code (it checks a third mode that does not exist).
+	#Default: true
+	susanooMinusBreak = true
+	#While susanooMinusBreak is on, the counter never fires on a protected attacker: creative / spectator
+	#players, yourself, your own pets, subordinates and summons, your allies and FTB party, and every player
+	#while the server's PvP is off. Their hit lands normally and the counter stays ready. false = the counter
+	#hits every living attacker (your own pet caught in an area attack gets a permanent max-HP cut and x5
+	#reflected damage). Default: true
+	susanooMinusBreakSkipsProtected = true
+	#Susanoo 'True Chaotic Fate' uses its configured 3 s cooldown: at most one max-HP cut every 3 s per
+	#Susanoo holder (one target per 3 s, not one cut per target; an area hit on 10 mobs cuts only the first).
+	#Stock: every hit the holder deals, from any skill, cuts max HP. Default: true
+	susanooFateCooldown = true
+	#Susanoo's undo press removes only True Chaotic Fate's own max-HP cut. Stock: it strips EVERY negative
+	#max-HP and max-spiritual-HP modifier of the target (race penalties, other skills' curses). Default: true
+	susanooUndoOwnOnly = true
+	#Sunshine's cooldowns are read as the ticks its config says (Solar Burst 5 s, Cruel Sun 8 s, Burn To
+	#Ash 10 s, Spiral of Creation 40 s). Stock: the same numbers are used as seconds (100 / 160 / 200 / 800 s).
+	#Default: true
+	sunshineCooldownTicks = true
+	#Asmodeus: the two cooldowns its config marks '(in ticks)' are read as ticks: Arousal mastered 100 ticks
+	#= 5 s, Memory End Requiem 400 ticks = 20 s. Stock: 100 s and 400 s (mastered Arousal was slower than
+	#unmastered). Default: true
+	asmodeusCooldownTicks = true
+	#Raguel 'Cardinal Acceleration' gets its configured cooldown (the cooldown list is grown to the 4th
+	#mode first); Cthugha's Scorch Excitation no longer receives Raguel's Cardinal cooldown. Stock: the
+	#Cardinal cooldown is silently dropped, and Cthugha's Scorch gets a 5 s cooldown meant for Cardinal.
+	#Default: true
+	raguelCardinalCooldown = true
+	#Azathoth / Nodens Imaginary Space: creatures and players pulled in with the owner land on the owner's
+	#floor next to them (stock: at their old coordinates, usually under the floor, falling into the void),
+	#and every one of them is sent back to where they were taken from when the owner leaves the space,
+	#logs out or dies there (stock: only what stands within 6 blocks comes back, and it arrives near
+	#x 0 / z 0 of the return dimension). A guest who logs in while stranded is also sent back, also after
+	#a server restart (the space is not loaded until its owner enters again).
+	#Default: true
+	imaginarySpaceReturnGuests = true
+	#Azathoth's Darkest Void and Beelzebuth's black hole ask the Tensura skill-grief event (the one FTB Chunks /
+	#claim protection listens to) before eating a block, and a refused block keeps its chest contents. Stock:
+	#only the skillGriefing gamerule is checked, so claimed chunks are eaten and containers are emptied into
+	#nothing. Default: true
+	blackHoleGriefEvent = true
+
+#trnightmare passives and costs that never run. ManasCore ticks a skill's passive once every 5 seconds;
+#trnightmare wrote many of them as if it ran every tick (or forgot to let them tick at all).
+#Off = stock trnightmare.
+[trn_dead_code]
+	#Let the skills listed in restoreOnTickSkills run their 5-second passive at all (stock: never). Default: true
+	restoreOnTick = true
+	#Skills whose passive is restored while restoreOnTick is on (skill ids). Reviewed and on by default:
+	#the True Dragon Lords of Earth, Frost and Scorch (their in-slot element boosts), Amaterasu's
+	#Inspiration for allies, Elementalist's element boost, Law Domination's cleanse, Uriel (Oath)'s space
+	#boost and cleanse, Lunatic's strength, Tantalus's passives and Daemonic Heart.
+	#Note: while slotted, the Lords of Earth and Scorch also teach you Earth + Gravity / Flame Manipulation
+	#(the author's design); those skills stay learned when the Lord is unslotted or lost.
+	#Taken OUT of the default list because their passive leaves a PERMANENT stat change on players that
+	#nothing removes: trnightmare:veldora_lord_of_storms (its x1.5 space-damage boost is never removed when
+	#it is unslotted or lost; it also teaches Wind / Lightning / Water Manipulation) and trnightmare:astraea
+	#(+50 dodge-negate and +100 crit chance stay forever if Astraea evolves or is lost while the sword bonus
+	#is on). Add them back only if you accept that.
+	#Also possible but NOT reviewed as safe (add them yourself at your own risk): trnightmare:uriel_lord_of_vow,
+	#trnightmare:lucifer, trnightmare:ultimate_arroganz, trnightmare:azazel, trnightmare:tenebrosum (removes
+	#itself from non-hardcore owners), trnightmare:shub_niggurath, trnightmare:deluge (starts a long rain loop).
+	restoreOnTickSkills = ["trnightmare:velgaia_lord_of_earth", "trnightmare:velzard_lord_of_frost", "trnightmare:velgrynd_lord_of_scorch", "trnightmare:amaterasu", "trnightmare:elementalist", "trnightmare:law_domination", "trnightmare:uriel_lord_of_oath", "trnightmare:lunatic", "trnightmare:tantalus"]
+	#Designer / Astarte 'Apocrypha' charges its magicule upkeep (8% / 6% of max MP per 2 s, charged as
+	#20% / 15% every 5 s) and switches itself off when you cannot pay. Switching it on with less MP than
+	#one 8% / 6% payment is refused and costs nothing. Stock: it charges once when switched on and then
+	#gives its attack/armor bonus for free forever. Default: true
+	apocryphaDrain = true
+	#Sariel 'Reconstruction' (toggle form) pulses every 5 seconds for everyone: a 10% / 20% max-HP heal for the
+	#configured 10,000 MP (the pulse is not multiplied: its spiritual-HP heal has no upper limit). Stock: for
+	#about 19 in 20 players it never heals, and when it does it is free. Default: true
+	sarielReconstruction = true
+	#Cthulhu 'Hysterical Festival' drains the enemies around you every 5 seconds of its window (window
+	#lengthened from 160 to 200 ticks so it always gets 2 pulses). Stock: 0 pulses for about 19 in 20
+	#players, but the 200 s cooldown is still paid. Default: true
+	cthulhuFestival = true
+	#Each Hysterical Festival pulse drains this many times the per-second amount (2.5% / 5% of the target's
+	#MP and AP). 4.0 = the author's 8 one-second pulses spread over 2 pulses. Default: 4.0 (range 1 - 10).
+	# Default: 4.0
+	# Range: 1.0 ~ 10.0
+	cthulhuFestivalPulseScale = 4.0
+	#Hysterical Festival never drains or curses (Jealous) protected targets: creative / spectator players,
+	#your own pets, subordinates and summons, your allies and FTB party, and every player while the
+	#server's PvP is off. Stock: it skips only scoreboard / Tensura allies, so with PvP off it still drains
+	#10-20% of other players' magicules and aura every pulse. Default: true
+	cthulhuFestivalSkipsProtected = true
+	#Per-second passives gated inside the 5-second tick run on every tick for everyone: Zehirete's
+	#spiritron regeneration and night vision, Hero Banner's memory bonuses, Sunshine's Rhitta fire
+	#resistance and glow, Tantalus's Daemonic Heart. Stock: they run for about 1 in 20 players.
+	#Default: true
+	perSecondPassives = true
+	#trnightmare's legacy 'out of magicule' check really charges the magicules it checks (about 30 skills:
+	#Sariel Reconstruction 10,000 MP/s, Divide 'Dragon Claw' 2,500, Deluge 'Mist Save' 25% of max MP,
+	#Snatch/Ban 'Fox Hunt' the target's EP, Chrono Leech, Judicator, Umbra, Castle Guard, ...), and it
+	#compares magicules, not EP. The two places that check and then charge separately (Gift creation,
+	#Tornado's Wind Sickle Storm) are not charged twice. Stock: it only compares your EP and never charges,
+	#so all of these are free. Default: true
+	legacyCostsCharge = true
+
+#trnightmare sentient bosses and boss-made weapons. Off = stock trnightmare.
+[trn_bosses]
+	#The /kill command removes trnightmare sentient bosses (Veldora, Milim, Velzard, Masayuki, Yuuki, ...):
+	#during /kill their 500 / 750 per-hit caps do not apply, and a boss that still survives (for example
+	#Gii, who ignores non-spiritual damage) is removed. While removeHitCaps is false, skills (Soul Gluttony's
+	#instant kill included) keep the caps. /kill never uses up a [boss_revives] revive of the boss it targets,
+	#with this key on or off.
+	#Stock: /kill prints 'Killed ...' but only deals 500 / 750 and the boss lives. Default: true
+	adminKill = true
+	#Nucleation cores in a weapon apply once per strike. Stock: arts that run both of Tensura's weapon hooks
+	#(Roaring Lion Punch, Eight/Five Petals, Martial Master, Shadow Striker) apply every core twice, and
+	#Soul Nucleation pays its 50,000 Nihility twice for one black hole. Default: true
+	nucleationOncePerStrike = true
+
+#Godspeed Regeneration (trnightmare; the Primordial daemons, Gii, and players who have the skill).
+#Stock, every regeneration pulse (every 10 ticks) charged the magicule cost of a WHOLE health bar
+#(40 magicules per HP when mastered, 80 otherwise) even at full health, so a Primordial emptied its
+#magicules in 10-50 seconds while doing nothing, and a player paid the same bill standing still.
+[godspeed_regeneration]
+	#Legacy setting retained for config compatibility. TR Nightmare 1.0.5.1 fixes this upstream.
+	#The companion billing mixin is retired; changing this value has no effect on the current pack.
+	billMissingHealthOnly = true
+
+#tensuramoreskills Ronova (Shade ultimate). Only who can be hit or sacrificed changes; damage numbers,
+#costs, cooldowns and the extra-lives rules stay config/tensuramoreskills-grand.toml [ronova.*].
+[ronova]
+	#The true-death passive (a Ronova holder with Ronova switched on and no extra lives dies: 'fell out of the
+	#world' damage, then health set to 0, then /kill on every living thing within 50 blocks) and Finality
+	#(10,000 damage to everything within 80 blocks) skip protected targets: creative/spectator players, the
+	#holder's own pets, subordinates and summons, scoreboard teammates, FTB Teams party members and allies,
+	#and every player while server PvP is off. Enemies and wild mobs are hit exactly as before, and Finality
+	#still hits its own caster (the author's design). false = stock: everything in range, creative players
+	#included, is erased. Default: true
+	burstFilter = true
+	#Ally Sacrifice (deletes 5 creatures to grant extra lives) only takes creatures that belong to the caster:
+	#its own tamed pets and horses and its own subordinates or summons, never a boss (#c:bosses). false =
+	#stock: also deletes ANY tamed horse (other players' too) and ANY name-tagged mob or villager in 50 blocks.
+	#Default: true
+	sacrificeOwnOnly = true
+
+#tensuramoreskills Naberius (Shade). Costs, cooldowns and damage stay the addon's own toml values.
+[naberius]
+	#Steal All Summons (Shift + mode 5) no longer takes your own subordinates, pets and summons, your
+	#teammates' and FTB allies' creatures, or any other player's pets and subordinates (see stealFromPvpEnemies).
+	#Wild tamable animals and mob-owned summons can still be taken. false = stock: every tamed animal,
+	#subordinate and summon within 48 blocks becomes yours.
+	#Default: true
+	stealFilter = true
+	#Only with stealFilter = true: may Steal All Summons still take the pets and subordinates of a player you
+	#can fight (server PvP on, not your teammate, party member or ally)? The creature changes owner for good, so
+	#the pack default is false = never take anything another player owns. true = PvP enemies' pets and
+	#subordinates can be taken. Default: false
+	stealFromPvpEnemies = false
+	#A creature taken by Steal All Summons keeps its own summon timer. Stock gives EVERY stolen creature a
+	#1-hour summon timer (stealSummonsSeconds), so tamed pets and named subordinates are drained to almost 0 HP
+	#an hour later (at once if they have no AI). Real timed summons keep their remaining time as before.
+	#false = stock. Default: true
+	keepSummonTimer = true
+	#Deathless Life Siphon (combat stance) cannot target protected targets: creative/spectator players (its
+	#execute uses /kill-type damage that killed them), your own pets and subordinates, teammates, FTB allies,
+	#and every player while server PvP is off. Aiming at one says 'No life can be severed.' and costs nothing,
+	#exactly like aiming at nothing. false = stock. Default: true
+	siphonProtectedTargets = true
+
+#tensuramoreskills Caedros, God of Conquest. The pack also ships cloudTeleportsAllPlayers = false in
+#config/tensuramoreskills-grand.toml, so Cloud the Skies takes only its caster into Eden.
+[caedros]
+	#Cloud the Skies: when the addon's cloudTeleportsAllPlayers is true, protected players (creative/spectator,
+	#the caster's teammates, FTB party members and allies, and everyone while server PvP is off) are not pulled
+	#into Eden. In every case a player who was NOT pulled in is no longer teleported back, when the cloud ends,
+	#to where he stood when it opened (stock records every online player and sends them all 'back' 2 minutes
+	#later). false = stock. Default: true
+	cloudProtectedPlayers = true
+	#Cloud the Skies' owner buff (x2 attack damage, x1.5 max health) is a temporary attribute modifier instead of
+	#a rewrite of the BASE value. Stock rewrites the base and restores it only if the owner is online when the
+	#cloud ends: logging out during the cloud kept the buff forever and every later cast doubled it again
+	#(x2, x4, x8 ...). Same numbers while the cloud is up. The end of the cloud undoes the buff correctly
+	#whichever way it was applied (also if this key was changed while the cloud was up). false = stock.
+	#Default: true
+	cloudTransientBuffs = true
+	#Caedros area attacks (Conquest sweeps, Plague, Bang, Fang and Serpent, the Construct swords, the fear aura
+	#and Famine, which also empties the food bar of every player in the dimension) skip protected targets:
+	#creative/spectator players, the caster's own pets and subordinates, teammates, FTB allies, and every
+	#player while server PvP is off. Enemies and wild mobs take the same true damage as before. false = stock
+	#(everything but the caster). Default: true
+	aoeFilter = true
+
+#tensuramoreskills Asmoday, Five-Hundred-Year Closed Space (Prison Realm).
+[asmoday]
+	#The addon keeps who is sealed only in memory. After a server restart or crash a sealed player stays in a
+	#closed bedrock box in the prison dimension forever (the Prison Cube then says 'The cube is empty.'). On: a
+	#survival/adventure player found in the prison dimension without a live prison is sent back to where he was
+	#sealed (saved on the player at the moment of the seal) or, if that is unknown, to his respawn point or the
+	#world spawn, and the prison effects are removed. Checked at login and once a second. false = stock.
+	#Default: true
+	prisonRestartRelease = true
+	#The 30-second stare cannot lock onto a protected player: the caster's teammates, FTB party members and
+	#allies, and every player while server PvP is off (creative/spectator players were already refused).
+	#false = stock. Default: true
+	prisonProtectedTargets = true
+
+#tensuramoreskills Witch of Envy Satella, Satella (Devouring Shadows) and Elfaria, the Hallowed Icemaiden.
+#Their damage helpers first deal normal damage and, when that did nothing, lower health directly (and call
+#die()), which ignores every protection. Damage numbers are unchanged.
+[satella_forced_damage]
+	#Their area and target checks also skip protected targets: the caster's own pets, subordinates and summons,
+	#teammates, FTB party members and allies, and every player while server PvP is off (creative/spectator
+	#players were already skipped). false = stock. Default: true
+	targetFilter = true
+	#The damage helpers never touch a protected target (as above, plus creative/spectator players) or a creature
+	#marked Invulnerable. This also covers the Shadow Hand hold, which locks onto whatever is under the
+	#crosshair. false = stock. Default: true
+	forcedDamageGuard = true
+
+#tensuramoreskills Istaroth, Last Second of Creation (the countdown) and its Doom Tornado.
+[istaroth]
+	#The countdown and its Doom Tornado (the vortex that grows around the point where Last Second was cast) switch
+	#gravity off for every entity around them and only switch it back on for what is still nearby and loaded when
+	#they end. Anything left behind (the caster moved away or logged out, the chunk unloaded, a server restart
+	#during the countdown) floated forever. On: every entity the countdown or the tornado made weightless is
+	#remembered and gets its gravity back when they end (wherever it is), when the caster logs out, or when it is
+	#loaded again later. Entities that were already weightless (armor stands, displays, other mods' floating
+	#things) are no longer switched back on by the cleanup. false = stock. Default: true
+	lastSecondGravityFix = true
+	#Only with lastSecondGravityFix = true: players are still pulled by the countdown but are never made
+	#weightless. false = players float like other entities (and are restored as above). Default: true
+	keepPlayersGrounded = true
+	#Only with lastSecondGravityFix = true: players are never meant to stay weightless. When the countdown or the
+	#tornado ends, every survival / adventure player in its range gets gravity back even if this fix did not mark
+	#him (e.g. one left floating by a cast before 1.4.1 - stock's cleanup was the only cure for that). A survival /
+	#adventure player who logs in weightless, unmarked and unable to fly (no Trickster Nimbus, no creative flight)
+	#gets gravity back too. false = only entities this fix marked are restored. Default: true
+	unstickPlayers = true
+
+#tensuramoreskills Kronairos, Lord of the Endless.
+[kronairos]
+	#Power Hunger follows the pack's skill-theft rules like Gluttony, Hidden Ruler and Envy: it refuses targets
+	#in #tensura:no_skill_plunder (players and the protected bosses) with a chat line before its 35,000 MP are
+	#charged, never copies a skill in #tensura:no_plundering (the Nullifications and similar), and asks the
+	#SKILL_PLUNDER event once per skill it copies so other mods can veto that copy. false = stock (copies up to
+	#3 skills permanently from anything, players included). Default: true
+	respectPlunderRules = true
+
+#mysticism Repeater (Recursion Depth), Constant (Physical) and Malleable (Alchemy) end their timed modes with
+#ONE server-wide timer per skill. When a second player starts the same mode, the first player's timer is
+#replaced: his mode never ends. For Repeater that means every physical hit he deals keeps shrinking by 10%
+#(hit 10 does 39%, hit 20 does 14%) until he re-uses the mode. Phaser's overuse counter (reset 15 s after
+#each use; above the cap every mode locks for 180 s) and Hidden Ruler's Clear Bank confirmation (expires
+#after 3 s) use the same kind of shared timer, so another player's use kept yours from resetting.
+[mysticism_timers]
+	#Give every player his own timer (the timer name gets the player's UUID): Repeater, Constant, Malleable,
+	#Phaser's overuse reset and Hidden Ruler's Clear Bank confirmation. A player's timer is removed again when it
+	#has run out (Phaser's, which never runs out, when the player logs out). false = stock (one shared timer each).
+	#Default: true
+	perUserTimers = true
+	#Recursion Depth also switches itself off on the next hit once its time is over, even when its timer was
+	#lost (the player died, logged out, or the server restarted while it was running; stock leaves it on
+	#forever). The lost end-of-mode burst is not paid out. false = stock. Default: true
+	repeaterStaleFlagFix = true
+
+#mysticism Engineer, Build mode (hold 5 seconds to place a Sentry or a Dispenser; the mouse wheel picks which).
+#Costs and cooldowns stay config/mysticism/ability/skill/unique_config.toml [Engineer].
+[engineer]
+	#Pay the build cost (buildSentryCost / buildDispenserCost, 500 MP in this pack) BEFORE the building is placed,
+	#and place nothing (no cooldown, no mastery) when you cannot pay. Stock places it first and then ignores the
+	#failed payment, so buildings were free at 0 MP. false = stock. Default: true
+	chargeBeforeBuild = true
+	#A player who never used the mouse wheel on Build builds a Sentry (the addon's intended default). Stock builds
+	#nothing and shows an empty name. false = stock. Default: true
+	emptyTagIsSentry = true
+	#Most Sentries one player may own at a time (counted in the loaded world, in the dimension you build in).
+	#Building one more says so on the action bar and costs nothing. 0 = no limit (stock: sentries never expire,
+	#so they piled up by the hundred). Range 0 to 1000. Default: 5
+	# Default: 5
+	# Range: 0 ~ 1000
+	maxSentries = 5
+	#Same limit for Dispensers. 0 = no limit (stock). Range 0 to 1000. Default: 5
+	# Default: 5
+	# Range: 0 ~ 1000
+	maxDispensers = 5
+
+#mysticism Light Domination (the light arrow volley).
+[light_domination]
+	#The mastered volley fires (arrowNumberMastered - arrowNumber) extra arrows and divides 360 degrees by that
+	#number. If a config sets both values equal (or the mastered one lower), every mastered press threw a
+	#'/ by zero' error after the magicules were paid and the cooldown was never set. On: an extra ring of 0 or
+	#fewer arrows is simply skipped. The shipped values (15 and 10) are not affected. false = stock.
+	#Default: true
+	zeroArrowGuard = true
+
+#mysticism Dissonance (a lightning bolt on every creature within 5 blocks).
+[dissonance]
+	#No bolt on protected targets (creative/spectator players, your own pets and subordinates, teammates, FTB
+	#allies, and every player while server PvP is off), on villagers and wandering traders, or on any pet or
+	#subordinate another player owns. Lightning turns villagers into witches and pigs into zombified piglins
+	#and sets fires even where the bolt's own damage is blocked. With nobody left in range the bolt strikes
+	#where you look, as when nobody is near. false = stock. Default: true
+	targetFilter = true
+
+#trstarlight Light Remains, Echo Endures and Vestiges of Eidolons show a magicule cost but never took it
+#(0 of the addon's own values was ever charged, even at 10 max magicule).
+[trstarlight_costs]
+	#Charge the cost the addon's own config lists (config/tensura/tensura-starlight/skills/aspect-series.toml):
+	#Blinding Light 500, Overbearing Light 1,200 (only when a target is under the crosshair), Sound Burst 750,
+	#Solar Echo 8,000, Judgement of Past 12,000. It is paid when the cast happens, with the same charge Tensura's
+	#own skills use (creative mode pays nothing); a player who cannot pay gets the 'lack magicule' message and
+	#nothing happens. false = stock (free). Default: true
+	chargeConfiguredCosts = true
+	#Fix Vestiges of Eidolons Solar Echo passing 50.0 as a Light/Fire damage fraction.
+	#The helper expects 0.5 for an even split. Only the erroneous 50.0 argument in this skill is corrected;
+	#configured total damage and every other skill are unchanged. false = stock. Default: true
+	fixSolarEchoDamageSplit = true
+
+#tensuramoreoverlord Catastrophe Dragon Lord, Reality Collapse: deletes about 12% of the blocks in a ball
+#34 (50 mastered) blocks ahead. Its damage to creatures is unchanged.
+[catastrophe_dragon_lord]
+	#Only remove blocks where Tensura skills may grief: the gamerule skillGriefing must be true (never in the
+	#Labyrinth) and no claim or protection mod may refuse it (Tensura's skill-grief event, which the claim
+	#integrations listen to). false = stock (ignores both). Default: true
+	respectGriefRules = true
+	#Never remove a block that holds data (chests, barrels, furnaces, spawners, signs, beds ...). Stock deleted
+	#chests and spilled their contents on the ground. false = stock. Default: true
+	skipBlockEntities = true
+
+#tensuramoreskills Witch of Vainglory.
+[witch_of_vainglory]
+	#You Were Never Here (mode 3) no longer sends protected targets away: creative/spectator players, the
+	#caster's own pets, subordinates and summons, teammates, FTB party members and allies, every player while
+	#server PvP is off, any pet or subordinate another player owns, and bosses (#c:bosses). Enemies and wild
+	#mobs are still sent to spawn. false = stock (everything in range that is not allied to the caster).
+	#Default: true
+	neverHereFilter = true
+
+#ascension Timeless Mage. Zoltraak (mode 1, hold) hurts whatever you look at within 30 blocks every half
+#second: 10 x its max HP when your max EP is at least 1.5 x its max EP, otherwise 10% of its max HP.
+#Stock, it also killed creative players, pets and allies, forced the kill through every immunity,
+#cost nothing and left one beam behind per cast forever. These switches fix that; the damage itself is
+#the addon's own (config/tensura/ascension-skills.toml [Skills.timeless_mage]).
+[timeless_mage]
+	#Zoltraak never picks a protected target: creative/spectator players, you and your own pets, subordinates
+	#and summons, allies and FTB party members (and their pets), and every player while server PvP is off.
+	#false = stock (anything you look at). Default: true
+	zoltraakTargetFilter = true
+	#When a Zoltraak hit is cancelled or reduced (immunity, a boss's damage cap or invulnerable phase, a
+	#barrier, PvP off), it stays that way. false = stock: the addon then sets the target's health to 0 (or
+	#to health minus the damage) directly, which nothing can stop. Default: true
+	zoltraakHonourCancel = true
+	#Lifetime in ticks the held Zoltraak beam is given every held tick. 21 = Tensura's own lasting-beam value:
+	#the beam lives while you hold and vanishes about 1 second after you let go. 0 = stock
+	#(Integer.MAX_VALUE: every cast left a beam attached to you for good). Range 0 ~ 1000000. Default: 21
+	# Default: 21
+	# Range: 0 ~ 1000000
+	zoltraakBeamLifeCap = 21
+	#Magic Dominate (deletes a random magic from what you look at) refuses protected targets (see
+	#zoltraakTargetFilter) and #tensura:no_skill_plunder targets (players and the protected bosses) with a
+	#message; a refused press costs nothing and starts no cooldown. false = stock (works on anyone, creative
+	#players included). Default: true
+	magicDominatePlunderRules = true
+
+#ascension Evil Majin (mode 1, every creature within 12 blocks) and Bubble Majin (mode 1, the creature you
+#look at) turn creatures into Majin Candy: the creature is deleted outright (no death, no drops) and the
+#candy carries 5% / 3% of its EP and its skills. Stock, that included your own pets and subordinates,
+#other players' named pets, villagers and armor stands, and Unique skills.
+[majin_candy]
+	#Candy never takes: creative/spectator players; you, your pets, subordinates and summons; allies and FTB
+	#party members; players while PvP is off; ANY creature somebody owns (other players' pets and
+	#subordinates); villagers, wandering traders and armor stands; #tensura:no_skill_plunder types (players,
+	#protected bosses). Candy Beam tells you why. false = stock. Default: true
+	targetFilter = true
+
+#ascension The One Who Seals. Suppress while sneaking moves 20% (30% mastered) of the looked-at creature's
+#base max aura and max magicule into a Suppression Stone that you eat for PERMANENT max EP. Stock it had no
+#EP gate and no boss check: two free presses took 1,020,000 EP off one boss. Enough is Enough deletes a
+#random skill from whatever you look at, co-op players included, and hands you a Skill Stone.
+[one_who_seals]
+	#Enough is Enough refuses protected targets and #tensura:no_skill_plunder targets (players and the
+	#protected bosses) with a message, and never takes a #tensura:no_plundering skill. false = stock.
+	#Default: true
+	enoughIsEnoughRules = true
+
+#ascension Deus Sanguis. Health Drain (mode 2, hold) takes 10% (20% mastered) of the CURRENT health of
+#everything within 6 blocks every second and heals you by the total. Stock it was free, could be held for
+#an hour and drained your own pets, allies and friendly players too.
+[deus_sanguis]
+	#Health Drain skips protected targets: creative/spectator players, your own pets, subordinates and
+	#summons, allies and FTB party members, and every player while server PvP is off. false = stock.
+	#Default: true
+	drainAllyFilter = true
+	#Makes the toggle passive the description promises actually run: while toggled at night you get
+	#Strength III, Speed II and Haste II (refreshed every 5 seconds, 12 s long), and Shift form keeps its
+	#flight. Stock: the skill never asks ManasCore to tick it, so the passive never runs. Self-only buffs.
+	#Default: true
+	restorePassive = true
+
+#ascension Imprisoned Jester and The Unbound Jester.
+[jesters]
+	#Explosive Goodbye ends with a real death, the same one /kill gives: the death screen, drops (with
+	#keepInventory off), death messages and every on-death effect (a totem cannot stop it, exactly as with /kill).
+	#false = stock: health is set to 0 directly, no death event runs and, with keepInventory off, the whole
+	#inventory is deleted instead of dropped. Default: true
+	explosiveGoodbyeRealDeath = true
+	#The Explosive Goodbye blast skips protected targets: creative/spectator players, your own pets,
+	#subordinates and summons, allies and FTB party members, and every player while server PvP is off.
+	#false = stock. Default: true
+	explosiveGoodbyeAllyFilter = true
+	#Explosive Goodbye counts toward The Unbound Jester's 'spirit damage dealt' unlock only when its spiritual
+	#hit actually lands (not on armor stands, immune or creative targets). false = stock. Default: true
+	explosiveGoodbyeCountLandedOnly = true
+	#Chaos Theater charges its aura cost (5% of max aura per pulse) once. Stock charges it twice per pulse
+	#(-60,000 instead of -30,000 at 600,000 max aura). Default: true
+	chaosTheaterSingleCharge = true
+	#Chaos Theater and Curtain Call skip protected targets (see explosiveGoodbyeAllyFilter). false = stock.
+	#Default: true
+	unboundJesterAllyFilter = true
+
+#Smaller ascension skill fixes.
+[ascension_misc]
+	#Bird attacks, Guilt, lantern debuffs, reflection and Absolute Sentence skip allied/protected targets.
+	birdProtectedTargets = true
+	#Ascension 3.0's shared skill damage helper respects cancelled hits and protected targets.
+	#Prevents its direct-health fallback from bypassing immunity, boss phases, claims or ally protection.
+	respectDamageCancellation = true
+	#Eye of Mind's Analysis (copies a skill from what you look at) refuses #tensura:no_skill_plunder targets
+	#(players and the protected bosses) with a message, like every other copy skill in this pack. It already
+	#skipped #tensura:no_plundering skills. false = stock. Default: true
+	eyeOfMindPlunderTags = true
+	#Magicule Nourishment and Magnetized Vacuum put their cooldown on the skill instead of on the ability
+	#slot index. Stock: the cooldown only held when the skill sat in the first ability slot; from any other
+	#slot it could be pressed again at once, paying again. Default: true
+	modeKeyedCooldowns = true
+	#King of Curses' Malevolent Shrine checks that you have the 30% of max aura it needs BEFORE it takes its
+	#magicule cost. Stock: with too little aura it took the magicules (and your remaining aura) and did
+	#nothing. Default: true
+	shrineAuraPrecheck = true
+	#Trash Gamer's Duplication Glitch refuses the items in duplicationBlockedItems (free, no cooldown, with a
+	#message). Stock: it copied Suppression Stones (permanent EP), Majin Candy (EP + skills), Skill Stones
+	#(a stolen skill) and Sealing Stones (a sealed boss), an unbounded EP pump. Default: true
+	duplicationBlocksEpItems = true
+	#Item ids Duplication Glitch must never copy (on top of the addon's own duplicationBlacklist in
+	#config/tensura/ascension-skills.toml). Default: the four ascension stones and candy.
+	duplicationBlockedItems = ["ascension:suppression_stone", "ascension:majin_candy", "ascension:skill_stone", "ascension:sealing_stone"]
+	#The Ringed Conclave only accepts a soul the player actually has. Stock: a plain right-click offered one
+	#soul without checking the balance, so the Halo boss could be summoned with no souls and the player's
+	#soul points went negative. Default: true
+	conclaveRequiresSouls = true
+
+#blensura. Subspace (Unique): every player gets a private 500 x 500 island in the blensura:subspace dimension.
+#The illusion magics (Hallucination, Phantom Pain, Reality Mirage and 15 more).
+[blensura]
+	#New Subspace islands. The addon sizes its island grid from the world border (the default border gives 119,999
+	#per side): the first portal of every new player OR MOB then allocated a 1.4 GB array on the server thread (a
+	#freeze of more than 1 s, an out-of-memory crash on a small server) and sent it about 30 million blocks out.
+	#With this key > 0 a NEW island is placed on a spiral around 0,0 instead, with room for this value squared
+	#(64 = 4,096 islands within 16,000 blocks of 0,0) and no big allocation. Islands players already have keep
+	#their exact place. 0 = stock (new islands assigned by the addon; islands placed by this key are handed back
+	#to the addon, which moves them). Range 0 ~ 4096. Default: 64
+	# Default: 64
+	# Range: 0 ~ 4096
+	maxIslandGridWidth = 64
+	#Only players get a Subspace island. A mob that uses Subspace (for example one given the skill by an addon)
+	#and has no island yet gets the addon's own 'Subspace is saturated.' refusal and uses up no island slot. The
+	#addon never frees a slot, so every mob that opened a portal used one for good. false = stock (anything that
+	#uses the skill gets an island). Default: true
+	islandsForPlayersOnly = true
+	#When every island is taken, Subspace says so and does nothing. false = stock: it removed Subspace from the
+	#player and then threw NoSuchFieldError before giving the promised replacement Unique. Default: true
+	overflowKeepsSkill = true
+	#Subspace reports 5 modes instead of 4, so its mode 4 "Remove All Visitors" can be selected and pressed.
+	#false = stock (ManasCore refuses mode 4 because the skill says it has only modes 0-3). Default: true
+	removeAllReachable = true
+	#The illusion magics take their magicule when you release, before they look for a target (Reality Mirage:
+	#350,000 MP, even without the two illusion marks it needs). When the cast then fails with the addon's own red
+	#message (no enemy in view / not enough marks), the magicule it just took is given back. false = stock (paid
+	#for nothing). Default: true
+	illusionRefundOnFail = true
+	#Releasing a subordinate (Subordinate Management, /blensura subordinate release) ends your ownership but
+	#keeps the name it was given. Stock: release erased the name, and having a name is the only thing that
+	#stops a second naming, so the same target could be named and released over and over for a growing EP
+	#gain with no cooldown. Default: true
+	releaseKeepsName = true
+
+#traddon Total Reflection. Holding Full Vector Reversal reflects physical hits back at the attacker (50
+#magicule per point of damage).
+[total_reflection]
+	#A hit is reflected at most once: a reflected hit is not reflected again, and a hit that comes from the
+	#holder itself is never reflected. false = stock: two holders (or one holder hitting itself) bounced the same
+	#hit back and forth until the server crashed with StackOverflowError, draining 500 magicule per bounce.
+	#Default: true
+	recursionGuard = true
+
+#tennogamenolife ultimates Far Cry and Tengeki.
+[tennogamenolife]
+	#Far Cry's strike (1,300 magic damage through dodge and every barrier, 84.5 blocks around the impact) skips
+	#protected targets: creative/spectator players, your own pets, subordinates and summons, allies and FTB party
+	#members (and their pets), and every player while server PvP is off. false = stock (only you were spared).
+	#Default: true
+	farCryAllyFilter = true
+	#Tengeki keeps each caster's charge (start time, aim point, charging flag) separately. false = stock: the
+	#skill kept ONE charge for the whole server, so a second caster's press moved the first caster's aim point and
+	#either release cancelled both charges (after both had paid 100,000 magicule). Default: true
+	tengekiPerCasterState = true
+	#Tengeki's blast (3,000 magic damage through dodge and every barrier, radius up to 130) skips protected
+	#targets (see farCryAllyFilter). The wither zone it leaves behind is unchanged. false = stock. Default: true
+	tengekiAllyFilter = true
+
+#mortal_cultivation.
+[mortal_cultivation]
+	#Cultivating the Mystic Dao keeps each meditating player's hover spot and Taoist array separately, and a new
+	#meditation forgets one that ended without its release (e.g. the player died while meditating), so nobody is
+	#teleported back to an old hover spot. false = stock: the skill kept ONE hover spot for the whole server, so a
+	#second player who started meditating was teleported onto the first one every tick (4,096 blocks in the live
+	#test), and a player who died meditating was pulled back to where he died. Default: true
+	mysticDaoPerCasterState = true
+	#When meditation ends by logging out, changing dimension or dying (the skill is dropped without its release),
+	#its release still runs: gravity comes back and the Taoist array is removed. At login a player left weightless
+	#by a meditation (e.g. a server crash) gets gravity back. false = stock (the player stays weightless, even
+	#after relogging; no marker is written into the player's data). Default: true
+	mysticDaoNoGravityCleanup = true
+	#The Ten Thousand Soul Banner (Hundred Ghosts Surge; 10 magic damage per second to every creature within 16
+	#blocks for as long as it stands) spares its owner's pets, subordinates and summons, villagers, wandering
+	#traders and armor stands, and - while the owner is online - the owner's allies and FTB party. It never hit
+	#players. false = stock. Default: true
+	soulBannerFilter = true
+
+#On/off switches for three older tensura_bugfixes fixes that shipped without one (1.1.0-1.3.1).
+#The defaults keep what those versions did; false gives the addon's own behaviour back.
+[legacy_switches]
+	#trnightmare Concentrator: stop multiplying your magicules once they reach your base maximum.
+	#false = stock: an instance marked 'Handled' keeps compounding past the maximum every 5 seconds.
+	concentratorCap = true
+
+#Awakening stays in your own race line (pack 1.5.0).
+#Awakening as a True Demon Lord or True Hero also evolves your race for free, into the race's 'awakened'
+#form. Some races took that form from another line: an Angel became the Harpy line's Spirit Bird, a Chimera
+#Lord fell back to Golden Chimera, a Myrddin to Enforcer, a Jedidiah to Disciple, a Wicked Oni jumped to
+#Spirit Oni, a Fire Ant to the Hardshell Ant's Earth Soul Insect, a Pyre Wyrm to the Glacier Wyrm's
+#Frostcoil Sea Serpent, and so on. The table below sends each of them to the matching form of its OWN line
+#instead, or keeps the race when its line has no higher awakened form.
+[awakening_overrides]
+	#Master switch. false = stock: every race awakens into whatever its code names, even from another line.
+	enabled = true
+	#"<race id>=<race id it awakens into>" or "<race id>=none" (awakening keeps the race; the EP boost,
+	#Nullifications and titles of the awakening still apply). Only the listed races change; every other race
+	#awakens as stock. A target that is not registered (its mod is missing, a typo) is ignored and the race
+	#awakens as stock. A race mapped to itself counts as none.
+	#Defaults: Angel -> Archangel and Archangel -> Seraphim (Ascension's own rule: each of its races awakens
+	#into its next form); Fire Ant -> Flame Soul Insect; Army Wasp and Army Wasp Insectar -> Wind Soul Insect;
+	#Scorch Wolf and Blazing Scorch Wolf -> Molten Spirit Wolf; Lesser and Greater Pyre Wyrm -> Scorchtail
+	#Salamander; Wicked Oni -> Death Oni; Majin Elemental Lord, Chimera Lord, Divine Chimera, Myrddin and
+	#Jedidiah keep their race (they are already at or past their line's awakened form).
+	#trnightmare's fairy clan awakened back into Higher Fairy: each fairy now awakens into the next form its own
+	#race names (Dark Fairy -> Slayer Fairy -> Lost Fairy, Fairy Druid -> Fairy Princess -> Guardian of the Tree,
+	#Fairy Prince -> Sacred Tree Child -> True Fairy King); the three last forms keep their race. Dark Apewolf Oni,
+	#Enroki, Devil Pitch Elf and Saint Vivid Elf fell back to Apewolf Oni / Ignorant Pitch Elf / Enlightened Vivid
+	#Elf and now keep their race (they are past their line's awakened form).
+	overrides = ["ascension:angel=ascension:archangel", "ascension:archangel=ascension:seraphim", "mysticism:fire_ant=mysticism:flame_soul_insect", "mysticism:army_wasp=mysticism:wind_soul_insect", "mysticism:army_wasp_insectar=mysticism:wind_soul_insect", "mysticism:scorch_wolf=mysticism:molten_spirit_wolf", "mysticism:blazing_scorch_wolf=mysticism:molten_spirit_wolf", "mysticism:lesser_pyre_wyrm=mysticism:scorchtail_salamander", "mysticism:greater_pyre_wyrm=mysticism:scorchtail_salamander", "mysticism:majin_lord=none", "tensura:wicked_oni=tensura:death_oni", "trnightmare:chimera_lord=none", "trnightmare:divine_chimera=none", "trnightmare:myrddin=none", "trnightmare:jedidiah=none", "trnightmare:dark_fairy=trnightmare:slayer_fairy", "trnightmare:slayer_fairy=trnightmare:lost_fairy", "trnightmare:lost_fairy=none", "trnightmare:fairy_druid=trnightmare:fairy_princess", "trnightmare:fairy_princess=trnightmare:guardian_of_the_tree", "trnightmare:guardian_of_the_tree=none", "trnightmare:fairy_prince=trnightmare:sacred_tree_child", "trnightmare:sacred_tree_child=trnightmare:true_fairy_king", "trnightmare:true_fairy_king=none", "trnightmare:dark_apewolf_oni=none", "trnightmare:enroki=none", "trnightmare:devil_pitch_elf=none", "trnightmare:saint_vivid_elf=none"]
+
+#Skill books (tensura_skill_books) and Soul Energy (pack 1.5.0).
+#A random skill book tries Uniques one after another until one can be learned. Stock, every Unique you cannot
+#afford printed its own red "You did not have enough Soul Energy" line (up to about 120 lines for one book),
+#and a book that found none ended with "This study book points to an invalid skill", which is not the reason.
+[skill_books]
+	#Replace those lines with ONE summary: how many Uniques were skipped for want of Soul Energy, what the
+	#cheapest of them needs and what you have; the book is kept when none was affordable. What is learned and
+	#what it costs do not change. false = stock (one line per skipped Unique, then the invalid-skill message).
+	soulEnergySummary = true
+
+#tensuramoreoverlord (undead and dragon races) - pack 1.5.0.
+[tensuramoreoverlord]
+	#Make the race stats of config/tensuramoreoverlord-races.toml ([races.<race>.attributes]) and
+	#config/tensuramoreoverlord-dragon-races.toml ([dragon_races.<race>]) apply to players: max health, spiritual
+	#health, attack, attack speed, knockback resistance, movement and swim speed, size. The mod builds these
+	#stats before its config files are read, so players always got its built-in defaults (an Undead had 56 max
+	#health instead of the configured 42, a Death Knight +430 instead of +260, a Dragon +120 instead of +40).
+	#Taking the race, respawning or logging in applies the configured values. Energy ranges and evolution EP
+	#already read the files. false = stock (built-in defaults).
+	applyRaceConfig = true
+	#Undead Body's own heal: while it is switched on, an Undead, Zombie, Skeleton, Ghoul or Wight below 25% health
+	#heals 7 HP every 5 seconds (every skill tick). Its code waited for a tick number that the skill tick almost
+	#never lands on, so the heal did not happen. false = stock (no heal).
+	undeadBodyLowHealthHeal = true
+
+#mysticism's Restricted (the Restricted Human line's race skill; pack 1.5.1).
+#Restricted refuses every new skill except: Battlewill arts, Resistances and Nullifications, the few skills in the
+#tag #tensura:restricted_learnable (Eye of Truth, Unpredictability, Divine Ki Release, Tenacity, Flame Domination),
+#your own race's skills, skills given as a gift (the Unique you are born with, operator grants) and creative mode.
+[restricted]
+	#Apply that rule BEFORE any other mod reacts to the learn attempt. Stock, Tensura takes the Magicule price and
+	#mysticism the Soul Energy price of a skill first, and only then does Restricted refuse it, so a Restricted Human
+	#paid Soul Energy for skills it never got (Magic Beads at every EP milestone). The rule is also checked here
+	#on its own, so it no longer depends on the order in which the mods registered their listeners.
+	#false = the 1.5.0 path (mysticism's own listener only).
+	gateFirst = true
+	#Skills the game hands out on its own are refused silently for a Restricted holder: the EP-threshold skills (on
+	#a kill, and every 30 s through the Ultimate sweep) and trnightmare's soul skills (from 30,000 EP, offered again
+	#every second). Stock, every refusal printed a red chat line and a fail sound: about 16 lines at every kill and
+	#every 30 s, plus 2 lines every second, for skills a Restricted Human can never get.
+	#A skill you try to learn yourself (a book, a manual) still says why it was refused. Needs gateFirst.
+	#false = one red line per refused skill, as before.
+	quietAutomaticGrants = true
+	#trnightmare's soul (from 30,000 EP) grants your soul type's Manipulation and Magic Transform and prints
+	#"You've learned: X" without checking that the skill was learned. A Restricted Human was told it had learned
+	#Spatial Manipulation and Magic Space Transform although Restricted refused both. The line now appears only for
+	#a skill you actually hold. Affects every refused soul grant, not only Restricted. false = stock (always printed).
+	honestSoulMessages = true
+
+#Automatic skill grants, including Nightmare's once-per-second EP check.
+#Skip unaffordable automatic requests before unlock listeners run; manual attempts keep failure feedback.
+[auto_grants]
+	#All automatic EP checks silently skip skills you cannot pay for yet and retry on later checks.
+	#Creative, intrinsic, temporary, learning and explicitly free grants retain their normal rules.
+	#Legacy key name retained. false = native failure feedback on automatic requests.
+	sweepSkipsUnaffordable = true
+
+#ManasCore's config sync (pack 1.6.0). When a player joins a world or a server, ManasCore sends the server's copy of
+#every config marked for syncing (84 in this pack) to that player's game, each under its short class name.
+[config_sync]
+	#Two synced configs share one short name, MysticFoxConfig (SlimeThroneExtras and TR: Nightmare). Stock, only one of
+	#the two was sent - which one changed from boot to boot - and it was loaded into BOTH: in about half of all
+	#sessions SlimeThroneExtras' Soul Beast needed 900,000 EP instead of 100,000 (Ninetail 420,000 instead of 400,000),
+	#for real in singleplayer, and a later config save could write the other mod's numbers into the file for good.
+	#Now such configs are sent under their full class name, each to its own config, and a shared short name sent by a
+	#server without this fix is ignored (the player keeps their own files for both). Every other config syncs exactly
+	#as before. The log names the shared names once. false = ManasCore's stock sync.
+	qualifyAmbiguousKeys = true
+	#A synced config longer than this many characters is sent without its comments. The values are the same (checked
+	#before sending); only the values are used on the receiving side. One config over 32,767 characters disconnects
+	#every joining player from a dedicated server, and EliteTensura's ability config is about 30,650 characters, most
+	#of them comments. 0 = always send the comments.
+	# Default: 24000
+	# Range: 0 ~ 32767
+	compactAboveChars = 24000
+	#A config that is still over 32,767 characters is left out of the sync with one ERROR line naming it (players
+	#keep their own copy of that one config) instead of disconnecting everyone who joins. false = stock.
+	dropOversized = true
+
+#Addon costs that were never checked and one-time rewards that could be repeated. Off = stock.
+[exploit_guards]
+	#TR Addon Necromancer: summoning needs the soul points it actually takes (summonCost x 1,000 per minion),
+	#and a minion's death gives back at most what its summon took. Stock: the check was 100 times too low, so
+	#the balance went negative, and with summonedDeathSoulReturn = 25.0 each dead minion returned 25 times its
+	#cost, about 1,200 souls of profit per summon. Default: true
+	necromancerSoulCost = true
+	#Mysticism Scholar (Library of Babel): lowering a book's enchantment level refunds experience only for
+	#levels above the enchantment's normal maximum, which can only have been bought in the library. Stock:
+	#every removed level was refunded, so a looted or traded Sharpness V book gave 70 levels for nothing.
+	#Default: true
+	scholarRefundPaidLevels = true
+	#Ascension awakening altar: a player can only have one awakening ritual running. Stock: the cooldown was
+	#written when a ritual finished, so starting rituals on several altars within 25 seconds granted the 25%
+	#max EP bonus (and the witnesses' share) once per altar and skipped the 120 minute cooldown. Default: true
+	awakeningOneRitual = true
+	#Ascension Magic Scribe only works while Ascension's own enableIronsSpellbooksCompat is on. Stock: Whisper
+	#Djinn got the skill whenever Iron's Spells was installed, and it handed out a free random spell scroll
+	#every 30 seconds (10 mastered) with the compat switched off. Default: true
+	magicScribeNeedsCompat = true
+	#Ascension Hyperbolic Passage and Hell Passage need some magicule to open. Stock: the cost is a fraction of
+	#your current magicule and the check compared the two, so it could never fail and was free at 0.
+	#Default: true
+	passageNeedsMagicule = true
+	#Tensura's warp and portal dimension blacklist (default: tensura:labyrinth, tensura:boss_area) is compared
+	#with the target dimension's id. Stock: it was compared with the text "minecraft:dimension", so it never
+	#matched and spatial skills could warp into the labyrinth and boss arenas. Default: true
+	warpDimensionBlacklist = true
+	#blensura Magic Pouch: the pouch cannot be swapped out of your hand with a number key or F while it is
+	#open, and closing it always saves to the pouch that was opened. Stock: moving the pouch while open
+	#skipped the save, so it kept its old contents as well as everything you had taken out. Default: true
+	magicPouchSave = true
+	#trnightmare Stealer: a successful plunder starts the configured plunderCooldownTicks cooldown. Stock:
+	#the cooldown call had its two arguments swapped and did nothing, so skills could be stripped from a
+	#target with no delay. Default: true
+	stealerPlunderCooldown = true
+	#trnightmare's leftover create_skill packet (learn any skill by id, no checks) only works for operators.
+	#Nothing in the addon sends it; a modified client could. Default: true
+	trnCreateSkillPacketOperatorsOnly = true
+
+#More Skills and Mysticism skill exploits found in the pack audit. Off = stock.
+[audit_skill_addons]
+	#More Skills Mitama Faith: when the god bestows EP, Max MP, Max Aura, souls or a skill on a player
+	#supporter, the god loses the Worship that offering is worth (same formula as a donation), never below 0.
+	#Stock: donations added Worship but gifts never took any away, so a god and one supporter passing the same
+	#1M EP back and forth raised Worship without limit (more damage, and 5M Worship buys any Unique).
+	#Default: true
+	mitamaGiftCostsWorship = true
+	#More Skills Mitama Faith creation refuses skills in #tensura:no_plundering and the addon's own exclusive
+	#authorities (Feldway rewards). Stock: any Common to Unique skill in the registry could be bought with
+	#Worship, including protected skills and the one-owner authorities. Ultimates were already refused.
+	#Default: true
+	mitamaCreateSkillFilter = true
+	#More Skills /blackblood cancelroot only cancels a root whose Blood Altar you own, unless you are an
+	#operator (permission level 2). Stock: anyone could cancel any player's Black Blood root or pending root
+	#launch in the dimension. Default: true
+	blackBloodCancelRootOwnerOnly = true
+	#Mysticism Butcher (butchering menu): the server checks the request. You need a charge, the target must be
+	#the last creature you hit, alive and within butcherTargetRange, and 1 to 3 body parts must be chosen.
+	#Stock: only the cooldown was checked, so a modified client could butcher any loaded creature anywhere
+	#(max health damage and the heal) with no charges, and the charge count went negative. Default: true
+	butcheringTargetCheck = true
+	#Mysticism Butcher (rupture menu): each target must be alive, within butcherTargetRange and carry at least
+	#ruptureMarkRequirement of your marks; other ids are skipped, and a request with no valid target does
+	#nothing. Stock: any loaded creature id was ruptured. Default: true
+	ruptureTargetCheck = true
+	#Blocks between you and a butchering or rupture target (Butcher has no range of its own). 0 = no range
+	#check. Default: 16.0
+	# Default: 16.0
+	# Range: 0.0 ~ 256.0
+	butcherTargetRange = 16.0
+	#Mysticism Butcher: Rupturing applied from the rupture menu lasts ruptureDurationTicks. Stock: it was
+	#applied with duration -1, which never ends. Default: true
+	ruptureFiniteDuration = true
+	#Ticks Rupturing lasts when applied from the rupture menu (20 ticks = 1 second). Default: 200
+	# Default: 200
+	# Range: 1 ~ 72000
+	ruptureDurationTicks = 200
+	#More Skills /raphael only answers players who hold the skill tensuramoreskills:raphael, the addon's own
+	#unused check. That skill is not registered in this version, so the command is refused for everyone.
+	#Stock: anyone could send questions to an external AI service through the addon's built-in key.
+	#Default: true
+	raphaelNeedsSkill = true
+
+#trnightmare and TR Addon rewards that cost nothing and limits that never applied. Off = stock.
+[audit_trnightmare]
+	#trnightmare Robotnic (Data mode): consuming a skill only raises your max magicule when it was a permanent,
+	#paid-for skill you still had. Stock: half the skill's acquiring cost was added to max magicule for any listed
+	#skill, including temporary copies, skills made by a creator skill (Designer, Akashic Records, Astral Light)
+	#and skills you no longer had, so free skills turned into permanent magicule. Default: true
+	robotnicNoFreeMagicule = true
+	#/trnightmare setSelfName only grants the self-naming ultimate slot to a player who has really self-named
+	#(1,000 human kills in one life or 25 raids). Stock: the command granted the slot to anyone, even when the
+	#name could not be applied. Default: true
+	selfNameSlotNeedsSelfNaming = true
+	#The self-naming ultimate slot can only be granted once per character. Stock: the 'already granted' flag was
+	#lost on death while the slots were kept, so dying and running /trnightmare setSelfName again added another
+	#slot every time. A character reset still allows it again, as in stock. Default: true
+	selfNameSlotOncePerCharacter = true
+	#trnightmare Changing Star gains a mastery point each time Aura of Inspiration pays its magicule cost. Stock:
+	#nothing in the skill ever added mastery, so it could never be mastered. Default: true
+	changingStarMastery = true
+	#trnightmare Changing Star: toggling the skill off (or losing it) removes the Incandescent Augment attack
+	#damage, speed and knockback bonus in every mode. Stock: it was only removed when toggled off in the
+	#Incandescent mode, so switching mode first kept the permanent bonus for free. Default: true
+	changingStarToggleOffClearsAugment = true
+	#trnightmare Stealer gains a mastery point for each successful plunder. Stock: nothing in the skill ever
+	#added mastery, so it could never be mastered (and its mastered on-kill theft never unlocked). Default: true
+	stealerMastery = true
+	#trnightmare's element_skills_request packet (pick any element: that resistance is set to learned and its
+	#manipulation skill is granted, no checks) only works for operators. Nothing in the addon or the pack sends
+	#it; a modified client could, as often as it liked. Default: true
+	elementSkillsPacketOperatorsOnly = true
+	#trnightmare Pazuzu Skill Crystallize refuses temporary skills, skills made by a creator skill, and skills you
+	#no longer have. Stock: any listed skill became a crystal that teaches it permanently with no magicule cost,
+	#so a borrowed or created skill could be made permanent (or handed to someone else) for free. Default: true
+	pazuzuNoTemporaryCrystals = true
+	#TR Addon Necromancer: a summon puts both summon modes on cooldown (necromancerCooldownSeconds). Stock: the
+	#cooldown call stored the current value (0) again, so minions could be summoned with no delay. Default: true
+	necromancerCooldown = true
+	#Seconds both Necromancer summon modes stay on cooldown after a summon. Range 1-3600. Default: 30
+	# Default: 30
+	# Range: 1 ~ 3600
+	necromancerCooldownSeconds = 30
+	#TR Addon Necromancer: the addon's maxMinions limit counts your own Barghests (the minions it summons),
+	#including the ones a summon is about to add. Stock: it counted vanilla Skeletons within 50 blocks, which the
+	#skill never summons, so the limit never applied. Default: true
+	necromancerMinionCap = true
+
+#blensura, Mortal Cultivation, Tensura Enigmatic, Better Subs and No Game No Life exploits found in the
+#pack audit. Off = stock.
+[audit_misc_addons]
+	#blensura Magic Overclock: a magic's damage multiplier (and the Overclock mastery it gives) only applies
+	#to hits that magic itself dealt. Stock: every overclocked magic you know multiplied every hit you made,
+	#melee included, so overclocking several unused magics stacked x3 to x10 multipliers on everything.
+	#Default: true
+	overclockOwnMagicOnly = true
+	#Mortal Cultivation Hundred Ghosts Surge (Soul Collection Mode): collecting the banner's souls needs a
+	#Demon Lord Seed (like Tensura's own soul gain), pays soulBannerPointsPerSoul per stored soul, and clones
+	#and non-living mobs (#tensura:soul_drop_excluded) no longer fill the banner. A non-seed keeps the banner
+	#and its souls. Stock: anyone got 1,000 soul points (one full Tensura soul) per mob killed near the banner.
+	#Default: true
+	soulBannerSoulRules = true
+	#Soul points paid per soul stored in the Ten Thousand Soul Banner when soulBannerSoulRules is on.
+	#Tensura counts 1,000 soul points as one soul. Stock: 1000. Default: 100
+	# Default: 100
+	# Range: 0 ~ 1000
+	soulBannerPointsPerSoul = 100
+	#Mortal Cultivation Ten Thousand Soul Banner: only its owner (or an operator) can collect its souls or
+	#pick it up with shift + empty hand. Stock: any player could empty or take anyone's banner. Default: true
+	soulBannerOwnerOnly = true
+	#Tensura Enigmatic Ring of the Elves: the ring remembers each armour piece's own Protection level and puts
+	#it back when the piece is no longer worn with the ring (ring taken off, or the armour taken off or moved).
+	#Armour worn with the ring gets the ring's Protection every second. Stock: only a marker was removed and
+	#Protection IV stayed on the armour for good, so swapping armour farmed Protection IV. Armour stamped
+	#before this fix has no record and is left as it is. Default: true
+	elvenRingRestoresProtection = true
+	#Better Subs Provide (give a skill to a subordinate): if the subordinate cannot learn the skill (already
+	#knows it, or lacks the magicule it costs), the owner's magicule is given back. Stock: the owner paid
+	#first and kept paying for failed grants. Default: true
+	betterSubsRefundFailedGrant = true
+	#No Game No Life Reisen (wave explosion): the flying blocks skip blocks with a block entity (spawners,
+	#chests, shulker boxes - stock deleted their contents), budding amethyst and anything in
+	##minecraft:dragon_immune or #minecraft:wither_immune. Stock: every block softer than hardness 50 was
+	#removed and dropped as its item, including spawners and budding amethyst. Default: true
+	reisenNoUnobtainableDrops = true
+	#No Game No Life Reisen (wave explosion): each flying block is first offered as a normal block break by
+	#the caster, so claim and protection mods can refuse it. Stock: claims were ignored. Default: true
+	reisenRespectsClaims = true
+
+#Client requests that were trusted without the menu's own checks, and a repeatable reward. Off = stock.
+[audit_base]
+	#Elite Tensura Beelzebuth "Food Chain: Provide": the server repeats the menu's checks before teaching
+	#the subordinate. You must own Beelzebuth, the skill must be one the menu offers (mastered, not Ultimate,
+	#not Resistance, not temporary, not plunder-proof) and the subordinate must still be within provideRange
+	#(plus 3 blocks). Stock: the server only checked that the target was your subordinate, so a modified
+	#client could hand out any skill you own, from any distance, without Beelzebuth. Default: true
+	eliteProvideSkillChecks = true
+	#Elite Tensura Hephaestus Engrave: the engraving choice only works once per picker that Hephaestus opened
+	#(after its magicule cost and cooldown), within 5 minutes, and only while you have Hephaestus. Stock: the
+	#choice packet was accepted at any time, so a modified client could engrave without the skill, the cost
+	#or the cooldown. Default: true
+	eliteEngravingNeedsPicker = true
+	#Tensura ability slots: a skill can only be put in a slot in a mode you could reach by cycling its modes
+	#(for example Healer's Plague mode needs mastery), or a learned sub-ability mode, or the mode already in
+	#that slot. Stock: the server used whatever mode the client sent, so mastery-locked modes could be slotted
+	#and used early. Default: true
+	abilityModeReachable = true
+	#Tensura's ability-menu toggle only turns a skill ON when it can be toggled and you can use it right now
+	#(not sealed, not asleep, not in an area that blocks it, not still being learned), like ManasCore's own
+	#toggle key. Turning a skill OFF always works. Stock: the menu path skipped both checks. Default: true
+	abilityToggleChecks = true
+	#Ascension birds (Punishing, Judgement, Big Bird): the Bird Feather for mastering a bird is given once per
+	#player per bird, remembered on the player. Stock: it was remembered on the skill, so losing the bird
+	#(reset with a skill lock, a feather, Beelzebuth) and mastering it again gave another feather. Default: true
+	birdFeatherOncePerPlayer = true

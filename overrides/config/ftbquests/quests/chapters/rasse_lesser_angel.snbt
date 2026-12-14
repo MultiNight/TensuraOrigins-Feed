@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_lesser_angel"
+	group: ""
+	hide_quest_until_deps_complete: true
+	id: "3AC640D054114023"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "06F234E53C86B0D2"
+			invisible: true
+			tasks: [{
+				id: "283519FE92685B44"
+				race: "mysticism:lesser_angel"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "699C47794D71C947"
+			rewards: [{
+				id: "620A20D5E5DE4631"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "237AA43156506B72"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
+			id: "3B4547487E32940E"
+			tasks: [{
+				id: "0A9096A1984B2E41"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

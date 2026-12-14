@@ -1,0 +1,54 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "handel"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "264B87B19E9A076F"
+	images: [ ]
+	order_index: 26
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:emerald_block"
+			}
+			id: "36B2F070F07E70DE"
+			rewards: [{
+				id: "51663CB5D01BD680"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0EBF8807CE04AFF6"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:chest_minecart"
+			}
+			id: "232688DB6034E8BE"
+			tasks: [{
+				id: "27F221EB85931590"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecolonies:blockhutwarehouse"
+			}
+			id: "02183C91CC257EAA"
+			tasks: [{
+				id: "72C90B70534E23F8"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

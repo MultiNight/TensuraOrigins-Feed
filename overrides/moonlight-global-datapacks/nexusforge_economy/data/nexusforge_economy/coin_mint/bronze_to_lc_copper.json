@@ -1,0 +1,10 @@
+{
+  "type": "lightmanscurrency:coin_mint",
+  "ingredient": {
+    "item": "tensura:bronze_coin"
+  },
+  "result": {
+    "count": 1,
+    "id": "lightmanscurrency:coin_copper"
+  }
+}

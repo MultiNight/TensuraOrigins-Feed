@@ -1,0 +1,19 @@
+{
+  "known": [
+    "mysticism:constant",
+    "mysticism:light_manipulation",
+    "mysticism:reducer",
+    "mysticism:scholar",
+    "tensura:coercion",
+    "tensura:danger_sense",
+    "tensura:farsight",
+    "tensura:flame_manipulation",
+    "tensura:possession",
+    "tensura:strength",
+    "tensura:telepathy"
+  ],
+  "viewed": [
+    "tensura:danger_sense",
+    "tensura:flame_manipulation"
+  ]
+}

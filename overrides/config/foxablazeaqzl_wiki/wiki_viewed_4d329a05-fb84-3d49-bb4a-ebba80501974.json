@@ -1,0 +1,26 @@
+{
+  "known": [
+    "mysticism:hidden_ruler",
+    "mysticism:victorious_harbinger",
+    "tensura:all_seeing_eye",
+    "tensura:coercion",
+    "tensura:danger_sense",
+    "tensura:farsight",
+    "tensura:flame_manipulation",
+    "tensura:gravity_flight",
+    "tensura:self_regeneration",
+    "tensura:severer",
+    "tensura:strength",
+    "tensura:telepathy",
+    "tensura:thought_acceleration",
+    "tensura:water_current_control",
+    "trnightmare:demonic_power",
+    "trnightmare:lock",
+    "trnightmare:magic_regeneration",
+    "trnightmare:void_resistance"
+  ],
+  "viewed": [
+    "tensura:danger_sense",
+    "tensura:flame_manipulation"
+  ]
+}

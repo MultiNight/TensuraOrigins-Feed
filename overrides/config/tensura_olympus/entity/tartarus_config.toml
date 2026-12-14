@@ -1,0 +1,113 @@
+[Tartarus]
+	#Share of max health the Phlegethon takes every half second.
+	phlegethonHealthShare = 0.03
+	#An Altar of Tartarus built outside Tartarus needs a Nether Star to light.
+	altarNeedsNetherStar = true
+
+[Keres]
+	#Spawn weight inside Tartarus. 0 = never spawns naturally.
+	spawnWeight = 40
+	#Smallest group it spawns in.
+	minGroup = 2
+	#Biggest group it spawns in.
+	maxGroup = 4
+	#Multiplier on its max health.
+	healthMultiplier = 1.0
+	#Multiplier on its attack dmg.
+	damageMultiplier = 1.0
+
+[StygianFlayer]
+	#Spawn weight inside Tartarus. 0 = never spawns naturally.
+	spawnWeight = 14
+	#Smallest group it spawns in.
+	minGroup = 1
+	#Biggest group it spawns in.
+	maxGroup = 2
+	#Multiplier on its max health.
+	healthMultiplier = 1.0
+	#Multiplier on its attack dmg.
+	damageMultiplier = 1.0
+
+[Hekatonthrall]
+	#Spawn weight inside Tartarus. 0 = never spawns naturally.
+	spawnWeight = 22
+	#Smallest group it spawns in.
+	minGroup = 1
+	#Biggest group it spawns in.
+	maxGroup = 2
+	#Multiplier on its max health.
+	healthMultiplier = 1.0
+	#Multiplier on its attack dmg.
+	damageMultiplier = 1.0
+
+[Kampe]
+	#Spawn weight inside Tartarus. 0 = never spawns naturally.
+	spawnWeight = 8
+	#Smallest group it spawns in.
+	minGroup = 1
+	#Biggest group it spawns in.
+	maxGroup = 1
+	#Multiplier on its max health.
+	healthMultiplier = 1.0
+	#Multiplier on its attack dmg.
+	damageMultiplier = 1.0
+
+[Tityos]
+	#Spawn weight inside Tartarus. 0 = never spawns naturally.
+	spawnWeight = 1
+	#Smallest group it spawns in.
+	minGroup = 1
+	#Biggest group it spawns in.
+	maxGroup = 1
+	#Multiplier on its max health.
+	healthMultiplier = 1.0
+	#Multiplier on its attack dmg.
+	damageMultiplier = 1.0
+
+[Glinz]
+	#Spawn weight inside Tartarus. 0 = never spawns naturally.
+	spawnWeight = 0
+	#Smallest group it spawns in.
+	minGroup = 1
+	#Biggest group it spawns in.
+	maxGroup = 1
+	#Multiplier on its max health.
+	healthMultiplier = 1.0
+	#Multiplier on its attack dmg.
+	damageMultiplier = 1.0
+
+[Dreadbloo]
+	#Spawn weight inside Tartarus. 0 = never spawns naturally.
+	spawnWeight = 16
+	#Smallest group it spawns in.
+	minGroup = 1
+	#Biggest group it spawns in.
+	maxGroup = 3
+	#Multiplier on its max health.
+	healthMultiplier = 1.0
+	#Multiplier on its attack dmg.
+	damageMultiplier = 1.0
+
+[ShroudedOne]
+	#Spawn weight inside Tartarus. 0 = never spawns naturally.
+	spawnWeight = 0
+	#Smallest group it spawns in.
+	minGroup = 1
+	#Biggest group it spawns in.
+	maxGroup = 1
+	#Multiplier on its max health.
+	healthMultiplier = 1.0
+	#Multiplier on its attack dmg.
+	damageMultiplier = 1.0
+
+[Thanatos]
+	#Spawn weight inside Tartarus. 0 = never spawns naturally.
+	spawnWeight = 0
+	#Smallest group it spawns in.
+	minGroup = 1
+	#Biggest group it spawns in.
+	maxGroup = 1
+	#Multiplier on its max health.
+	healthMultiplier = 1.0
+	#Multiplier on its attack dmg.
+	damageMultiplier = 1.0

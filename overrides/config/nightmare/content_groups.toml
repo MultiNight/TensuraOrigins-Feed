@@ -1,0 +1,42 @@
+#Nightmare's own non-canon unique and ultimate skills that aren't from another series, plus the Wood spells. Canon Tensura skills stay on either way.
+FanonSkills = false
+#Nightmare's own non-canon races (chimeras, dragons, scholars, axolotls, salamanders, doppelgangers, Next Generation) and their racial skills.
+FanonRaces = false
+#Fairy Tail: Dragon, God and Devil Slayer magic, Arcane slayers, Maker, Requip, Take Over, Fairy spells, Acnologia, Dragon Lords, slayer tomes and lacrimas.
+FairyTailContent = false
+#The Seven Deadly Sins: clan races, Commandments, Infinity, Balin, Sacred Treasures, Graces, Merlin, Ark, Demon arts and the 7DS bosses.
+SevenDeadlySinsContent = false
+#One Piece: Devil Fruits and their powers.
+OnePieceContent = false
+#Overlord: Great Tomb spells, weapons and outfits.
+OverlordContent = false
+#Fate: Trace, Draco, Gilgamesh, Babylon, Noble Phantasms, Pendragon and Artoria gear.
+FateContent = false
+#Honkai: Star Rail: Concerto, the Deliverer line, Coreflames, weapons and outfits.
+StarRailContent = false
+#Undertale: Karma line, Chromas line, Asriel, the soul traits and related gear.
+UndertaleContent = false
+#Jujutsu Kaisen: Boundless, Projection Sorcery, the Blood Manipulation spells and related outfits.
+JujutsuKaisenContent = false
+#A Certain Magical Index / Railgun: Electromaster, Accelerator, Meltdowner and their Level 5 forms.
+ToaruContent = false
+#Re:Zero: Witch Factors, Gift, Sword Saint line and Reinhard's gear.
+ReZeroContent = false
+#Frieren: Frieren's spells, staffs and outfits.
+FrierenContent = false
+#Naruto: the Otsutsuki race and related outfits.
+NarutoContent = false
+#Fire Force: Sun Wheel and Shinmon Benimaru's outfit.
+FireForceContent = false
+#Black Clover: Yami's Dark Magic and Julius's Time Magic spells.
+BlackCloverContent = false
+#Soul Eater: the Meister, Weapon and Soul Witch races.
+SoulEaterContent = false
+#Everything from other series: RWBY, Hellsing, Genshin, Hololive, KonoSuba, JoJo, Mushoku Tensei, Elden Ring and Dark Souls spells, and the smaller crossover outfits and skills.
+OtherCrossoverContent = false
+#Take disabled skills away from players when they log in. When off, disabled skills stay learned but can't be used or ticked.
+removeDisabledSkills = true
+#Extra skill, item, entity or race ids to disable no matter which groups are on. Format: modid:id
+extraDisabled = ["tensura_olympus:aegis_medallion", "tensura_olympus:amulet_of_zeus", "tensura_olympus:apple_of_the_hesperides", "tensura_olympus:artemis_bow", "tensura_olympus:ash_grass", "tensura_olympus:ashen_log", "tensura_olympus:asphodel_bulb", "tensura_olympus:blade_of_tartarus", "tensura_olympus:bloodvein_obsidian", "tensura_olympus:bottled_tempest", "tensura_olympus:carved_mourning_bricks", "tensura_olympus:chiseled_tartarus_bricks", "tensura_olympus:circlet_of_warding", "tensura_olympus:cracked_mourning_bricks", "tensura_olympus:crescents_of_selene", "tensura_olympus:dreadbloo_spawn_egg", "tensura_olympus:fang_of_nyx", "tensura_olympus:fists_of_atlas", "tensura_olympus:frostheart_ring", "tensura_olympus:glinz_spawn_egg", "tensura_olympus:harpe_of_kronos", "tensura_olympus:head_of_medusa", "tensura_olympus:hekatonthrall_knuckle", "tensura_olympus:hekatonthrall_spawn_egg", "tensura_olympus:helm_of_perseus", "tensura_olympus:horn_of_amalthea", "tensura_olympus:kampe_spawn_egg", "tensura_olympus:kampe_venom_gland", "tensura_olympus:keres_spawn_egg", "tensura_olympus:keres_veil", "tensura_olympus:lament_sand", "tensura_olympus:lance_of_bellerophon", "tensura_olympus:last_breath_altar", "tensura_olympus:last_breath_obol", "tensura_olympus:laurel_of_victory", "tensura_olympus:lyre_of_orpheus", "tensura_olympus:mirror_of_perseus", "tensura_olympus:mourning_brick_slab", "tensura_olympus:mourning_brick_stairs", "tensura_olympus:mourning_bricks", "tensura_olympus:mourning_pillar", "tensura_olympus:mourning_stone", "tensura_olympus:nemean_claw", "tensura_olympus:nightshade_vial", "tensura_olympus:owl_of_athena", "tensura_olympus:phlegethon_bucket", "tensura_olympus:seed_of_renewal", "tensura_olympus:shrouded_one_spawn_egg", "tensura_olympus:staff_of_helios", "tensura_olympus:stygian_flayer_spawn_egg", "tensura_olympus:stygian_flayer_talon", "tensura_olympus:tartarus_altar", "tensura_olympus:tartarus_brick_slab", "tensura_olympus:tartarus_brick_stairs", "tensura_olympus:tartarus_bricks", "tensura_olympus:tartarus_lantern", "tensura_olympus:tartarus_magma", "tensura_olympus:tartarus_pillar", "tensura_olympus:tartarus_stone", "tensura_olympus:thanatos_spawn_egg", "tensura_olympus:thorn_shrub", "tensura_olympus:titans_grip", "tensura_olympus:tityos_eye", "tensura_olympus:tityos_spawn_egg", "tensura_olympus:voidglass_bracer", "tensura_olympus:watcher_lily", "tensura_olympus:weeping_asphodel", "tensura_olympus:wheel_of_tyche", "tensura_olympus:zephyr_plume", "elitetensura:plushie_chewie", "elitetensura:plushie_dark_father", "elitetensura:plushie_yoga", "elitetensura:plushie_emperor", "elitetensura:plushie_storm_soldier", "tensuraallthebosses:music_disc_flowery", "tensuraallthebosses:music_disc_noelle", "tensuraallthebosses:music_disc_setsuna", "tensuraallthebosses:oppressor_spawn_egg", "tensuraallthebosses:flowery_spawn_egg", "tensuraallthebosses:noelle_spawn_egg", "tensuraallthebosses:setsuna_spawn_egg", "greatsage:venuzdonoa", "trnightmare:fire_dragon_slayer", "trnightmare:iron_dragon_slayer", "trnightmare:gravity_dragon_slayer", "trnightmare:lightning_dragon_slayer", "trnightmare:poison_dragon_slayer", "trnightmare:shadow_dragon_slayer", "trnightmare:sky_dragon_slayer", "trnightmare:white_dragon_slayer", "trnightmare:wood_dragon_slayer", "trnightmare:arcane_dragon_slayer", "trnightmare:dark_god_slayer", "trnightmare:fire_god_slayer", "trnightmare:gravity_god_slayer", "trnightmare:light_god_slayer", "trnightmare:lightning_god_slayer", "trnightmare:nuclear_god_slayer", "trnightmare:sky_god_slayer", "elitetensura:kaioken", "elitetensura:kamehameha", "tensura:ultra_instinct", "mysticism:jinchuriki"]
+#Ids that stay enabled even when their group is off. Format: modid:id
+alwaysEnabled = ["trnightmare:raphael", "trnightmare:ciel", "trnightmare:demonic_power", "trnightmare:elementalist", "trnightmare:chastiefol", "trnightmare:chastiefol_true_form", "trnightmare:draco", "trnightmare:velgaia_lord_of_earth", "trnightmare:velihility_lord_of_voids"]

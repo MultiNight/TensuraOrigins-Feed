@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "diplomatie"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "43B0C5F10E20C082"
+	images: [ ]
+	order_index: 27
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:paper"
+			}
+			id: "73900DB2F310C06C"
+			rewards: [{
+				id: "36BB660013CE48E9"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "23B2B589C9D27CB1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "0257F44B1D2FB4D4"
+			tasks: [{
+				id: "79E3CC53C7982AC1"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0257F44B1D2FB4D4"]
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "7119AF486772A4DF"
+			tasks: [{
+				id: "68B3609172B9B78D"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

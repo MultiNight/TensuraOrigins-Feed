@@ -1,0 +1,216 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_soul_insect"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "7A8F711D3F5A2E8C"
+	images: [ ]
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3947327693A506F4"
+			invisible: true
+			tasks: [{
+				id: "3778E608F599F479"
+				race: "mysticism:corrosion_soul_insect"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6F4F66D18DBDBD0D"
+			invisible: true
+			tasks: [{
+				id: "48169A2ADC126210"
+				race: "mysticism:earth_soul_insect"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "5D1D2A9B51259FFF"
+			invisible: true
+			tasks: [{
+				id: "4459D97A665F9C2B"
+				race: "mysticism:fantasy_soul_insect"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "552476021BB8D76A"
+			invisible: true
+			tasks: [{
+				id: "5756D72CD0320407"
+				race: "mysticism:flame_soul_insect"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6B35D8BBB6B6FFE8"
+			invisible: true
+			tasks: [{
+				id: "4B5FF1F0573B96AE"
+				race: "mysticism:gravity_soul_insect"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "5A357C68ED5CEEBB"
+			invisible: true
+			tasks: [{
+				id: "7A2869F96AD24F39"
+				race: "mysticism:lightning_soul_insect"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "37D8488C82439C6E"
+			invisible: true
+			tasks: [{
+				id: "02B691D1C6A75926"
+				race: "mysticism:paralysis_soul_insect"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "1B142755F0C73F98"
+			invisible: true
+			tasks: [{
+				id: "0C672A450F2A10F8"
+				race: "mysticism:poison_soul_insect"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "1F402011D5AE73A1"
+			invisible: true
+			tasks: [{
+				id: "73415F12892AA812"
+				race: "mysticism:spatial_soul_insect"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7B745A87F3399376"
+			invisible: true
+			tasks: [{
+				id: "6C70824836A0393C"
+				race: "mysticism:star_soul_insect"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "477D31F0A429109A"
+			invisible: true
+			tasks: [{
+				id: "22F62D994588B12C"
+				race: "mysticism:steel_soul_insect"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "1822B42E33A63976"
+			invisible: true
+			tasks: [{
+				id: "496C5004E8B480B8"
+				race: "mysticism:water_soul_insect"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0AD6CDEE597ED891"
+			invisible: true
+			tasks: [{
+				id: "67C1E862CAF9B122"
+				race: "mysticism:wind_soul_insect"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3947327693A506F4"
+				"6F4F66D18DBDBD0D"
+				"5D1D2A9B51259FFF"
+				"552476021BB8D76A"
+				"6B35D8BBB6B6FFE8"
+				"5A357C68ED5CEEBB"
+				"37D8488C82439C6E"
+				"1B142755F0C73F98"
+				"1F402011D5AE73A1"
+				"7B745A87F3399376"
+				"477D31F0A429109A"
+				"1822B42E33A63976"
+				"0AD6CDEE597ED891"
+			]
+			dependency_requirement: "one_completed"
+			id: "0364D5B720A0C3FC"
+			rewards: [{
+				id: "67B871D1EF99E353"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "5A7D8CA0DA8A84A2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0364D5B720A0C3FC"]
+			id: "6A39D9E4F579639D"
+			tasks: [{
+				id: "36AAD0D9090CD093"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0364D5B720A0C3FC"]
+			id: "0A51783C2752FCC4"
+			tasks: [{
+				id: "51921D4E311C2B7E"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0A51783C2752FCC4"]
+			id: "421160E776E250DB"
+			tasks: [{
+				id: "2FD799FFB1BA099B"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

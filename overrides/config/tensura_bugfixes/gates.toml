@@ -1,0 +1,25 @@
+#BP4-16 - the Domination toggle-off desync. Manipulation and Domination write one shared
+#ELEMENTAL_BOOST modifier id, so switching the Domination off removes the modifier outright and
+#the Manipulation's x1.5 does not come back until you re-toggle it by hand. BP4-14 makes this
+#unreachable for every pair it marks; this covers the four it deliberately does not mark -
+#Spatial, Gravity, and mysticism's Darkness and Light.
+[elemental_boost_repair]
+	#Re-apply the surviving holder's boost when the other half is switched off.
+	enabled = true
+
+#BP4-4 - mysticism Stagnator's Stagnate Aura, the pack's only free area time stop.
+#The stock target sweep filters on 'alive' and 'not allied' and nothing else: no EP gate, no
+#boss check. Inside the radius mobs get setNoAi(true) and players are teleported back to a
+#recorded position every tick, which defeats knockback, falling and blink escapes. mysticism
+#exposes no key that could gate any of that, which is why this is Java.
+#The cooldowns, the radius and the costs are NOT here - they are mysticism's own keys in
+#config/mysticism/ability/skill/unique_config.toml, [Stagnator].
+[stagnator]
+	#Re-class the mysticism:stagnate effect from BENEFICIAL to HARMFUL. It is a hard crowd
+	#control; as BENEFICIAL it renders green and no cleanse strips it.
+	#READ AT MOB-EFFECT REGISTRATION, so a change needs a game restart, not a /reload.
+	harmfulEffectCategory = true
+	#Make Stasis Shot use mysticism's stasisShotCooldownMastered when the holder has mastered the
+	#skill. The key is declared and shipped but never read - StagnatorSkill sets stasisShotCooldown
+	#unconditionally - so mastering Stasis Shot currently does nothing to its fire rate.
+	fixStasisShotMasteredCooldown = true

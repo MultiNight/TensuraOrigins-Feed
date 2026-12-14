@@ -1,0 +1,112 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addons_wissen"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "1FDEE60C1B9AB0EF"
+	images: [ ]
+	order_index: 32
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "2DADBA207B8F2B13"
+			tasks: [{
+				id: "40CB060A92232F9B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2DADBA207B8F2B13"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "77D9FC72AE26D42F"
+			tasks: [{
+				id: "45A6B66142593151"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["77D9FC72AE26D42F"]
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "45DF2F0A636F9752"
+			tasks: [{
+				id: "46EDC9D2B5B100ED"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["45DF2F0A636F9752"]
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "687ED84110507B3E"
+			tasks: [{
+				id: "6072413A0BE4CEDF"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:brewing_stand"
+			}
+			id: "04B5B76D4FE69888"
+			tasks: [{
+				id: "0A2AE34411E080FF"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "3A4B420FA9FA3961"
+			tasks: [{
+				id: "0B73C7CBCB5BCA27"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "5F46375D075DFAC3"
+			tasks: [{
+				id: "6AEB0D338EDA004B"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:painting"
+			}
+			id: "3CD4195AC9801551"
+			tasks: [{
+				id: "755487AA91D7556F"
+				type: "checkmark"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+	]
+}

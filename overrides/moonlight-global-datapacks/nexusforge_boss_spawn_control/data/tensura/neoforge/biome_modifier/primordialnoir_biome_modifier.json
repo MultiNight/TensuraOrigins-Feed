@@ -1,0 +1,10 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [],
+ "spawners": {
+  "type": "trying_to_make_an_addon:primordialnoir",
+  "weight": 1,
+  "minCount": 1,
+  "maxCount": 1
+ }
+}

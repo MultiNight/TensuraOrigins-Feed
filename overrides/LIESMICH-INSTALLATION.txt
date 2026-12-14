@@ -1,0 +1,75 @@
+========================================================================
+NexusForge Tensura Origins SMP - Client-Addon-Paket
+Stand: 2026-11-28 (abends) | Server: alpha.7 + MineColonies-Stack + TradePost
+========================================================================
+
+INSTALLATION (2 Minuten)
+------------------------
+1. Minecraft/Modrinth/CurseForge-Launcher komplett schliessen.
+2. ALLE .jar-Dateien aus diesem Ordner in deinen mods-Ordner kopieren:
+
+     %appdata%\.minecraft\mods\        (oder dein Instanz-mods-Ordner)
+
+   WICHTIG: Diese kommen ZUSAETZLICH zu den vorhandenen Mods.
+
+3. CORE-UPDATE (wichtig!): Die Datei
+     nexusforge-tensura-0.1.0-alpha.7.jar
+   kommt mit in den mods-Ordner. Alte Core-Dateien LOESCHEN:
+     nexusforge-tensura-0.1.0-alpha.3.jar
+     nexusforge-tensura-0.1.0-alpha.4.jar
+     nexusforge-tensura-0.1.0-alpha.5.jar
+   (Nur eine Core-Version darf im mods-Ordner sein.)
+
+4. Client starten, auf den Server joinen - fertig.
+
+WARUM BRAUCHE ICH DAS?
+----------------------
+MineColonies, Structurize, BlockUI, Domum Ornamentum und TownTalk haben
+Client-Komponenten (Bauplan-Vorschau, Kolonie-GUIs, Sprechblasen).
+Ohne diese JARs kannst du nicht joinen bzw. siehst keine Gebaeude-Dialoge.
+alpha.7 NEU: Geschuetzte Charaktererstellung! Neue Spieler erstellen ihren
+Charakter jetzt auf einer schwebenden Plattform im Sternenleeren Raum
+zwischen den Welten - komplette Unverwundbarkeit, kein Verhungern, kein
+Monster. Erst nach der Rassenwahl geht es geschuetzt (60s) in die Welt.
+alpha.5 verwandelte Veldora in der versiegelten Hoehle in seine DRACHENFORM -
+ohne die neue Core-Version siehst du ihn veraltet/falsch.
+
+ENTHALTENE MODS (11)
+--------------------
+  minecolonies        1.1.1420   Siedlungs-Kern
+  structurize         1.0.840    Bauplan-Engine
+  blockui             1.0.209    GUI-Framework
+  multipiston         1.2.58     Bewegliche Strukturen
+  domum-ornamentum    1.0.231    Dekorationsbausteine
+  towntalk            1.2.0      NPC-Sprache/Geschwaetz (52 MB!)
+  mcaminecolonies     1.0.4      MCA-Aussehen fuer Buerger
+  tensura_minecolonies 0.2.4     Tensura-Rassen als Buerger
+  tensuramca_minecolonies 1.0.0  Glue: Rassen+Jobs+Evolution
+  mctradepost         1.07.006   Handelsposten/Maerkte/Karawanen
+  SmoothPlayerAnimations 2.1.0   NEU: fluesssige Spieleranimationen
+                                 (NUR Client - beugt Ellbogen/Knie/Ruecken,
+                                  Laternen-/Cape-Physik, Waffen-/Werkzeug-
+                                  Posen, Essen/Trinken/Schwimmen/Klettern)
+
+NEU: SMOOTHPLAYERANIMATIONS - WAS DU WISSEN MUSST
+-------------------------------------------------
+- Rein kosmetisch: keine Schaubild-Aenderungen an Kampf/Reichweite/Gameplay.
+- Alles ist standardmaessig AN. Falls eine Animation mit Tensura-Faehigkeiten
+  komisch aussieht (Fliegen, Skill-Posen, Transformationen): NICHT die Mod
+  loeschen, sondern in den Mod-Einstellungen die einzelne Animation abschalten
+  (jede Animation ist einzeln schaltbar). Melde solche Glitches bitte mit
+  Screenshot an den Admin - wir konfigurieren dann serverseitig Standardwerte.
+- Die Einstellungen findest du im Mods-Menue -> SmoothPlayerAnimations.
+
+HINWEISE
+--------
+- Die Welt wurde NICHT zurueckgesetzt. Dein Charakter ist unveraendert.
+- Bei Problemen: exakte Fehlermeldung + Zeitpunkt an Admin melden.
+- Rollback ist vorbereitet (Backup vor Installation).
+========================================================================
+
+
+NEU in alpha.7 - NexusForge Character Dashboard:
+Taste N (in den Steuerungsoptionen frei belegbar) oeffnet die Charakteruebersicht:
+EP, Magicules, Aura, spirituelle HP, Potenzial, Skills mit Mastery, Effekte,
+Inkarnation, Spielzeit - alles echte Serverdaten, kein Kosmetik-Wert.

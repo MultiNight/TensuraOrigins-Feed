@@ -1,0 +1,39 @@
+#BP4-26. Base Tensura only checks Ultimate-skill requirements when your MAX_MAGICULE base
+#goes UP - that is, on a kill that pays EP. A player who meets an Ultimate's last condition
+#through mastery instead gets nothing until their next EP-paying kill, with no message.
+#This runs the same registry sweep (AttributeHandler.applyDemonLordSeedAndSkills) on a timer.
+#The sweep is idempotent: it only grants a skill the player does not already hold, and the
+#Demon Lord Seed half is guarded by the seed flag it sets.
+[ultimate_sweep]
+	#Master switch for the timed sweep.
+	enabled = true
+	#Ticks between sweeps, per player. 600 = 30 seconds, which is the design doc's figure.
+	#The sweep walks the whole skill registry, so do not set this low for the sake of it;
+	#trnightmare's equivalent uses 20 ticks and that is wasteful. Range 20 - 24000.
+	# Default: 600
+	# Range: 20 ~ 24000
+	sweepIntervalTicks = 600
+	#Say something when a skill that is a known prerequisite of an Ultimate you are working
+	#towards finishes its mastery, so 'one condition away' is visible instead of silent.
+	#Coverage is limited to the Ultimates whose prerequisites could be read out of their code;
+	#see MERGE.md for the list this cannot cover.
+	announcePrerequisiteMastery = true
+	#Ticks between prerequisite checks, per player. Deliberately shorter than sweepIntervalTicks:
+	#a 'you are one condition away' line that arrives at the same moment as the evolution is of
+	#no use to anyone. 100 = 5 seconds. Range 20 - 24000.
+	# Default: 100
+	# Range: 20 ~ 24000
+	announceIntervalTicks = 100
+
+#BP4-27. Two mods charge for a Unique on the same event and they can disagree: base Tensura
+#deducts the permanent max-magicule price and passes, then mysticism finds your Soul Energy
+#short and refuses the unlock. The skill is not learned and the magicule is gone for good.
+#Before BP4-15 both charges were skipped while a skill was still being learned, so this could
+#not happen; now they both fire on the same acquisition, in that order.
+#This asks mysticism's own question first - same conditions, same live seCostMultiplier, same
+#message - and refuses the unlock before anything is deducted. It never blocks an acquisition
+#mysticism would have allowed, and it takes no payment of its own.
+#Turn it off only to reproduce the stock behaviour; there is no balance reason to.
+[soul_energy_precheck]
+	#Master switch for the pre-check. Needs mysticism; a no-op without it.
+	enabled = true

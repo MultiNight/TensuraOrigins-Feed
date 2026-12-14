@@ -1,0 +1,56 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "evolution_true_hero"
+	group: ""
+	hide_quest_until_deps_complete: true
+	id: "613C037379FD3862"
+	images: [ ]
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4A086BD7EB0F8198"
+			invisible: true
+			tasks: [{
+				id: "35D2D03FBBA3E5DD"
+				skill: "tensura:true_hero_egg"
+				status: "learned"
+				type: "nexusforge_tensura:skill"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			id: "2FF900903FCC5693"
+			rewards: [{
+				id: "3CEBE2FC5659FF38"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "1A621FEAD5B0FED8"
+				skill: "tensura:true_hero_egg"
+				status: "mastered"
+				type: "nexusforge_tensura:skill"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2FF900903FCC5693"]
+			id: "111C28A2009188AD"
+			rewards: [{
+				id: "1AFC567EFC0D319F"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "59744E2EE3D66F9C"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+	]
+}

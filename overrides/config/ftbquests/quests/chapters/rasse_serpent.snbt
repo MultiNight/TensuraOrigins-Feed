@@ -1,0 +1,214 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_serpent"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "19FDD0F9DD776156"
+	images: [ ]
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4E2E0061D26B2E99"
+			invisible: true
+			tasks: [{
+				id: "347810B0025F47F9"
+				race: "mysticism:frostcoil_sea_serpent"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "691EF0939C91CB20"
+			invisible: true
+			tasks: [{
+				id: "29576BA8B47714EA"
+				race: "mysticism:frostwrought_leviathan"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7F17D710EA04BF0A"
+			invisible: true
+			tasks: [{
+				id: "5C9B5DCE331243A4"
+				race: "mysticism:rimeblight_hydra"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6C2B56B767ABB58F"
+			invisible: true
+			tasks: [{
+				id: "3D55882C405C37C8"
+				race: "mysticism:scorchtalon_wyvern"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "270DF1810A1F5B74"
+			invisible: true
+			tasks: [{
+				id: "77B155992A07D5A0"
+				race: "mysticism:sundeity_loong"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7130EAF5D45853B7"
+			invisible: true
+			tasks: [{
+				id: "10B9E860BD0D699C"
+				race: "mysticism:sunfire_lindwurm"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4E2E0061D26B2E99"
+				"691EF0939C91CB20"
+				"7F17D710EA04BF0A"
+				"6C2B56B767ABB58F"
+				"270DF1810A1F5B74"
+				"7130EAF5D45853B7"
+				"0D744BBC30A2DBDA"
+				"35E2F3D9EDEA8332"
+				"13488331A841DFCF"
+				"28CBB4D22E2A81C9"
+				"1F320F73FAEDBB12"
+			]
+			dependency_requirement: "one_completed"
+			id: "1986B2AA1EC5D6A8"
+			rewards: [{
+				id: "6ABB492C40CC7729"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "7E5575F43C059D7C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1986B2AA1EC5D6A8"]
+			id: "2020F6CB8848D18C"
+			tasks: [{
+				id: "0EE9BA017E0B1E21"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1986B2AA1EC5D6A8"]
+			id: "6180A0B2C500D360"
+			tasks: [{
+				id: "3834085BD2F087AC"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6180A0B2C500D360"]
+			id: "6BEF74A4A2C4B12D"
+			tasks: [{
+				id: "623841C3038B95B1"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			id: "1C9A1DFCD6240DF9"
+			invisible: true
+			tasks: [{
+				id: "111CD635BD09EA84"
+				race: "mysticism:attuned_wyrm"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "670C51A18DE948DB"
+			invisible: true
+			tasks: [{
+				id: "7F613F71ADCCFC6C"
+				race: "mysticism:lesser_glacier_wyrm"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6018B2EE8D8715F2"
+			invisible: true
+			tasks: [{
+				id: "56E9BE64B0B0A6C2"
+				race: "mysticism:greater_glacier_wyrm"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "4DABF5A152EF4AA8"
+			invisible: true
+			tasks: [{
+				id: "5897907E62CFF645"
+				race: "mysticism:rimefang_drake"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "27752112DC53B37B"
+			invisible: true
+			tasks: [{
+				id: "35E9915E5778A082"
+				race: "mysticism:lesser_pyre_wyrm"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "223A951B6BD5FCEF"
+			invisible: true
+			tasks: [{
+				id: "61EEC9C47CC69C4B"
+				race: "mysticism:greater_pyre_wyrm"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3B1EFE973170BB8B"
+			invisible: true
+			tasks: [{
+				id: "5CA08C65E6B4F59B"
+				race: "mysticism:scorchtail_salamander"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+	]
+}

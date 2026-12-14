@@ -1,0 +1,56 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_ghoul"
+	group: ""
+	hide_quest_until_deps_complete: true
+	id: "2BFD79DE32755BEA"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "67BF7262BA6C997B"
+			invisible: true
+			tasks: [{
+				id: "1BCD38070C0FE340"
+				race: "tensura:ghoul"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["67BF7262BA6C997B"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "0A98B273B2DAB8A0"
+			rewards: [{
+				id: "1AFC515C7AE6EBD6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "71F18B4A411C8699"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
+			id: "1F9AB41291183025"
+			tasks: [{
+				id: "1D7B499FA78261F7"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

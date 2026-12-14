@@ -1,0 +1,240 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_wyvern"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "0F2A7E8FBCA3D77B"
+	images: [ ]
+	order_index: 30
+	quest_links: [ ]
+	quests: [
+		{
+			id: "418A7686D1FB4914"
+			invisible: true
+			tasks: [{
+				id: "643E9961BD47CB69"
+				race: "tensurahorizons:lesser_wyvern"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "54A860E81E05CF93"
+			invisible: true
+			tasks: [{
+				id: "26ED25D7A8B1EC23"
+				race: "tensurahorizons:greater_wyvern"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7E09042EC948A748"
+			invisible: true
+			tasks: [{
+				id: "31DA14FDCFD6641D"
+				race: "tensurahorizons:dragon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "08D1F2F0AF5BA3E6"
+			invisible: true
+			tasks: [{
+				id: "3F5EBB3D09B39329"
+				race: "tensurahorizons:sky_dragon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "52816700533C63C4"
+			invisible: true
+			tasks: [{
+				id: "6F813C60AD63949E"
+				race: "tensurahorizons:lightning_dragon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7E13273AE6966F2C"
+			invisible: true
+			tasks: [{
+				id: "7F357B502AB08619"
+				race: "tensurahorizons:storm_dragon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3BCCF86E11B942AF"
+			invisible: true
+			tasks: [{
+				id: "6B329D5AA67B4077"
+				race: "tensurahorizons:celestial_dragon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "45098D8A187675AF"
+			invisible: true
+			tasks: [{
+				id: "7E6D6E1CB8973328"
+				race: "tensurahorizons:star_king_dragon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "149629B32E2C8EA6"
+			invisible: true
+			tasks: [{
+				id: "5CC5A932906DFBC6"
+				race: "tensurahorizons:aspect_dragon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "19CD955DF8B10574"
+			invisible: true
+			tasks: [{
+				id: "23C7D7CCC12D1E48"
+				race: "tensurahorizons:ice_dragon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "1B176EF99DA7D99C"
+			invisible: true
+			tasks: [{
+				id: "08EF7BAD33869ED1"
+				race: "tensurahorizons:frost_dragon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "4DD7B9F0FD153832"
+			invisible: true
+			tasks: [{
+				id: "3F72A867BB663344"
+				race: "tensurahorizons:flame_dragon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "1841BF249649A00F"
+			invisible: true
+			tasks: [{
+				id: "499FED46D08844C0"
+				race: "tensurahorizons:scorch_dragon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "6B44295976737CF2"
+			invisible: true
+			tasks: [{
+				id: "7AC6443300F9E2A2"
+				race: "tensurahorizons:balanced_dragon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "4222D439922AA757"
+			invisible: true
+			tasks: [{
+				id: "322695AE47963BED"
+				race: "tensurahorizons:elder_dragon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7120A51AB6D765FA"
+			invisible: true
+			tasks: [{
+				id: "1EEB589771B80C16"
+				race: "tensurahorizons:ancient_dragon"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7E09042EC948A748"
+				"52816700533C63C4"
+				"45098D8A187675AF"
+				"19CD955DF8B10574"
+				"1B176EF99DA7D99C"
+				"4DD7B9F0FD153832"
+				"6B44295976737CF2"
+			]
+			dependency_requirement: "one_completed"
+			id: "04339BF837373F52"
+			rewards: [{
+				id: "4B90EB0EE000AAC5"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "620D5845DFDA0698"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "307BEEC09F81EB62"
+			tasks: [{
+				id: "321D7CBF3F2397CD"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "62344D00610326C5"
+			tasks: [{
+				id: "316DF72CB6CB3A64"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "5E6C4C588C333B23"
+			tasks: [{
+				id: "2C1DADE94A4B937E"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

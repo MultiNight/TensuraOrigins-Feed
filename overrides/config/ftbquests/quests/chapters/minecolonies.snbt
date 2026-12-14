@@ -1,0 +1,349 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "minecolonies"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "0A348BDFE0D2DF65"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+			id: "1E5369DABD6C4D0A"
+			rewards: [{
+				id: "5714BCFD4A7DB3B9"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "03BAA58C4FDA4D39"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "6A3127B51DB62664"
+			rewards: [{
+				id: "665C4F1C267610FF"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "7A78302C0AAE694B"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "minecolonies:supplycampdeployer"
+			}
+			id: "202D620E882D18BA"
+			rewards: [{
+				count: 8
+				id: "628720CE750117C6"
+				item: {
+					count: 8
+					id: "minecraft:bread"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0D655C6B40647A3D"
+				item: { count: 1, id: "minecolonies:supplycampdeployer" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "minecolonies:supplycampdeployer"
+			}
+			id: "0AEA1E18AC5872EB"
+			tasks: [{
+				id: "0053F63DA77993C0"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+			id: "4EE92CBC024F7814"
+			tasks: [{
+				id: "1B14A30295A4EBA4"
+				item: { count: 1, id: "minecolonies:blockhuttownhall" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+			id: "43599F395D73EEEA"
+			tasks: [{
+				id: "4EDBD3C398A45AC4"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "minecolonies:sceptergold"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "3FFAC0A64B886F4D"
+			tasks: [{
+				id: "066CD643BC1E2D90"
+				item: { components: { "ftbquests:missing_item": "minecolonies:sceptergold" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecolonies:blockhutbuilder"
+			}
+			id: "6723B59F32DAE684"
+			tasks: [{
+				id: "190F4765DF8FB68D"
+				item: { count: 1, id: "minecolonies:blockhutbuilder" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
+			id: "33667FC8AFBA5819"
+			tasks: [{
+				id: "2D54CDF4F12B585A"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "01270EA9DA1AE937"
+			tasks: [{
+				id: "66C547DE63935BE0"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecolonies:blockhutcitizen"
+			}
+			id: "5FB161355EE8360B"
+			tasks: [{
+				id: "1C4E653F4C558C3E"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "minecraft:bed"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "342BC8E2D2D4AFB6"
+			tasks: [{
+				id: "3467148E73318BFE"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "minecolonies:blockhutcook"
+			}
+			id: "1B5C9EF003D8BA2E"
+			tasks: [{
+				id: "3680C35E29B9E6E5"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "minecolonies:blockhutfarmer"
+			}
+			id: "76E770EF5AF176B1"
+			tasks: [{
+				id: "4E598E41713394F7"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "minecolonies:blockhutwarehouse"
+			}
+			id: "578D233F0AC80661"
+			tasks: [{
+				id: "3EDB912D001D0507"
+				item: { count: 1, id: "minecolonies:blockhutwarehouse" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecolonies:blockhutdeliveryman"
+			}
+			id: "74413826686DA02F"
+			tasks: [{
+				id: "32FFB720F7417EE8"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "minecraft:hopper"
+			}
+			id: "7E26D76D0C525CD9"
+			tasks: [{
+				id: "08CAE8FB6FFD8AFD"
+				type: "checkmark"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecolonies:blockhutblacksmith"
+			}
+			id: "6FB7443A3E1A5B53"
+			tasks: [{
+				id: "040FB6D34EB3872B"
+				type: "checkmark"
+			}]
+			x: 10.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+			id: "0B5C33F34C84314D"
+			tasks: [{
+				id: "18BA629769C91ADC"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecolonies:blockhutguardtower"
+			}
+			id: "4AF5ED302AFCBB17"
+			tasks: [{
+				id: "549E2B9D63381AB4"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "minecolonies:blockhutuniversity"
+			}
+			id: "0052778A99DDBD2B"
+			tasks: [{
+				id: "2065736CBB507913"
+				item: { count: 1, id: "minecolonies:blockhutuniversity" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "654AFBEA5509D1CB"
+			tasks: [{
+				id: "6AF865BC8DB4ACF5"
+				type: "checkmark"
+			}]
+			x: 13.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "minecolonies:clipboard"
+			}
+			id: "3DA1D8290745241A"
+			tasks: [{
+				id: "58565AA93CE6AB2A"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecolonies:colony_banner"
+			}
+			id: "62B1050541FF3137"
+			tasks: [{
+				id: "263405BBAB47A773"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "610F09BDD9B8B034"
+			rewards: [{
+				id: "538849F39F628AF3"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "1865E2C672F13296"
+				type: "checkmark"
+			}]
+			x: 16.5d
+			y: 0.0d
+		}
+	]
+}

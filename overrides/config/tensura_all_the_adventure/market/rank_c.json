@@ -1,0 +1,14 @@
+{
+  "offers": [
+    {"id":"enchanted_golden_apple","item":"minecraft:enchanted_golden_apple","minimum_quantity":1,"maximum_quantity":1,"unit_price":3,"currency":"gold","weight":100,"purchase_limit":1},
+    {"id":"full_potion","item":"tensura:full_potion","minimum_quantity":1,"maximum_quantity":3,"unit_price":50,"currency":"silver","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"netherite_scrap","item":"minecraft:netherite_scrap","minimum_quantity":1,"maximum_quantity":2,"unit_price":85,"currency":"silver","weight":100,"purchase_limit":1},
+    {"id":"dragon_seeker","item":"iceandfire:dragon_seeker","minimum_quantity":1,"maximum_quantity":1,"unit_price":4,"currency":"gold","weight":100,"purchase_limit":1,"required_mods":["iceandfire"]},
+    {"id":"netherite_upgrade_template","item":"minecraft:netherite_upgrade_smithing_template","minimum_quantity":1,"maximum_quantity":1,"unit_price":50,"currency":"silver","weight":100,"purchase_limit":1},
+    {"id":"amethyst_shard","item":"minecraft:amethyst_shard","minimum_quantity":8,"maximum_quantity":16,"unit_price":5,"currency":"silver","weight":100,"purchase_limit":1},
+    {"id":"quartz","item":"minecraft:quartz","minimum_quantity":16,"maximum_quantity":32,"unit_price":1,"currency":"silver","weight":100,"purchase_limit":1},
+    {"id":"heart_of_the_sea","item":"minecraft:heart_of_the_sea","minimum_quantity":1,"maximum_quantity":1,"unit_price":2,"currency":"gold","weight":100,"purchase_limit":1},
+    {"id":"character_reset_scroll","item":"tensura:character_reset_scroll","minimum_quantity":1,"maximum_quantity":1,"unit_price":20,"currency":"gold","weight":100,"purchase_limit":1,"required_mods":["tensura"]},
+    {"id":"magic_stone","item":"tensura:magic_stone","minimum_quantity":1,"maximum_quantity":1,"unit_price":60,"currency":"silver","weight":100,"purchase_limit":1,"required_mods":["tensura"]}
+  ]
+}

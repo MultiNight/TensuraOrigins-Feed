@@ -1,0 +1,41 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "technik"
+	group: "20A7AB306EC6F70E"
+	id: "1C07575C47E25ABC"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5CF9D81637BA869B"
+			tasks: [{
+				id: "4B58F2E5AD3D5B9E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CF9D81637BA869B"]
+			id: "5B447A4168B95431"
+			tasks: [{
+				id: "769F66C4364AFA81"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B447A4168B95431"]
+			id: "22DB2BDEE210E445"
+			tasks: [{
+				id: "43D613202CBA0A15"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

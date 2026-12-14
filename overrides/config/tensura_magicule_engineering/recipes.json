@@ -1,0 +1,58 @@
+{
+  "_comment": [
+    "Every Magicule Infuser recipe lives in this file.",
+    "Edit the 'recipes' array below, then run /tme reload (or restart).",
+    "'id' is just a label used in the log and in JEI.",
+    "'count' is optional and defaults to 1. 'time' is in ticks (20 = 1s) and defaults to 100.",
+    "'magicule' is spent from the machine's buffer when the recipe completes.",
+    "Any registered item id works. Unknown ids are skipped with a warning in the log,",
+    "so the Tensura crystal recipes simply do nothing if Tensura isn't installed.",
+    "'_defaults_added' tracks which built-in recipes this file has already been given.",
+    "Delete a recipe and it stays deleted; remove its id from that list to get it back."
+  ],
+  "_defaults_added": [
+    "infused_high_quality_magic_crystal",
+    "infused_low_quality_magic_crystal",
+    "infused_medium_quality_magic_crystal",
+    "infused_precision_mechanism",
+    "resurrection_bracelet"
+  ],
+  "recipes": [
+    {
+      "id": "infused_low_quality_magic_crystal",
+      "input": { "item": "tensura:low_quality_magic_crystal", "count": 1 },
+      "magicule": 50000,
+      "time": 120,
+      "output": { "item": "tensura_magicule_engineering:infused_low_quality_magic_crystal", "count": 1 }
+    },
+    {
+      "id": "infused_medium_quality_magic_crystal",
+      "input": { "item": "tensura:medium_quality_magic_crystal", "count": 1 },
+      "magicule": 300000,
+      "time": 200,
+      "output": { "item": "tensura_magicule_engineering:infused_medium_quality_magic_crystal", "count": 1 }
+    },
+    {
+      "id": "infused_high_quality_magic_crystal",
+      "input": { "item": "tensura:high_quality_magic_crystal", "count": 1 },
+      "magicule": 1500000,
+      "time": 320,
+      "output": { "item": "tensura_magicule_engineering:infused_high_quality_magic_crystal", "count": 1 }
+    },
+    {
+      "_note": "Needs Create. Skipped with a log line when it is absent.",
+      "id": "infused_precision_mechanism",
+      "input": { "item": "create:precision_mechanism", "count": 1 },
+      "magicule": 250000,
+      "time": 300,
+      "output": { "item": "tensura_magicule_engineering:infused_precision_mechanism", "count": 1 }
+    },
+    {
+      "id": "resurrection_bracelet",
+      "input": { "item": "tensura_magicule_engineering:resurrection_bracelet", "count": 1 },
+      "magicule": 1500000,
+      "time": 400,
+      "output": { "item": "tensura_magicule_engineering:infused_resurrection_bracelet", "count": 1 }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# NF-Override: Boss-Sichtungs-/Tracking-Marker aus (Kanon-Spoiler-Schutz)
+[boss_sighting]
+	enabled = false
+[boss_tracking]
+	enabled = false

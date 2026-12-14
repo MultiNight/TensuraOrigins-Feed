@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "tensura_magicule_engineering:infused_low_quality_magic_crystal"
+    },
+    "I": {
+      "item": "tensura:high_magisteel_ingot"
+    }
+  },
+  "pattern": [
+    "III",
+    "ICI",
+    "III"
+  ],
+  "result": {
+    "count": 4,
+    "id": "tensura_magicule_engineering:magicule_capacitor_casing"
+  }
+}

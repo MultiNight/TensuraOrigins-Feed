@@ -1,0 +1,1081 @@
+{
+ "_comment": [
+  "What the Dungeon Portal spawns and rewards. Edit, then run /tme reload (or restart).",
+  "A floor uses the last tier whose 'fromFloor' it has reached, so the final tier carries on forever.",
+  "'mobs' fill ordinary rooms; 'bosses' guard the way down. An empty 'bosses' list promotes an ordinary mob instead.",
+  "Every mob is scaled by floor on top of its own stats: health and damage by the per-floor rates, armor by a flat bonus.",
+  "mobsPerRoom is for a 20x20 room; larger rooms get more, up to 24, and smaller ones fewer.",
+  "bigRoomChance is how often a new room takes two to nine grid cells instead of one; 0 turns big rooms off.",
+  "'rewards' fill the chest that appears when a boss falls. 'chance' is 0 to 1; counts grow by rewardCountPerFloor unless 'scales' is false.",
+  "'skills' writes a spell onto each item, such as a Magic Tome or Battlewill Manual: skill ids, or tags starting with #, and each item draws its own at random.",
+  "Unknown ids are skipped with a warning in the log, so ids from mods that are not installed are harmless.",
+  "returnItemsOnDeath hands back what a player drops on dying in the dungeon, since the floor is wiped once everyone leaves.",
+  "Bosses only die to their health being beaten down: soul kills and removals are refused, and no single hit takes more than bossMaxHitFraction of their health.",
+  "Mysticism and TR: Nightmare bosses are listed too; without those mods they are skipped and the Tensura bosses beside them are used.",
+  "A rest area opens after each floor in restAreaFloors, then every restAreaEvery floors after the last. Its return gate hands out a Dungeon Sigil that starts a new run on the next floor.",
+  "Floors are built ahead: the next one while players fight, and the first one as soon as someone stands near a portal. buildMillisPerTick is how long a tick may spend on a floor someone is waiting for; backgroundBuildMillisPerTick is the gentler pace for building ahead."
+ ],
+ "returnItemsOnDeath": true,
+ "restAreaFloors": [
+  10,
+  20,
+  30
+ ],
+ "restAreaEvery": 5,
+ "scaling": {
+  "healthPerFloor": 0.12,
+  "damagePerFloor": 0.06,
+  "armorPerFloor": 0.3,
+  "maxArmorBonus": 20.0,
+  "bossHealthMultiplier": 3.0,
+  "bossDamageMultiplier": 1.4,
+  "bossMaxHitFraction": 0.1,
+  "roomsBase": 15,
+  "roomsPerFloor": 1.2,
+  "maxRooms": 54,
+  "bigRoomChance": 0.25,
+  "mobsPerRoomBase": 2,
+  "mobsPerRoomPerFloor": 0.2,
+  "maxMobsPerRoom": 7,
+  "rewardCountPerFloor": 0.05,
+  "aggroRange": 20.0,
+  "buildMillisPerTick": 12,
+  "backgroundBuildMillisPerTick": 3
+ },
+ "tiers": [
+  {
+   "fromFloor": 1,
+   "mobs": [
+    "tensura:zombie",
+    "tensura:skeleton",
+    "tensura:slime",
+    "tensura:hound_dog",
+    "tensura:horned_rabbit",
+    "tensura:orc"
+   ],
+   "bosses": [
+    "tensura:horned_bear",
+    "tensura:barghest"
+   ],
+   "rewards": [
+    {
+     "item": "tensura:bronze_coin",
+     "min": 4,
+     "max": 12,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:low_quality_magic_crystal",
+     "min": 1,
+     "max": 3,
+     "chance": 0.8
+    },
+    {
+     "item": "tensura:magic_ore_shard",
+     "min": 2,
+     "max": 6,
+     "chance": 0.6
+    },
+    {
+     "item": "tensura:low_potion",
+     "min": 1,
+     "max": 2,
+     "chance": 0.6
+    },
+    {
+     "item": "tensura:silver_coin",
+     "min": 1,
+     "max": 2,
+     "chance": 0.3
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3,
+     "scales": false,
+     "skills": [
+      "#tensura:common_tome_buried_wizard_tower",
+      "#tensura:common_tome_burnt_wizard_tower",
+      "#tensura:common_tome_frozen_wizard_tower",
+      "#tensura:common_tome_rotted_wizard_tower",
+      "#tensura:common_tome_ruined_wizard_tower",
+      "#tensura:low_basic_tome_dwarf_trade"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05,
+     "scales": false,
+     "skills": [
+      "#tensura:magic"
+     ]
+    }
+   ]
+  },
+  {
+   "fromFloor": 4,
+   "mobs": [
+    "tensura:barghest",
+    "tensura:direwolf",
+    "tensura:giant_ant",
+    "tensura:giant_bat",
+    "tensura:hell_caterpillar",
+    "tensura:black_spider",
+    "tensura:horned_bear"
+   ],
+   "bosses": [
+    "tensura:giant_bear"
+   ],
+   "rewards": [
+    {
+     "item": "tensura:silver_coin",
+     "min": 2,
+     "max": 5,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:low_quality_magic_crystal",
+     "min": 2,
+     "max": 5,
+     "chance": 0.8
+    },
+    {
+     "item": "tensura:medium_quality_magic_crystal",
+     "min": 1,
+     "max": 2,
+     "chance": 0.4
+    },
+    {
+     "item": "tensura:low_magisteel_ingot",
+     "min": 1,
+     "max": 3,
+     "chance": 0.6
+    },
+    {
+     "item": "tensura:high_potion",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5
+    },
+    {
+     "item": "tensura:grimoire_d",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 2,
+     "chance": 0.35,
+     "scales": false,
+     "skills": [
+      "#tensura:common_tome_buried_wizard_tower",
+      "#tensura:common_tome_burnt_wizard_tower",
+      "#tensura:common_tome_frozen_wizard_tower",
+      "#tensura:common_tome_rotted_wizard_tower",
+      "#tensura:common_tome_ruined_wizard_tower",
+      "#tensura:low_basic_tome_dwarf_trade"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "scales": false,
+     "skills": [
+      "#tensura:uncommon_tome_buried_wizard_tower",
+      "#tensura:uncommon_tome_burnt_wizard_tower",
+      "#tensura:uncommon_tome_frozen_wizard_tower",
+      "#tensura:uncommon_tome_rotted_wizard_tower",
+      "#tensura:uncommon_tome_ruined_wizard_tower",
+      "#tensura:low_upgraded_tome_dwarf_trade",
+      "#tensura:medium_basic_tome_dwarf_trade"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05,
+     "scales": false,
+     "skills": [
+      "#tensura:magic"
+     ]
+    }
+   ]
+  },
+  {
+   "fromFloor": 8,
+   "mobs": [
+    "tensura:hell_moth",
+    "tensura:basilisk",
+    "tensura:salamander",
+    "tensura:knight_spider",
+    "tensura:lesser_daemon",
+    "tensura:army_wasp"
+   ],
+   "bosses": [
+    "tensura:blade_tiger",
+    "tensura:spear_toro"
+   ],
+   "rewards": [
+    {
+     "item": "tensura:silver_coin",
+     "min": 4,
+     "max": 8,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:medium_quality_magic_crystal",
+     "min": 1,
+     "max": 3,
+     "chance": 0.8
+    },
+    {
+     "item": "tensura:high_magisteel_ingot",
+     "min": 1,
+     "max": 2,
+     "chance": 0.5
+    },
+    {
+     "item": "tensura:mithril_ingot",
+     "min": 1,
+     "max": 2,
+     "chance": 0.3
+    },
+    {
+     "item": "tensura:high_potion",
+     "min": 1,
+     "max": 2,
+     "chance": 0.6
+    },
+    {
+     "item": "tensura:daemon_essence",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2
+    },
+    {
+     "item": "tensura:grimoire_c",
+     "min": 1,
+     "max": 1,
+     "chance": 0.15
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 2,
+     "chance": 0.4,
+     "scales": false,
+     "skills": [
+      "#tensura:uncommon_tome_buried_wizard_tower",
+      "#tensura:uncommon_tome_burnt_wizard_tower",
+      "#tensura:uncommon_tome_frozen_wizard_tower",
+      "#tensura:uncommon_tome_rotted_wizard_tower",
+      "#tensura:uncommon_tome_ruined_wizard_tower",
+      "#tensura:low_upgraded_tome_dwarf_trade",
+      "#tensura:medium_basic_tome_dwarf_trade"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "scales": false,
+     "skills": [
+      "#tensura:rare_tome_buried_wizard_tower",
+      "#tensura:rare_tome_burnt_wizard_tower",
+      "#tensura:rare_tome_frozen_wizard_tower",
+      "#tensura:rare_tome_rotted_wizard_tower",
+      "#tensura:rare_tome_ruined_wizard_tower",
+      "#tensura:low_rare_tome_dwarf_trade",
+      "#tensura:medium_upgraded_tome_dwarf_trade",
+      "#tensura:high_basic_tome_dwarf_trade"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 1,
+     "chance": 0.08,
+     "scales": false,
+     "skills": [
+      "#tensura:magic"
+     ]
+    }
+   ]
+  },
+  {
+   "fromFloor": 13,
+   "mobs": [
+    "tensura:blade_tiger",
+    "tensura:spear_toro",
+    "tensura:knight_spider",
+    "tensura:lesser_daemon",
+    "tensura:beast_gnome",
+    "tensura:evil_centipede"
+   ],
+   "bosses": [
+    "tensura:orc_lord",
+    "tensura:supermassive_slime",
+    "tensura:greater_daemon"
+   ],
+   "rewards": [
+    {
+     "item": "tensura:gold_coin",
+     "min": 1,
+     "max": 2,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:high_quality_magic_crystal",
+     "min": 1,
+     "max": 2,
+     "chance": 0.6
+    },
+    {
+     "item": "tensura:mithril_ingot",
+     "min": 2,
+     "max": 4,
+     "chance": 0.6
+    },
+    {
+     "item": "tensura:pure_magisteel_ingot",
+     "min": 1,
+     "max": 2,
+     "chance": 0.4
+    },
+    {
+     "item": "tensura:full_potion",
+     "min": 1,
+     "max": 1,
+     "chance": 0.4
+    },
+    {
+     "item": "tensura:elemental_essence",
+     "min": 1,
+     "max": 2,
+     "chance": 0.3
+    },
+    {
+     "item": "tensura:grimoire_b",
+     "min": 1,
+     "max": 1,
+     "chance": 0.15
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 2,
+     "chance": 0.35,
+     "scales": false,
+     "skills": [
+      "#tensura:uncommon_tome_buried_wizard_tower",
+      "#tensura:uncommon_tome_burnt_wizard_tower",
+      "#tensura:uncommon_tome_frozen_wizard_tower",
+      "#tensura:uncommon_tome_rotted_wizard_tower",
+      "#tensura:uncommon_tome_ruined_wizard_tower",
+      "#tensura:low_upgraded_tome_dwarf_trade",
+      "#tensura:medium_basic_tome_dwarf_trade"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 2,
+     "chance": 0.35,
+     "scales": false,
+     "skills": [
+      "#tensura:rare_tome_buried_wizard_tower",
+      "#tensura:rare_tome_burnt_wizard_tower",
+      "#tensura:rare_tome_frozen_wizard_tower",
+      "#tensura:rare_tome_rotted_wizard_tower",
+      "#tensura:rare_tome_ruined_wizard_tower",
+      "#tensura:low_rare_tome_dwarf_trade",
+      "#tensura:medium_upgraded_tome_dwarf_trade",
+      "#tensura:high_basic_tome_dwarf_trade"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "scales": false,
+     "skills": [
+      "#tensura:magic"
+     ]
+    }
+   ]
+  },
+  {
+   "fromFloor": 20,
+   "mobs": [
+    "tensura:greater_daemon",
+    "tensura:lesser_daemon",
+    "tensura:blade_tiger",
+    "tensura:knight_spider",
+    "tensura:falmuth_knight"
+   ],
+   "bosses": [
+    "tensura:ifrit",
+    "tensura:sylphide",
+    "tensura:undine",
+    "tensura:war_gnome",
+    "tensura:akash",
+    "tensura:arch_daemon",
+    "trnightmare:sentient_boss_lucius",
+    "trnightmare:sentient_boss_raymond"
+   ],
+   "rewards": [
+    {
+     "item": "tensura:gold_coin",
+     "min": 2,
+     "max": 4,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:high_quality_magic_crystal",
+     "min": 2,
+     "max": 4,
+     "chance": 0.8
+    },
+    {
+     "item": "tensura:orichalcum_ingot",
+     "min": 1,
+     "max": 2,
+     "chance": 0.4
+    },
+    {
+     "item": "tensura:adamantite_ingot",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3
+    },
+    {
+     "item": "tensura:full_potion",
+     "min": 1,
+     "max": 2,
+     "chance": 0.5
+    },
+    {
+     "item": "tensura:element_core_empty",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3
+    },
+    {
+     "item": "tensura:grimoire_a",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 2,
+     "chance": 0.5,
+     "scales": false,
+     "skills": [
+      "#tensura:rare_tome_buried_wizard_tower",
+      "#tensura:rare_tome_burnt_wizard_tower",
+      "#tensura:rare_tome_frozen_wizard_tower",
+      "#tensura:rare_tome_rotted_wizard_tower",
+      "#tensura:rare_tome_ruined_wizard_tower",
+      "#tensura:low_rare_tome_dwarf_trade",
+      "#tensura:medium_upgraded_tome_dwarf_trade",
+      "#tensura:high_basic_tome_dwarf_trade"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3,
+     "scales": false,
+     "skills": [
+      "#tensura:medium_rare_tome_dwarf_trade",
+      "#tensura:high_upgraded_tome_dwarf_trade",
+      "#tensura:high_rare_tome_dwarf_trade",
+      "#tensura:great_basic_tome_dwarf_trade",
+      "#tensura:great_upgraded_tome_dwarf_trade",
+      "#tensura:great_rare_tome_dwarf_trade"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 1,
+     "chance": 0.12,
+     "scales": false,
+     "skills": [
+      "#tensura:magic"
+     ]
+    }
+   ]
+  },
+  {
+   "fromFloor": 30,
+   "mobs": [
+    "tensura:greater_daemon",
+    "tensura:arch_daemon",
+    "tensura:metal_slime",
+    "tensura:falmuth_knight"
+   ],
+   "bosses": [
+    "tensura:orc_disaster",
+    "tensura:folgen",
+    "tensura:kyoya_tachibana",
+    "tensura:shin_ryusei",
+    "tensura:shogo_taguchi",
+    "tensura:mark_lauren",
+    "mysticism:memoires",
+    "trnightmare:sentient_boss_glenda",
+    "trnightmare:sentient_boss_arios",
+    "trnightmare:sentient_boss_mariabell_rosso"
+   ],
+   "rewards": [
+    {
+     "item": "tensura:gold_coin",
+     "min": 4,
+     "max": 8,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:high_quality_magic_crystal",
+     "min": 4,
+     "max": 8,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:adamantite_ingot",
+     "min": 1,
+     "max": 3,
+     "chance": 0.6
+    },
+    {
+     "item": "tensura:hihiirokane_ingot",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25
+    },
+    {
+     "item": "tensura:stellar_gold_coin",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2
+    },
+    {
+     "item": "tensura:revival_elixir",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "tensura:grimoire_special_a",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 2,
+     "chance": 0.5,
+     "scales": false,
+     "skills": [
+      "#tensura:rare_tome_buried_wizard_tower",
+      "#tensura:rare_tome_burnt_wizard_tower",
+      "#tensura:rare_tome_frozen_wizard_tower",
+      "#tensura:rare_tome_rotted_wizard_tower",
+      "#tensura:rare_tome_ruined_wizard_tower",
+      "#tensura:low_rare_tome_dwarf_trade",
+      "#tensura:medium_upgraded_tome_dwarf_trade",
+      "#tensura:high_basic_tome_dwarf_trade"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 2,
+     "chance": 0.4,
+     "scales": false,
+     "skills": [
+      "#tensura:medium_rare_tome_dwarf_trade",
+      "#tensura:high_upgraded_tome_dwarf_trade",
+      "#tensura:high_rare_tome_dwarf_trade",
+      "#tensura:great_basic_tome_dwarf_trade",
+      "#tensura:great_upgraded_tome_dwarf_trade",
+      "#tensura:great_rare_tome_dwarf_trade"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 1,
+     "chance": 0.15,
+     "scales": false,
+     "skills": [
+      "#tensura:epic_tome_wizard_tower",
+      "#tensura:hell_treasure_tome"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 1,
+     "chance": 0.15,
+     "scales": false,
+     "skills": [
+      "#tensura:magic"
+     ]
+    }
+   ]
+  },
+  {
+   "fromFloor": 45,
+   "mobs": [
+    "tensura:arch_daemon",
+    "tensura:greater_daemon",
+    "tensura:metal_slime"
+   ],
+   "bosses": [
+    "tensura:hinata_sakaguchi",
+    "tensura:gazel_dwargo",
+    "tensura:shizu",
+    "tensura:mai_furuki",
+    "trnightmare:death_oni",
+    "trnightmare:spirit_oni",
+    "trnightmare:sentient_boss_ancient_daemon",
+    "trnightmare:sentient_boss_kokuyou"
+   ],
+   "rewards": [
+    {
+     "item": "tensura:high_quality_magic_crystal",
+     "min": 8,
+     "max": 16,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:stellar_gold_coin",
+     "min": 1,
+     "max": 2,
+     "chance": 0.6
+    },
+    {
+     "item": "tensura:hihiirokane_ingot",
+     "min": 1,
+     "max": 3,
+     "chance": 0.6
+    },
+    {
+     "item": "tensura:revival_elixir",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3
+    },
+    {
+     "item": "tensura:orb_of_domination",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 2,
+     "chance": 0.6,
+     "scales": false,
+     "skills": [
+      "#tensura:medium_rare_tome_dwarf_trade",
+      "#tensura:high_upgraded_tome_dwarf_trade",
+      "#tensura:high_rare_tome_dwarf_trade",
+      "#tensura:great_basic_tome_dwarf_trade",
+      "#tensura:great_upgraded_tome_dwarf_trade",
+      "#tensura:great_rare_tome_dwarf_trade"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3,
+     "scales": false,
+     "skills": [
+      "#tensura:epic_tome_wizard_tower",
+      "#tensura:hell_treasure_tome"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 2,
+     "chance": 0.25,
+     "scales": false,
+     "skills": [
+      "#tensura:magic"
+     ]
+    }
+   ]
+  },
+  {
+   "fromFloor": 60,
+   "mobs": [
+    "tensura:arch_daemon",
+    "tensura:greater_daemon",
+    "tensura:metal_slime",
+    "trnightmare:arch_angel",
+    "trnightmare:arch_fallen",
+    "trnightmare:arch_phantom",
+    "trnightmare:mystic_oni",
+    "trnightmare:wicked_oni"
+   ],
+   "bosses": [
+    "tensura:hinata_sakaguchi",
+    "tensura:gazel_dwargo",
+    "trnightmare:divine_oni",
+    "trnightmare:divine_fighter",
+    "trnightmare:sentient_boss_frey",
+    "trnightmare:sentient_boss_agera",
+    "trnightmare:sentient_boss_yuuki_desire",
+    "trying_to_make_an_addon:adalman"
+   ],
+   "rewards": [
+    {
+     "item": "tensura:high_quality_magic_crystal",
+     "min": 12,
+     "max": 24,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:stellar_gold_coin",
+     "min": 2,
+     "max": 3,
+     "chance": 0.8
+    },
+    {
+     "item": "tensura:hihiirokane_ingot",
+     "min": 2,
+     "max": 4,
+     "chance": 0.7
+    },
+    {
+     "item": "tensura:revival_elixir",
+     "min": 1,
+     "max": 2,
+     "chance": 0.4
+    },
+    {
+     "item": "tensura:orb_of_domination",
+     "min": 1,
+     "max": 1,
+     "chance": 0.08
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 2,
+     "max": 3,
+     "chance": 0.7,
+     "scales": false,
+     "skills": [
+      "#tensura:medium_rare_tome_dwarf_trade",
+      "#tensura:high_upgraded_tome_dwarf_trade",
+      "#tensura:high_rare_tome_dwarf_trade",
+      "#tensura:great_basic_tome_dwarf_trade",
+      "#tensura:great_upgraded_tome_dwarf_trade",
+      "#tensura:great_rare_tome_dwarf_trade"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 1,
+     "chance": 0.4,
+     "scales": false,
+     "skills": [
+      "#tensura:epic_tome_wizard_tower",
+      "#tensura:hell_treasure_tome"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 2,
+     "chance": 0.35,
+     "scales": false,
+     "skills": [
+      "#tensura:magic"
+     ]
+    }
+   ]
+  },
+  {
+   "fromFloor": 80,
+   "mobs": [
+    "tensura:arch_daemon",
+    "tensura:metal_slime",
+    "trnightmare:death_oni",
+    "trnightmare:spirit_oni",
+    "trnightmare:spirit_bird",
+    "trnightmare:enlightened_ogre"
+   ],
+   "bosses": [
+    "tensura:hinata_sakaguchi",
+    "tensura:gazel_dwargo",
+    "trnightmare:sentient_boss_primordial_daemon",
+    "trnightmare:sentient_boss_gii_crimson",
+    "trnightmare:sentient_boss_milim_wrath",
+    "trnightmare:sentient_boss_masayuuki",
+    "trying_to_make_an_addon:zegion"
+   ],
+   "rewards": [
+    {
+     "item": "tensura:high_quality_magic_crystal",
+     "min": 16,
+     "max": 32,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:stellar_gold_coin",
+     "min": 2,
+     "max": 4,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:hihiirokane_ingot",
+     "min": 3,
+     "max": 6,
+     "chance": 0.8
+    },
+    {
+     "item": "tensura:revival_elixir",
+     "min": 1,
+     "max": 2,
+     "chance": 0.5
+    },
+    {
+     "item": "tensura:orb_of_domination",
+     "min": 1,
+     "max": 1,
+     "chance": 0.12
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 2,
+     "max": 4,
+     "chance": 0.8,
+     "scales": false,
+     "skills": [
+      "#tensura:medium_rare_tome_dwarf_trade",
+      "#tensura:high_upgraded_tome_dwarf_trade",
+      "#tensura:high_rare_tome_dwarf_trade",
+      "#tensura:great_basic_tome_dwarf_trade",
+      "#tensura:great_upgraded_tome_dwarf_trade",
+      "#tensura:great_rare_tome_dwarf_trade"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 2,
+     "chance": 0.5,
+     "scales": false,
+     "skills": [
+      "#tensura:epic_tome_wizard_tower",
+      "#tensura:hell_treasure_tome"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 2,
+     "max": 3,
+     "chance": 0.5,
+     "scales": false,
+     "skills": [
+      "#tensura:magic"
+     ]
+    }
+   ]
+  },
+  {
+   "fromFloor": 100,
+   "mobs": [
+    "tensura:arch_daemon",
+    "tensura:metal_slime",
+    "trnightmare:divine_oni",
+    "trnightmare:divine_fighter",
+    "trnightmare:divine_giant",
+    "trnightmare:divine_bird"
+   ],
+   "bosses": [
+    "tensura:hinata_sakaguchi",
+    "tensura:gazel_dwargo",
+    "trnightmare:dragon_clone_veldora",
+    "trnightmare:sentient_boss_velgrynd",
+    "trnightmare:sentient_boss_velzard",
+    "trnightmare:sentient_boss_milim_satanael",
+    "trnightmare:sentient_boss_guy_crimson",
+    "trnightmare:ninetail",
+    "trnightmare:dragon_lord"
+   ],
+   "rewards": [
+    {
+     "item": "tensura:high_quality_magic_crystal",
+     "min": 24,
+     "max": 48,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:stellar_gold_coin",
+     "min": 3,
+     "max": 6,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:hihiirokane_ingot",
+     "min": 4,
+     "max": 8,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:revival_elixir",
+     "min": 2,
+     "max": 3,
+     "chance": 0.6
+    },
+    {
+     "item": "tensura:orb_of_domination",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 3,
+     "max": 5,
+     "chance": 0.9,
+     "scales": false,
+     "skills": [
+      "#tensura:medium_rare_tome_dwarf_trade",
+      "#tensura:high_upgraded_tome_dwarf_trade",
+      "#tensura:high_rare_tome_dwarf_trade",
+      "#tensura:great_basic_tome_dwarf_trade",
+      "#tensura:great_upgraded_tome_dwarf_trade",
+      "#tensura:great_rare_tome_dwarf_trade"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 1,
+     "max": 2,
+     "chance": 0.6,
+     "scales": false,
+     "skills": [
+      "#tensura:epic_tome_wizard_tower",
+      "#tensura:hell_treasure_tome"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 2,
+     "max": 4,
+     "chance": 0.7,
+     "scales": false,
+     "skills": [
+      "#tensura:magic"
+     ]
+    }
+   ]
+  },
+  {
+   "fromFloor": 130,
+   "mobs": [
+    "tensura:arch_daemon",
+    "tensura:metal_slime",
+    "trnightmare:divine_oni",
+    "trnightmare:divine_fighter",
+    "trnightmare:divine_giant",
+    "trnightmare:divine_bird"
+   ],
+   "bosses": [
+    "tensura:hinata_sakaguchi",
+    "tensura:gazel_dwargo",
+    "trnightmare:sentient_boss_veldanava"
+   ],
+   "rewards": [
+    {
+     "item": "tensura:high_quality_magic_crystal",
+     "min": 32,
+     "max": 64,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:stellar_gold_coin",
+     "min": 4,
+     "max": 8,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:hihiirokane_ingot",
+     "min": 6,
+     "max": 12,
+     "chance": 1.0
+    },
+    {
+     "item": "tensura:revival_elixir",
+     "min": 2,
+     "max": 4,
+     "chance": 0.8
+    },
+    {
+     "item": "tensura:orb_of_domination",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 4,
+     "max": 6,
+     "chance": 1.0,
+     "scales": false,
+     "skills": [
+      "#tensura:medium_rare_tome_dwarf_trade",
+      "#tensura:high_upgraded_tome_dwarf_trade",
+      "#tensura:high_rare_tome_dwarf_trade",
+      "#tensura:great_basic_tome_dwarf_trade",
+      "#tensura:great_upgraded_tome_dwarf_trade",
+      "#tensura:great_rare_tome_dwarf_trade"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 2,
+     "max": 3,
+     "chance": 0.7,
+     "scales": false,
+     "skills": [
+      "#tensura:epic_tome_wizard_tower",
+      "#tensura:hell_treasure_tome"
+     ]
+    },
+    {
+     "item": "tensura:magic_tome",
+     "min": 3,
+     "max": 5,
+     "chance": 0.8,
+     "scales": false,
+     "skills": [
+      "#tensura:magic"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "known": [
+    "mysticism:hidden_ruler",
+    "mysticism:light_manipulation",
+    "tensura:bewilder",
+    "tensura:coercion",
+    "tensura:danger_sense",
+    "tensura:farsight",
+    "tensura:possession",
+    "tensura:researcher",
+    "tensura:strength",
+    "tensura:telepathy",
+    "tensura:water_manipulation"
+  ],
+  "viewed": [
+    "tensura:danger_sense",
+    "tensura:water_manipulation"
+  ]
+}

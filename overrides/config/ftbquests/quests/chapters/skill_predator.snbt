@@ -1,0 +1,57 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "skill_predator"
+	group: "547A477F91DF9C99"
+	hide_quest_until_deps_complete: true
+	id: "35AC4827773C2207"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "17214E7823283490"
+			invisible: true
+			tasks: [{
+				id: "324886954284D9F3"
+				skill: "tensura:predator"
+				status: "learned"
+				type: "nexusforge_tensura:skill"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17214E7823283490"]
+			id: "1A43AAFEECA1CC77"
+			rewards: [{
+				id: "2488741800C4E816"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4ADBEA25824D9A17"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A43AAFEECA1CC77"]
+			id: "673407063D4F3003"
+			rewards: [{
+				id: "46E284F2657BE2D1"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4F352F47EA45BC17"
+				skill: "tensura:predator"
+				status: "mastered"
+				type: "nexusforge_tensura:skill"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,71 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dimensionen"
+	group: "20A7AB306EC6F70E"
+	hide_quest_until_deps_complete: true
+	id: "1F320F73FAEDBB12"
+	images: [ ]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "51B96581DA5D19D7"
+			rewards: [{
+				id: "7931A42231670673"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "35E2F3D9EDEA8332"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "13488331A841DFCF"
+			tasks: [{
+				id: "6311FB2A717EB7FA"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13488331A841DFCF"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "minecraft:red_portal"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "28CBB4D22E2A81C9"
+			tasks: [{
+				id: "7F77056067531A17"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["28CBB4D22E2A81C9"]
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "4B634F3EBCD1FFD9"
+			tasks: [{
+				id: "4E0ED2C89D763DB6"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

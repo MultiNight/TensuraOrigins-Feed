@@ -1,0 +1,120 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rasse_merfolk"
+	group: "17393A70B8D19679"
+	hide_quest_until_deps_complete: true
+	id: "5E5EE4C6D3BA0E60"
+	images: [ ]
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			id: "00686D502FB37DE8"
+			invisible: true
+			tasks: [{
+				id: "624B5A025308452C"
+				race: "tensura:merfolk"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "00F0538D1D865991"
+			invisible: true
+			tasks: [{
+				id: "4189D54349BE6AB6"
+				race: "tensura:enlightened_merfolk"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "53F4C806B1BAC7BC"
+			invisible: true
+			tasks: [{
+				id: "79C45B711C5AED6C"
+				race: "tensura:merfolk_saint"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "1898C3B48A59B9BC"
+			invisible: true
+			tasks: [{
+				id: "0DDC8B0B55802028"
+				race: "tensura:divine_fish"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "2539718BFED4DEE8"
+			invisible: true
+			tasks: [{
+				id: "480ADEEE6716CE04"
+				race: "trorigins:dragon_fish"
+				type: "nexusforge_tensura:race"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"00686D502FB37DE8"
+				"00F0538D1D865991"
+				"53F4C806B1BAC7BC"
+				"1898C3B48A59B9BC"
+				"2539718BFED4DEE8"
+			]
+			dependency_requirement: "one_completed"
+			id: "40949235178542E4"
+			rewards: [{
+				id: "2329BAFF9F8C1922"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "268E38F52D3576A2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["40949235178542E4"]
+			id: "2B8744DA5569EB04"
+			tasks: [{
+				id: "665BF8FAB0754BA8"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["40949235178542E4"]
+			id: "27FFA0C2AD9A6563"
+			tasks: [{
+				id: "4D67500AA6D45E70"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["27FFA0C2AD9A6563"]
+			id: "10BC9ACE041C5621"
+			tasks: [{
+				id: "4F900D510EBE9734"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}
