@@ -423,6 +423,21 @@
 	#Native pool skills such as tensura:infinity_prison stay obtainable through their native routes.
 	#Analysis rewards (analysisGrantSkills) are unaffected.
 	exclusiveSkills = "trnightmare:veldora_lord_of_storms"
+	#ALPHA.103 owner mandate: after a COMPLETE analysis of a creature type, skill copy is guaranteed.
+	#Progress accrues per analysis activation on a valid target; native dice/cooldowns unchanged below 100%.
+	analysisCopyGuaranteeEnabled = true
+	#Analysis progress percent per attempt: Great Sage tier.
+	# Default: 5
+	# Range: 1 ~ 100
+	analysisCopyRateGreatSage = 5
+	#Analysis progress percent per attempt: Raphael tier.
+	# Default: 10
+	# Range: 1 ~ 100
+	analysisCopyRateRaphael = 10
+	#Analysis progress percent per attempt: Ciel tier.
+	# Default: 20
+	# Range: 1 ~ 100
+	analysisCopyRateCiel = 20
 
 [backups]
 	#Automatic world+playerdata backups (mandate alpha.3: every 6 hours). 

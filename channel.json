@@ -3,24 +3,24 @@
     "news":  [
                  {
                      "date":  "2026-12-10",
-                     "title":  "Tensura Origins 0.1.0-alpha.102",
-                     "body":  "Launcher-Update-Feed aktiv. Automatische Downloads von CurseForge + Modrinth, Updates in-place â€” Spielerdateien bleiben erhalten."
+                     "title":  "Tensura Origins 0.1.0-alpha.103.1",
+                     "body":  "Launcher-Update-Feed aktiv. Automatische Downloads von CurseForge + Modrinth, Updates in-place — Spielerdateien bleiben erhalten."
                  }
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.102",
-                         "name":  "Tensura Origins 0.1.0-alpha.102",
+                         "id":  "0.1.0-alpha.103.1",
+                         "name":  "Tensura Origins 0.1.0-alpha.103.1",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.102/modpack-tensura.json",
-                         "manifestSha256":  "a5aea2e6f8b35a1cde5bccf641344d24c9831d4fdd716058151635cc629f1d7e",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.102/overrides",
-                         "changelog":  "Release 0.1.0-alpha.102 â€” siehe CHANGELOG.md im Release-Paket.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.103.1/modpack-tensura.json",
+                         "manifestSha256":  "f6406edf13c2750ff44be670b1053262e556379f249a167a21f9a718cb52bd98",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.103.1/overrides",
+                         "changelog":  "Release 0.1.0-alpha.103.1 — siehe CHANGELOG.md im Release-Paket.",
                          "minRamMb":  8192,
-                         "releasedAt":  "2026-12-11"
+                         "releasedAt":  "2026-12-14"
                      }
                  ],
     "servers":  [

@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:false"}],"type":"minecraft:smithing_transform","template":{"item":"minecraft:stone"},"base":{"item":"minecraft:stone"},"addition":{"item":"minecraft:stone"},"result":{"id":"minecraft:stone","count":1}}

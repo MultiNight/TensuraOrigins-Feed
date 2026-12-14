@@ -11,7 +11,7 @@
     "manifestType":  "minecraftModpack",
     "manifestVersion":  1,
     "name":  "NexusForge - Tensura Origins SMP",
-    "version":  "0.1.0-alpha.102",
+    "version":  "0.1.0-alpha.103.1",
     "author":  "NexusForge",
     "files":  [
                   {
@@ -158,17 +158,6 @@
                       "url":  "https://edge.forgecdn.net/files/5637/846/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
                       "sha1":  "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
                       "md5":  "4ab6e808a59fdebecfbc92438b85b470"
-                  },
-                  {
-                      "projectID":  634062,
-                      "fileID":  5885735,
-                      "required":  true,
-                      "source":  "curseforge",
-                      "fileName":  "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
-                      "fileLength":  306668,
-                      "url":  "https://edge.forgecdn.net/files/5885/735/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
-                      "sha1":  "9edfc7861277ff661141304dc8216f83eacdd9af",
-                      "md5":  "07496752e6b64dd33d68cd5166818402"
                   },
                   {
                       "projectID":  1070751,
@@ -666,17 +655,6 @@
                       "url":  "https://edge.forgecdn.net/files/9748/637/geckolib-neoforge-1.21.1-4.9.4.jar",
                       "sha1":  "75a73fab57b6bdc667a0d645922c2c5d6b9b77df",
                       "md5":  "19ff2681ee176c5bd04e410e756a132d"
-                  },
-                  {
-                      "projectID":  238551,
-                      "fileID":  8671622,
-                      "required":  true,
-                      "source":  "curseforge",
-                      "fileName":  "gravestone-neoforge-1.21.1-1.0.40.jar",
-                      "fileLength":  322082,
-                      "url":  "https://edge.forgecdn.net/files/8671/622/gravestone-neoforge-1.21.1-1.0.40.jar",
-                      "sha1":  "97230b93af34ac6581ed36b0cc98f6b16b06c04e",
-                      "md5":  "8181bcb047cacf7bbc8c54ee79341c5f"
                   },
                   {
                       "projectID":  1635097,
@@ -1579,10 +1557,10 @@
                       "fileID":  0,
                       "required":  true,
                       "source":  "nexusforge",
-                      "fileName":  "nexusforge-tensura-0.1.0-alpha.102.jar",
-                      "fileLength":  1125157,
-                      "url":  "files/nexusforge-tensura-0.1.0-alpha.102.jar",
-                      "sha256":  "395e452f4f1217eb3012e7cc559371bebac11c12c58ec77856ef07a5ffb4c390"
+                      "fileName":  "nexusforge-tensura-0.1.0-alpha.103.jar",
+                      "fileLength":  1199345,
+                      "url":  "files/nexusforge-tensura-0.1.0-alpha.103.jar",
+                      "sha256":  "64d75dbe579075199c041a28c36d0d3ac9a53d98f98cd2d1a5c4642bbd66fa0c"
                   }
               ],
     "overrides":  "overrides",

@@ -1,5 +1,5 @@
 #Magicules spent to obtain Triskelion.
-epAcquirement = 320000.0
+epAcquirement = 80000.0
 #Power multiplier on every Triskelion heal and on Purification once the skill is mastered.
 masteredPower = 1.5
 #When true, regaining full mastery of Triskelion within one life cycle (after a reincarnation) lays the goddess's curse on its holder for a while.

@@ -1,7 +1,15 @@
 {
   "unlocked": [
+    "tensura:character_reset_scroll",
+    "tensura:elemental_essence",
+    "tensura:fire_elemental_shard",
     "tensura:high_potion",
+    "tensura:high_quality_magic_crystal",
+    "tensura:low_quality_magic_crystal",
+    "tensura:magic_stone",
     "tensura:medium_quality_magic_crystal",
-    "tensura:mithril_ingot"
+    "tensura:mithril_ingot",
+    "tensura:monster_leather_a",
+    "tensura:skill_reset_scroll"
   ]
 }

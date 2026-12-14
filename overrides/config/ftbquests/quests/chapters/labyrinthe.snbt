@@ -6,7 +6,7 @@
 	hide_quest_until_deps_complete: true
 	id: "40E7948CE06EC991"
 	images: [ ]
-	order_index: 23
+	order_index: 22
 	quest_links: [ ]
 	quests: [
 		{

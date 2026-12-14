@@ -440,7 +440,7 @@
 	quest.421160E776E250DB.title: "Forms of the line"
 	quest.4216495E9446D200.title: "Discovery: Enflamed Aberration"
 	quest.4222D439922AA757.title: "Discovery: Elder Dragon"
-	quest.4230DD582314A0D2.title: "Death note"
+	quest.4230DD582314A0D2.title: "Downed and revived"
 	quest.4249F716CD050CEC.title: "Forms of the line"
 	quest.426616D9EE9329CB.title: "Discovery: Spirit Skeleton"
 	quest.430864485975B9E3.title: "Ascension"
@@ -540,7 +540,7 @@
 	quest.5448751A48AE7994.title: "Deeper study of phantoms"
 	quest.54602A35FCDB57C8.title: "Discovery: Arachnid"
 	quest.54A860E81E05CF93.title: "Discovery: Greater Wyvern"
-	quest.551E339C564B9B0A.title: "Recovering items"
+	quest.551E339C564B9B0A.title: "Dying and items"
 	quest.552476021BB8D76A.title: "Discovery: Flame Soul Insect"
 	quest.55727363DB8522F6.title: "Discovery: Brood Sovereign"
 	quest.5585A8DD134E10CF.title: "Discovery: Fire Ant Savant"
@@ -1295,8 +1295,8 @@
 		"Corrosion Soul Insect, Earth Soul Insect, Fantasy Soul Insect, Flame Soul Insect, Gravity Soul Insect, Lightning Soul Insect, Paralysis Soul Insect, Poison Soul Insect, Spatial Soul Insect, Star Soul Insect, Steel Soul Insect, Water Soul Insect, Wind Soul Insect"
 	]
 	quest.4230DD582314A0D2.quest_desc: [
-		"The death note in your inventory shows your gravestone"
-		"coordinates - follow it back."
+		"When you fall you are downed and bleeding. Another player"
+		"can revive you on the spot - you keep your inventory."
 	]
 	quest.4249F716CD050CEC.quest_desc: [
 		"Belonging to this line:"
@@ -1433,9 +1433,8 @@
 		"beasts in one body and adapts to every prey."
 	]
 	quest.551E339C564B9B0A.quest_desc: [
-		"Breaking the gravestone returns all items. Other"
-		"players' graves are protected - only the owner opens"
-		"their grave."
+		"If you bleed out you die. On the official SMP the"
+		"keepInventory rule is on, so your items stay with you."
 	]
 	quest.55AC13369F564EF4.quest_desc: [
 		"Celestial hierarchies - and their fallen. From lesser angels to seraphim."
