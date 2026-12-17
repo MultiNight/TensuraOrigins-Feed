@@ -3,24 +3,24 @@
     "news":  [
                  {
                      "date":  "2026-12-10",
-                     "title":  "Tensura Origins 0.1.0-alpha.103.1",
+                     "title":  "Tensura Origins 0.1.0-alpha.103.3",
                      "body":  "Launcher-Update-Feed aktiv. Automatische Downloads von CurseForge + Modrinth, Updates in-place — Spielerdateien bleiben erhalten."
                  }
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.103.1",
-                         "name":  "Tensura Origins 0.1.0-alpha.103.1",
+                         "id":  "0.1.0-alpha.103.3",
+                         "name":  "Tensura Origins 0.1.0-alpha.103.3",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.103.1/modpack-tensura.json",
-                         "manifestSha256":  "f6406edf13c2750ff44be670b1053262e556379f249a167a21f9a718cb52bd98",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.103.1/overrides",
-                         "changelog":  "Release 0.1.0-alpha.103.1 — siehe CHANGELOG.md im Release-Paket.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.103.3/modpack-tensura.json",
+                         "manifestSha256":  "cfc7a250698b2f93adcafbd4fde415ed14669f1bf4018eb2286d725cbb933774",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.103.3/overrides",
+                         "changelog":  "Release 0.1.0-alpha.103.3 — siehe CHANGELOG.md im Release-Paket.",
                          "minRamMb":  8192,
-                         "releasedAt":  "2026-12-14"
+                         "releasedAt":  "2026-12-17"
                      }
                  ],
     "servers":  [
