@@ -3,21 +3,21 @@
     "news":  [
                  {
                      "date":  "2026-12-10",
-                     "title":  "Tensura Origins 0.1.0-alpha.103.3",
-                     "body":  "Launcher-Update-Feed aktiv. Automatische Downloads von CurseForge + Modrinth, Updates in-place — Spielerdateien bleiben erhalten."
+                     "title":  "Tensura Origins 0.1.0-alpha.103.5",
+                     "body":  "Stable hotfix: chat-spam fixes + join-kick guard. No gameplay changes."
                  }
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.103.3",
-                         "name":  "Tensura Origins 0.1.0-alpha.103.3",
+                         "id":  "0.1.0-alpha.103.5",
+                         "name":  "Tensura Origins 0.1.0-alpha.103.5",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.103.3/modpack-tensura.json",
-                         "manifestSha256":  "cfc7a250698b2f93adcafbd4fde415ed14669f1bf4018eb2286d725cbb933774",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.103.3/overrides",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.103.5/modpack-tensura.json",
+                         "manifestSha256":  "692b995ef00167fbc8a88022e0f0455e01e935bf3e7eb333f5563bfca783f673",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.103.5/overrides",
                          "changelog":  "Release 0.1.0-alpha.103.3 — siehe CHANGELOG.md im Release-Paket.",
                          "minRamMb":  8192,
                          "releasedAt":  "2026-12-17"
