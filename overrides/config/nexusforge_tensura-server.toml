@@ -42,7 +42,7 @@
 	#Active (non-AFK, online) hours required before voluntary rebirth (spec: 72)
 	# Default: 72
 	# Range: 1 ~ 100000
-	requiredActiveHours = 72
+	requiredActiveHours = 1
 
 [afk]
 	#Seconds without movement/input before a player counts as AFK (no active playtime)
@@ -72,7 +72,7 @@
 	#Evolution-lineage resolution for rarity ownership, format: evolutionId=lineageRootId, comma separated. 
 	#Evolution forms count as their root lineage: an owner of raphael or ciel still counts 
 	#as a great_sage-lineage owner (offline-inclusive), and never counts twice.
-	skillLineageMap = "elitetensura:raphealskill=tensura:great_sage,trnightmare:raphael_knowledge=tensura:great_sage,trnightmare:raphael=tensura:great_sage,trnightmare:raphael_wisdom=tensura:great_sage,tensura:raphael=tensura:great_sage,greatsage:raphael=tensura:great_sage,tensura:ciel=tensura:great_sage,trnightmare:ciel=tensura:great_sage"
+	skillLineageMap = "elitetensura:raphealskill=tensura:great_sage,greatsage:raphael=tensura:great_sage,tensura:ciel=tensura:great_sage,trnightmare:abaddon=trnightmare:breaker,trnightmare:accelerator_level_5=trnightmare:accelerator,trnightmare:agni=trnightmare:endorse,trnightmare:akashic_records=tensura:creator,trnightmare:amaterasu=tensura:commander,trnightmare:amatsumara=tensura:godly_craftsman,trnightmare:artist=trnightmare:imitator,trnightmare:asmodeus=tensura:lust,trnightmare:asriel_dreemurr=trnightmare:plant,trnightmare:astaroth=trnightmare:designer,trnightmare:astarte=trnightmare:designer,trnightmare:astraea=trnightmare:gift,trnightmare:astral_light=tensura:creator,trnightmare:azathoth=tensura:great_sage,trnightmare:azazel=tensura:seeker,trnightmare:azi_dahaka=trnightmare:scavenger,trnightmare:balin=trnightmare:coffin_of_darkness,trnightmare:beelzebub=tensura:gourmet,trnightmare:beelzebuth=tensura:gluttony,trnightmare:belial=trnightmare:freezing_flame,trnightmare:belphegor=tensura:sloth,trnightmare:camael=tensura:severer,trnightmare:chastiefol_true_form=trnightmare:chastiefol,trnightmare:ciel=tensura:great_sage,trnightmare:cthugha=trnightmare:endorse,trnightmare:cthulhu=trnightmare:cadence,trnightmare:faust=trnightmare:investigator,trnightmare:fortuna=tensura:mathematician,trnightmare:gabriel=trnightmare:cadence,trnightmare:galatine=trnightmare:sunshine,trnightmare:gideon=trnightmare:creation,trnightmare:gilgamesh_god_of_myth=trnightmare:babylon,trnightmare:gilgamesh_lord_of_treasures=trnightmare:babylon,trnightmare:hamiel=trnightmare:glorious,trnightmare:haniel=trnightmare:glorious,trnightmare:hive_king=trnightmare:witches_greed,trnightmare:leviathan=tensura:envy,trnightmare:lilith=trnightmare:elegy,trnightmare:livyatan=trnightmare:deluge,trnightmare:lucifer=tensura:pride,trnightmare:maat=trnightmare:karma,trnightmare:mammon=tensura:greed,trnightmare:meltdowner_level_5=trnightmare:meltdowner,trnightmare:merlin=trnightmare:infinity,trnightmare:metatron=trnightmare:saint,trnightmare:michael=trnightmare:dominator,trnightmare:mood_maker=tensura:tuner,trnightmare:necronomicon=trnightmare:holy_demonic_inversion,trnightmare:nodens=tensura:pride,trnightmare:nyarlathotep=trnightmare:investigator,trnightmare:pazuzu=trnightmare:deal_maker,trnightmare:pelios=trnightmare:chromas,trnightmare:persephone=trnightmare:concerto,trnightmare:phaethon=trnightmare:deliverer,trnightmare:prometheus=trnightmare:deliverer,trnightmare:raguel=trnightmare:endorse,trnightmare:railgun_level_5=trnightmare:electromaster,trnightmare:raphael_knowledge=tensura:great_sage,trnightmare:raphael_wisdom=tensura:great_sage,trnightmare:samael=trnightmare:deadly_poison,trnightmare:sandalphon_judgment=tensura:murderer,trnightmare:sariel=tensura:unyielding,trnightmare:satanael=tensura:wrath,trnightmare:shub_niggurath=tensura:infinity_prison,trnightmare:solomon=trnightmare:lemegeton,trnightmare:surya=trnightmare:saint,trnightmare:susanoo=tensura:cook,trnightmare:tantalus=tensura:villain,trnightmare:tenebrosum=tensura:spearhead,trnightmare:trebes=trnightmare:snatch,trnightmare:true_hero=tensura:chosen_one,trnightmare:tsukiyomi=tensura:shadow_striker,trnightmare:uriel_lord_of_vow=tensura:infinity_prison,trnightmare:vidar=trnightmare:reprisal,trnightmare:world_map=tensura:traveler,trnightmare:yaoyorozu=trnightmare:manufacturer,trnightmare:yog_sothoth=trnightmare:time_traveler,trnightmare:yog_sotohort=trnightmare:time_traveler,trnightmare:zehirete=trnightmare:gift"
 
 [startuniques]
 	#REQ-3.3 start-unique distribution. When enabled, NexusForge rolls the unique count 
@@ -341,7 +341,15 @@
 	diagnosticLogging = false
 	#master switch for test/admin commands (skillbind, skillpress, learnstate,
 	#trfriendship test parameters, setmastery, testrequest, testclear).
-	enableTestCommands = true
+	enableTestCommands = false
+	#alpha.104 Scorch mandate: boss statues (trnightmare boss_statue) become
+	#interactive - right-click feedback plus controlled lore-accurate awakening.
+	#Canonical uniqueness enforced: defeated true dragons stay defeated.
+	statueAwakeningEnabled = true
+	#maximum EP floor required to awaken a boss statue (endgame gate).
+	# Default: 1000000.0
+	# Range: 0.0 ~ 1.0E12
+	statueAwakeningMinEp = 1000000.0
 
 [protection]
 	#REQ-5.x grief protection for official places. Zone model: OPAC server claims.
@@ -361,6 +369,20 @@
 	#tensura NPC profession work inside player claims. Standard skill grief stays
 	#gated by the tensura_opac bridge; vanilla vectors by OPAC/FTB natives.
 	claimGriefProtection = true
+	#Raid claim guard (alpha.104): protect claimed land (OPAC + FTB Chunks)
+	#from trnightmare world-raid destruction (calamity/night raids),
+	#raid-mob griefing and raid-sourced explosions. Master switch.
+	claimRaidGuard = true
+	#Extend WorldRaidDestruction.protectedPos with OPAC claims (native checks
+	#FTB Chunks only). Covers hit/dig/blast/ignite - the single gate for all
+	#world-raid block changes. Nation land stays exempt (native design).
+	claimRaidGuardWorldRaid = true
+	#Deny mob griefing by registered world-raid entities on claim-protected
+	#ground, even when the owning team allowed mob griefing.
+	claimRaidGuardMobGrief = true
+	#Strip claim-protected blocks from raid-sourced explosions even when the
+	#owning team allowed explosions. Normal explosions unaffected.
+	claimRaidGuardExplosion = true
 
 [sealedCave]
 	#Guaranteed anime world generation: canonical landmarks (goblin/orc/lizardman/
@@ -531,6 +553,15 @@
 	# Default: 100.0
 	# Range: 0.0 ~ 100.0
 	pctTrueHero = 100.0
+	#ACTIVE veto attribution probes (copied skill instances re-fired through the listener
+	#chain). Off by default: probes can have listener side effects on world/global state that the
+	#snapshot/restore cannot fully cover - LOCAL TEST ENVIRONMENTS ONLY. Passive refusal context
+	#logging is always on and side-effect-free.
+	vetoProbe = false
+	#TEST-ONLY: vetoes every non-temporary unique-skill unlock while true.
+	#Inert when false (default). Exists to validate OWED preservation, backoff and veto
+	#attribution locally. NEVER enable on a live server.
+	testBlanketVeto = false
 
 [greatSageSage]
 	#V6.1 STEP Z05 owner decision: every owner of the unique skill tensura:great_sage
@@ -1158,3 +1189,105 @@
 	#grossnation). Entries that fail to parse fall back to the
 	#built-in default for that stage.
 	npcBirthPopulationCaps = "lager:20,dorf:35,grossdorf:50,kleinstadt:80,grossstadt:140,koenigreich:240,grossnation:400"
+
+[dungeon]
+	#Hybrid party scaling for the Ramiris-100 dungeon (owner mandate).
+	#When false this feature is a COMPLETE no-op: no attribute writes,
+	#no behavior change versus vanilla TME.
+	dungeonPartyScaling = true
+	#Additional max-health factor per same-run player beyond the first,
+	#applied multiplicatively at spawn: hp = 1 + x*(n-1).
+	#Default 0.15 -> 8 players = x2.05 boss/mob health.
+	# Default: 0.15
+	# Range: 0.0 ~ 2.0
+	dungeonPartyHpPerPlayer = 0.15
+	#Attack-damage reduction per same-run player beyond the first:
+	#dmg = max(0.60, 1 - x*(n-1)). Default 0.05 -> 8 players = x0.65.
+	#Keeps groups from being shredded while hp scales up.
+	# Default: 0.05
+	# Range: 0.0 ~ 0.5
+	dungeonPartyDmgPerPlayer = 0.05
+
+[soulEnergy]
+	#Master switch: mysticism soul-energy (MSE) income from legitimate active combat.
+	#Owner mandate 19.12.2026: farming activated, native costs unchanged, no new
+	#learning fees, no unique/ultimate purchase, PvP/AFK/passive stays disabled.
+	enabled = true
+	#normal strong enemy: victimEP * factor, clamped.
+	# Default: 0.0025
+	# Range: 0.0 ~ 1.0
+	normalFactor = 0.0025
+	#normal enemy minimum grant.
+	# Default: 1.0
+	# Range: 0.0 ~ 100000.0
+	normalMin = 1.0
+	#normal enemy maximum grant per kill.
+	# Default: 250.0
+	# Range: 0.0 ~ 1000000.0
+	normalCap = 250.0
+	#rare/elite enemy: victimEP * factor, clamped.
+	# Default: 0.005
+	# Range: 0.0 ~ 1.0
+	rareFactor = 0.005
+	#rare/elite minimum grant.
+	# Default: 5.0
+	# Range: 0.0 ~ 100000.0
+	rareMin = 5.0
+	#rare/elite maximum grant per kill.
+	# Default: 1000.0
+	# Range: 0.0 ~ 1000000.0
+	rareCap = 1000.0
+	#victim EP at or above this value classifies the kill as rare/elite
+	#(c:bosses members also count as rare when not a categorized boss).
+	# Default: 50000.0
+	# Range: 0.0 ~ 1.0E8
+	rareEpThreshold = 50000.0
+	#same-type kills per rolling 24h at full yield.
+	# Default: 25
+	# Range: 1 ~ 10000
+	normalFullLimit = 25
+	#same-type kills per rolling 24h after which yield is zero.
+	# Default: 100
+	# Range: 1 ~ 100000
+	normalHardLimit = 100
+	#rare same-type full-yield kills per rolling 24h.
+	# Default: 10
+	# Range: 1 ~ 10000
+	rareFullLimit = 10
+	#rare same-type zero-yield threshold per rolling 24h.
+	# Default: 40
+	# Range: 1 ~ 100000
+	rareHardLimit = 40
+	#yield multiplier in the diminished band.
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	reducedFactor = 0.2
+	#flat reward per tensura boss kill.
+	# Default: 5000.0
+	# Range: 0.0 ~ 1.0E7
+	tensuraBossReward = 5000.0
+	#flat reward per Ramiris dungeon floor boss kill.
+	# Default: 5000.0
+	# Range: 0.0 ~ 1.0E7
+	ramirisBossReward = 5000.0
+	#flat reward per world/endgame boss kill.
+	# Default: 15000.0
+	# Range: 0.0 ~ 1.0E8
+	worldBossReward = 15000.0
+	#per-boss-type cooldown per player (hours).
+	# Default: 24.0
+	# Range: 0.0 ~ 720.0
+	bossCooldownHours = 24.0
+	#world boss per-type cooldown per player (hours).
+	# Default: 72.0
+	# Range: 0.0 ~ 720.0
+	worldBossCooldownHours = 72.0
+	#party cap growth per additional eligible participant (total cap = 1 + x*(n-1), max 2.0).
+	# Default: 0.25
+	# Range: 0.0 ~ 2.0
+	partyCapPerPlayer = 0.25
+	#minion/summon kills only credit the owner when the owner is within this distance
+	#of the victim - passive owners earn nothing.
+	# Default: 64.0
+	# Range: 1.0 ~ 512.0
+	ownerActivityRadius = 64.0

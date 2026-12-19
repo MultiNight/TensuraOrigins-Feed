@@ -1,0 +1,20 @@
+{
+  "input": "tensura:ice_manipulation",
+  "owners": [
+    "trnightmare:designer",
+    "trnightmare:astarte",
+    "trnightmare:astaroth",
+    "trnightmare:hand_of_creation",
+    "trnightmare:akashic_records"
+  ],
+  "required_skills": [
+    "tensura:ice_manipulation"
+  ],
+  "mp_cost": 5000,
+  "results": [
+    {
+      "skill": "tensura:ice_domination",
+      "weight": 1
+    }
+  ]
+}

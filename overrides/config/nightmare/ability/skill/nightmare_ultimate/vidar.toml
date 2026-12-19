@@ -1,5 +1,5 @@
 #The Cost for the Ultimate Skill: Vidar, Lord of Revenge.
-mpAcquirement = 1000000.0
+mpAcquirement = 500000.0
 #Whether Vidar, Lord of Revenge can be obtained naturally.
 enableUltimateEvolution = true
 #Minimum EP to evolve Reprisal and Seer into Vidar, Lord of Revenge.

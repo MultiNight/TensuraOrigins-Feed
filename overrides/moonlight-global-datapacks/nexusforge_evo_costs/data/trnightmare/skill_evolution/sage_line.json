@@ -1,0 +1,64 @@
+{
+  "input": "tensura:sage",
+  "owners": [
+    "trnightmare:designer",
+    "trnightmare:astarte",
+    "trnightmare:astaroth",
+    "trnightmare:hand_of_creation",
+    "trnightmare:akashic_records"
+  ],
+  "required_skills": [
+    "tensura:sage",
+    "tensura:chant_annulment",
+    "tensura:farsight",
+    "tensura:telepathy",
+    "tensura:thought_communication",
+    "tensura:magic_jamming",
+    "tensura:flame_domination",
+    "tensura:poison",
+    "tensura:analytical_appraisal"
+  ],
+  "mp_cost": 52500,
+  "results": [
+    {
+      "skill": "tensura:analyst",
+      "weight": 3
+    },
+    {
+      "skill": "tensura:seeker",
+      "weight": 3
+    },
+    {
+      "skill": "tensura:great_sage",
+      "weight": 1
+    },
+    {
+      "skill": "trnightmare:infinity",
+      "weight": 2
+    },
+    {
+      "skill": "trnightmare:freezing_flame",
+      "weight": 2
+    },
+    {
+      "skill": "trnightmare:deadly_poison",
+      "weight": 3
+    },
+    {
+      "skill": "trnightmare:elementalist",
+      "weight": 4
+    },
+    {
+      "skill": "trnightmare:lemegeton",
+      "weight": 5
+    },
+    {
+      "skill": "trnightmare:processor",
+      "weight": 4
+    },
+    {
+      "skill": "trnightmare:robotnic",
+      "weight": 3
+    }
+  ]
+}

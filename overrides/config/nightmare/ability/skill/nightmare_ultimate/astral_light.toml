@@ -1,5 +1,5 @@
 #Acquirement MP cost display baseline (evolution uses evolutionMinMagiculeCap).
-mpAcquirement = 750000.0
+mpAcquirement = 375000.0
 #Minimum max magicules required to evolve (750k default).
 evolutionMinMagiculeCap = 750000.0
 #Anti-Skill creations via Creator must exceed this integer (default: need >10 i.e. count 11+).

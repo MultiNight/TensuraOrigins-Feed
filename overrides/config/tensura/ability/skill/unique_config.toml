@@ -1,6 +1,6 @@
 [AbsoluteSeverance]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 60000.0
+	mpAcquirement = 30000.0
 	#Magicule Cost to activate Coating.
 	magiculeCostCoating = 1000.0
 	#Magicule Cost to activate Severance Projectile.
@@ -28,7 +28,7 @@
 
 [Analyst]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 30000.0
+	mpAcquirement = 15000.0
 	#The Analysis Level when activated.
 	analysisLevel = 18
 	#The Analysis Level when activated with Mastery.
@@ -56,7 +56,7 @@
 
 [Berserker]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 40000.0
+	mpAcquirement = 20000.0
 	#The bonus Aura percentage the user gains when toggled on.
 	auraPercentage = 2.0
 	#The bonus Magicule percentage the user gains when toggled on.
@@ -84,7 +84,7 @@
 
 [Berserk]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 20000.0
+	mpAcquirement = 10000.0
 	#Magicule Cost to each attack while toggled Flame Aura.
 	magiculeCostFlameAura = 200.0
 	#Magicule Cost to activate Rage.
@@ -122,7 +122,7 @@
 
 [Bewilder]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 30000.0
+	mpAcquirement = 15000.0
 	#Magicule Cost to activate Target Mode.
 	magiculeCostTarget = 50.0
 	#Magicule Cost to activate Area Mode.
@@ -158,7 +158,7 @@
 
 [Chef]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 10000.0
+	mpAcquirement = 5000.0
 	#Magicule Cost to remove each harmful status effect.
 	magiculeCostEffect = 100.0
 	#Magicule Cost to heal each HP.
@@ -172,7 +172,7 @@
 
 [ChosenOne]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 90000.0
+	mpAcquirement = 45000.0
 	#Magicule Cost to activate Hero Haki.
 	magiculeCostHaki = 25.0
 	#Magicule Cost to activate Hero's Charisma.
@@ -203,7 +203,7 @@
 
 [Commander]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 30000.0
+	mpAcquirement = 15000.0
 	#The chant speed multiplier when toggled.
 	chantSpeed = 2.0
 	#Melee Dodge Chance when toggled.
@@ -221,7 +221,7 @@
 
 [Cook]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 60000.0
+	mpAcquirement = 30000.0
 	#Critical Attack Chance when toggled.
 	critChance = 100.0
 	#Dodge Negation Chance when toggled.
@@ -237,7 +237,7 @@
 
 [Creator]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 75000.0
+	mpAcquirement = 37500.0
 	#The Analysis Level when activated.
 	analysisLevel = 2
 	#The Analysis Level when activated with Mastery.
@@ -257,7 +257,7 @@
 
 [Degenerate]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 35000.0
+	mpAcquirement = 17500.0
 	#Whether EP gained from Charybdis Core using Degenerate will follow the EP reduction calculation
 	coreEPReduction = false
 	#The multiplier of Max Health that a Spiritual entity needs to have below to be affected by the Synthesize mode.
@@ -287,7 +287,7 @@
 
 [DivineBerserker]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 30000.0
+	mpAcquirement = 15000.0
 	#Magicule Cost to activate.
 	magiculeCost = 10000.0
 	#The Battlewill damage multiplier that the user does when activated.
@@ -303,7 +303,7 @@
 
 [Engorger]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 30000.0
+	mpAcquirement = 15000.0
 	#Magicule Cost to activate.
 	magiculeCost = 300.0
 	#The amount of armor point from Engorgement.
@@ -337,7 +337,7 @@
 
 [Envy]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 100000.0
+	mpAcquirement = 50000.0
 	#Magicule Cost to activate Strength Sap.
 	magiculeCostSap = 1000.0
 	#The level of the Luck effect when toggled.
@@ -367,7 +367,7 @@
 
 [Falsifier]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 15000.0
+	mpAcquirement = 7500.0
 	#Magicule Cost to activate Concealment.
 	magiculeCost = 200.0
 	#The duration in tick of the Concealment effect when activated.
@@ -389,7 +389,7 @@
 
 [Fighter]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 50000.0
+	mpAcquirement = 25000.0
 	#The physical attack damage boost when in Slot.
 	attackBoost = 75
 	#The physical attack damage boost when in Slot with mastery.
@@ -403,7 +403,7 @@
 
 [Fusionist]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 50000.0
+	mpAcquirement = 25000.0
 	#Magicule Cost to activate Fuse mode.
 	magiculeCostFuse = 1000.0
 	#Magicule Cost to activate Projectile mode.
@@ -433,7 +433,7 @@
 
 [Gluttony]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 100000.0
+	mpAcquirement = 50000.0
 	#Magicule Cost to remove each harmful status effect with Isolation.
 	magiculeCostIsolation = 200.0
 	#Magicule Cost to activate Corrosion.
@@ -479,7 +479,7 @@
 
 [GodlyCraftsman]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 60000.0
+	mpAcquirement = 30000.0
 	#How many levels that GodlyCraftsman can go above the maximum level of an enchantment.
 	maxBonusLevel = 2
 	#Lists of enchantments that Godly Craftsman cannot learn or add.
@@ -491,7 +491,7 @@
 
 [Gourmand]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 70000.0
+	mpAcquirement = 35000.0
 	#The bonus Aura percentage the user gains when toggled on.
 	auraPercentage = 3.0
 	#The bonus Aura percentage the user gains when toggled on with Mastery.
@@ -515,7 +515,7 @@
 
 [Gourmet]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 50000.0
+	mpAcquirement = 25000.0
 	#Magicule Cost to activate Corrosion.
 	magiculeCostCorrosion = 200.0
 	#The range in block of the Predation Mode.
@@ -541,7 +541,7 @@
 
 [GreatSage]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 75000.0
+	mpAcquirement = 37500.0
 	#The chant speed multiplier when toggled.
 	chantSpeed = 2.0
 	#The bonus number of learning point to gain when toggled.
@@ -571,7 +571,7 @@
 
 [Greed]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 100000.0
+	mpAcquirement = 50000.0
 	#Base Magicule Cost to activate Greed Flare's buff.
 	magiculeCostFlare = 10.0
 	#Base Magicule Cost to activate Greed Flare's ally buff.
@@ -627,7 +627,7 @@
 
 [Guardian]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 50000.0
+	mpAcquirement = 25000.0
 	#Base Magicule Cost to activate.
 	magiculeCost = 100.0
 	#The radius of the Grant Protection Mode.
@@ -649,7 +649,7 @@
 
 [Healer]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 50000.0
+	mpAcquirement = 25000.0
 	#Magicule Cost to apply/remove Infection for other entities.
 	magiculeCostInfection = 200.0
 	#Magicule Cost to heal each HP.
@@ -673,7 +673,7 @@
 
 [InfinityPrison]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 90000.0
+	mpAcquirement = 45000.0
 	#The base magicule cost to block per damage point with Absolute Guard.
 	magiculeCostGuard = 25.0
 	#The Minimal Magicule Cost to activate Imprison.
@@ -699,7 +699,7 @@
 
 [Lust]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 100000.0
+	mpAcquirement = 50000.0
 	#Magicule Cost to activate Drain.
 	magiculeCostDrain = 100.0
 	#Magicule Cost to activate Rebirth.
@@ -761,7 +761,7 @@
 
 [MartialMaster]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 40000.0
+	mpAcquirement = 20000.0
 	#Aura Cost to activate Ultra Acceleration.
 	auraCost = 100.0
 	#The melee/battlewill damage multiplier when using Secret.
@@ -791,7 +791,7 @@
 
 [Mathematician]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 40000.0
+	mpAcquirement = 20000.0
 	#The Analysis Level when activated.
 	analysisLevel = 8
 	#The Analysis Level when activated with Mastery.
@@ -817,7 +817,7 @@
 
 [Merciless]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 70000.0
+	mpAcquirement = 35000.0
 	#Magicule Cost to activate Soul Steal.
 	magiculeCostSteal = 100.0
 	#Magicule Cost to activate Soul Consume.
@@ -837,7 +837,7 @@
 
 [Murderer]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 50000.0
+	mpAcquirement = 25000.0
 	#Magicule Cost to activate.
 	magiculeCost = 50.0
 	#The level of the Presence Conceal when hold down the skill.
@@ -849,7 +849,7 @@
 
 [Musician]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 70000.0
+	mpAcquirement = 35000.0
 	#Magicule Cost to activate Sonic Blast.
 	magiculeCostBlast = 50.0
 	#Magicule Cost to activate Sonic Wave.
@@ -885,7 +885,7 @@
 
 [Observer]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 30000.0
+	mpAcquirement = 15000.0
 	#The Bonus Presence Sense Level when activated.
 	bonusSenseLevel = 1.0
 	#The Bonus Presence Sense Radius when activated.
@@ -897,7 +897,7 @@
 
 [Oppressor]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 50000.0
+	mpAcquirement = 25000.0
 	#Magicule Cost to activate Repel.
 	magiculeCostRepel = 50.0
 	#Magicule Cost to activate Attract.
@@ -941,7 +941,7 @@
 
 [Predator]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 50000.0
+	mpAcquirement = 25000.0
 	#Magicule Cost to remove each harmful status effect with Isolation.
 	magiculeCostIsolation = 200.0
 	#The max range in block of the Predation Mode.
@@ -973,7 +973,7 @@
 
 [Pride]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 100000.0
+	mpAcquirement = 50000.0
 	#The skill copy chance when attacked.
 	copyChance = 20.0
 	#The skill copy chance when attacked with mastery.
@@ -989,7 +989,7 @@
 
 [Reaper]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 60000.0
+	mpAcquirement = 30000.0
 	#The size when activated Recon.
 	size = 0.5
 	#The bonus Presence Sense Level when activated Recon.
@@ -1023,7 +1023,7 @@
 
 [Reflector]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 30000.0
+	mpAcquirement = 15000.0
 	#The speed multiplier when activating the Echo Counter mode.
 	counterSpeedMultiplier = 0.0
 	#The speed multiplier when activating the Echo Counter mode with mastery.
@@ -1045,7 +1045,7 @@
 
 [Researcher]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 30000.0
+	mpAcquirement = 15000.0
 	#How many levels that Researcher can go above the maximum level of an enchantment.
 	maxBonusLevel = 1
 	#Lists of enchantments that Researcher cannot learn or add.
@@ -1057,13 +1057,13 @@
 
 [Reverser]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 30000.0
+	mpAcquirement = 15000.0
 	#Magicule Cost to reverse each Curses on the equipped items when mastered.
 	magiculeCostCurse = 10000.0
 
 [RoyalBeast]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 30000.0
+	mpAcquirement = 15000.0
 	#The duration in tick of the Transformation.
 	transformationDuration = 3600
 	#The duration in tick of the Transformation.
@@ -1073,7 +1073,7 @@
 
 [Seeker]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 40000.0
+	mpAcquirement = 20000.0
 	#The range in block of Analyze.
 	analyzeRange = 15.0
 	#The hold time in tick of Analyze to copy a Magic.
@@ -1089,7 +1089,7 @@
 
 [Seer]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 20000.0
+	mpAcquirement = 10000.0
 	#Melee Dodge Chance when toggled.
 	meleeDodge = 25.0
 	#Melee Dodge Chance when toggled with mastered.
@@ -1115,7 +1115,7 @@
 
 [Severer]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 30000.0
+	mpAcquirement = 15000.0
 	#Magicule Cost to activate Dummy Sword.
 	magiculeCostDummy = 100.0
 	#Magicule Cost to activate Blade Storm.
@@ -1143,7 +1143,7 @@
 
 [ShadowStriker]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 60000.0
+	mpAcquirement = 30000.0
 	#Magicule Cost to activate Insta-kill.
 	magiculeCostKill = 3000.0
 	#Aura Cost to activate Ultra Acceleration.
@@ -1177,7 +1177,7 @@
 
 [Sloth]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 100000.0
+	mpAcquirement = 50000.0
 	#Magicule Cost to activate Deprive.
 	magiculeCostDeprive = 200.0
 	#Magicule Cost to activate Fallen Strike.
@@ -1253,7 +1253,7 @@
 
 [Sniper]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 50000.0
+	mpAcquirement = 25000.0
 	#Magicule Cost to activate Create Weapon.
 	magiculeCostWeapon = 100
 	#Melee Dodge Chance when toggled.
@@ -1289,7 +1289,7 @@
 
 [Spearhead]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 60000.0
+	mpAcquirement = 30000.0
 	#The radius in block to apply skill effect on Allies.
 	allyRadius = 20.0
 	#The bonus attack damage allies gain when activated (doubled with Mastery).
@@ -1305,7 +1305,7 @@
 
 [Starved]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 50000.0
+	mpAcquirement = 25000.0
 	#Magicule Cost to activate Corrosion.
 	magiculeCostCorrosion = 200.0
 	#The duration in tick of the Corrosion effect when attacking targets.
@@ -1329,7 +1329,7 @@
 
 [Suppressor]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 30000.0
+	mpAcquirement = 15000.0
 	#Magicule Cost to activate Swap.
 	magiculeCostSwap = 100.0
 	#Magicule Cost to activate Spatial Blockade.
@@ -1357,11 +1357,11 @@
 
 [Survivor]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 40000.0
+	mpAcquirement = 20000.0
 
 [Thrower]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 30000.0
+	mpAcquirement = 15000.0
 	#Magicule Cost to activate.
 	magiculeCost = 50.0
 	#The base entity throw power.
@@ -1387,7 +1387,7 @@
 
 [Traveler]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 50000.0
+	mpAcquirement = 25000.0
 	#Magicule Cost per block to use Instant Motion.
 	magiculeCostMotion = 5.0
 	#Magicule Cost per block to use Teleport per block.
@@ -1433,7 +1433,7 @@
 
 [Tuner]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 50000.0
+	mpAcquirement = 25000.0
 	#The multiplier of HP that the user needs to below to activate Unexpected Result.
 	hpMultiplier = 0.25
 	#The bonus attack damage when activated Unexpected Result with mastery (doubled with Mastery).
@@ -1461,7 +1461,7 @@
 
 [Unyielding]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 60000.0
+	mpAcquirement = 30000.0
 	#Magicule Cost multiplier of the user's maximum Magicule required to spawn a backup.
 	magiculeBackupCost = 0.25
 	#The radius in block that subordinates need to stay within the user to increase Unyielding point.
@@ -1483,7 +1483,7 @@
 
 [Usurper]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 50000.0
+	mpAcquirement = 25000.0
 	#Magicule Cost to activate Rob.
 	magiculeCostRob = 1000.0
 	#Magicule Cost to activate Copy.
@@ -1519,7 +1519,7 @@
 
 [Villain]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 60000.0
+	mpAcquirement = 30000.0
 	#Magicule Cost to activate Hero Haki.
 	magiculeCostHaki = 25.0
 	#Magicule Cost to activate Hero's Charisma.
@@ -1543,7 +1543,7 @@
 
 [Wrath]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 100000.0
+	mpAcquirement = 50000.0
 	#Magicule Cost to activate Enrage.
 	magiculeCostEnrage = 100.0
 	#The multiplier of the user's maximum magicule to gain every 100 ticks.

@@ -1,5 +1,5 @@
 #Magicule cost to acquire Gabriel (paid via skill obtainment, not evolution conditions).
-mpAcquirement = 1500000.0
+mpAcquirement = 750000.0
 #Whether Cadence may evolve into Gabriel.
 enableUltimateEvolution = true
 #Hero raid wins required to evolve Cadence into Gabriel.

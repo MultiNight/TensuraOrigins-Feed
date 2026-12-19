@@ -1,0 +1,49 @@
+{
+  "input": "tensura:strength",
+  "owners": [
+    "trnightmare:designer",
+    "trnightmare:astarte",
+    "trnightmare:astaroth",
+    "trnightmare:hand_of_creation",
+    "trnightmare:akashic_records"
+  ],
+  "required_skills": [
+    "tensura:strength",
+    "tensura:steel_strength",
+    "tensura:strengthen_body",
+    "tensura:demonic_power",
+    "tensura:formhide",
+    "tensura:flame_manipulation"
+  ],
+  "mp_cost": 37500,
+  "results": [
+    {
+      "skill": "trnightmare:berserk",
+      "weight": 5
+    },
+    {
+      "skill": "trnightmare:berserker",
+      "weight": 3
+    },
+    {
+      "skill": "trnightmare:fighter",
+      "weight": 4
+    },
+    {
+      "skill": "trnightmare:martial_master",
+      "weight": 4
+    },
+    {
+      "skill": "trnightmare:murderer",
+      "weight": 2
+    },
+    {
+      "skill": "trnightmare:shadow_striker",
+      "weight": 2
+    },
+    {
+      "skill": "trnightmare:wrath",
+      "weight": 1
+    }
+  ]
+}

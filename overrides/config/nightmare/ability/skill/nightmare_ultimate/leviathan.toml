@@ -1,5 +1,5 @@
 #The Cost for the Ultimate Skill: Leviathan.
-mpAcquirement = 1500000.0
+mpAcquirement = 750000.0
 #Magicule cost per purge attempt while Envious Fortune is active.
 fortunePurgeCost = 1000.0
 #Luck level granted while Envious Fortune is toggled on.

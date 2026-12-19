@@ -1,0 +1,69 @@
+{
+  "input": "tensura:charm",
+  "owners": [
+    "trnightmare:designer",
+    "trnightmare:astarte",
+    "trnightmare:astaroth",
+    "trnightmare:hand_of_creation",
+    "trnightmare:akashic_records"
+  ],
+  "required_skills": [
+    "tensura:haki",
+    "tensura:charm",
+    "tensura:thought_acceleration",
+    "tensura:thought_communication",
+    "tensura:law_manipulation",
+    "tensura:spatial_domination"
+  ],
+  "mp_cost": 62500,
+  "results": [
+    {
+      "skill": "trnightmare:tempter",
+      "weight": 3
+    },
+    {
+      "skill": "tensura:lust",
+      "weight": 1
+    },
+    {
+      "skill": "tensura:unyielding",
+      "weight": 1
+    },
+    {
+      "skill": "tensura:greed",
+      "weight": 1
+    },
+    {
+      "skill": "trnightmare:dominator",
+      "weight": 1
+    },
+    {
+      "skill": "tensura:guardian",
+      "weight": 3
+    },
+    {
+      "skill": "tensura:commander",
+      "weight": 4
+    },
+    {
+      "skill": "tensura:oppressor",
+      "weight": 4
+    },
+    {
+      "skill": "tensura:spearhead",
+      "weight": 2
+    },
+    {
+      "skill": "tensura:suppressor",
+      "weight": 4
+    },
+    {
+      "skill": "trnightmare:stasis",
+      "weight": 1
+    },
+    {
+      "skill": "trnightmare:endorse",
+      "weight": 1
+    }
+  ]
+}

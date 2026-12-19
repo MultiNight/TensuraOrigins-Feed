@@ -1,5 +1,5 @@
 #Magicule Acquirement Cost.
-mpAcquirement = 10000.0
+mpAcquirement = 5000.0
 #Number of magicules for the player to be capable of learning it.
 epRequirement = 250000.0
 #Chance for it to double gained items out of 100.

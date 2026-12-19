@@ -1,5 +1,5 @@
 #Magicule cost required to acquire Astraea.
-mpAcquirement = 750000.0
+mpAcquirement = 375000.0
 #Cooldown for Blessing Creation (mode 0).
 blessingCreationCooldown = 10
 #Cooldown for Blessing Bestowal (mode 1).

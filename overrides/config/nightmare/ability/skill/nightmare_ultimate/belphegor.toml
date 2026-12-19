@@ -1,7 +1,7 @@
 #whether Belphegor can be obtained naturally
 enableUltimateEvolution = true
 #The Cost for the Ultimate Skill: Belphegor.
-mpAcquirement = 1000000.0
+mpAcquirement = 500000.0
 #Sleep count required for evolution (10 min cooldown between counts).
 evolutionSleepCount = 50
 #Stored MP on Sloth skill tag required for evolution.

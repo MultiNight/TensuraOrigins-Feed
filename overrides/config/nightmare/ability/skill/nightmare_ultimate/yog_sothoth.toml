@@ -1,5 +1,5 @@
 #Magicule cost to acquire Yog-Sothoth.
-mpAcquirement = 1101000.0
+mpAcquirement = 550500.0
 #Max mastery.
 maxMastery = 25000
 #Minimum Time Traveler toggle activations required (> this value).

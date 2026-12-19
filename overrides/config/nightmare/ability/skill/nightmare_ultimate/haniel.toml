@@ -1,7 +1,7 @@
 #Whether Glorious → Haniel evolution is allowed.
 enableUltimateEvolution = true
 #Magicule Acquirement Cost.
-mpAcquirement = 750000.0
+mpAcquirement = 375000.0
 #Magicule Cost multiplier for Infinite Regeneration.
 regenCostMultiplier = 0.5
 #Damage Multiplier for offense defense swap.

@@ -1,5 +1,5 @@
 #The Magicule cost to acquire the Ultimate Skill: Raphael.
-mpAcquirement = 250000.0
+mpAcquirement = 125000.0
 #Chant speed multiplier while Raphael is toggled on.
 chantSpeed = 4.0
 #Additional learning point gain while Raphael is toggled on.

@@ -1,5 +1,5 @@
 #Magicule Acquirement Cost.
-mpAcquirement = 10000.0
+mpAcquirement = 5000.0
 #Number of Existence Points the player must have to meet the natural requirements.
 epRequirement = 1000000.0
 #Number of Learning Points gained from Forbidden Knowledge.

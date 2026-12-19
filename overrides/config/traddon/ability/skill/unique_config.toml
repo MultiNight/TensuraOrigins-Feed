@@ -22,13 +22,13 @@
 	#chance for deviator to get unique skills when possessing an entity if mastered
 	masterUniqueSkillChance = 0.2
 	#The MP cost to acquire the Deviator skill.
-	mpAcquirement = 50000.0
+	mpAcquirement = 25000.0
 	#Range
 	range = 4.0
 
 [devastator]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 80000.0
+	mpAcquirement = 40000.0
 	#The attack damage reduction percentage granted by the Despair effect.
 	attack = -0.25
 	#The attack speed reduction percentage granted by the Despair effect.
@@ -88,7 +88,7 @@
 
 [ResonantCore]
 	#Magicule cost to acquire the Resonant Core skill.
-	mpAcquirement = 30000.0
+	mpAcquirement = 15000.0
 	#Cooldown in ticks for Spectral Refraction active mode.
 	spectralRefractionCooldown = 100
 	#Duration in ticks for Spectral Refraction to be held.
@@ -114,7 +114,7 @@
 
 [TotalReflection]
 	#Magicule cost to acquire the Total Reflection skill.
-	mpAcquirement = 70000.0
+	mpAcquirement = 35000.0
 	#Chance to learn a spell upon being hit by it (Analytical Mirror).
 	spellLearnChance = 0.2
 	#Maximum stored magicules from absorbed spells (Energy Condensation).
@@ -142,7 +142,7 @@
 	#The dodge negation chance bonus granted by the Origin skill.
 	dodgeNegation = 0.2
 	#The MP cost to acquire the Origin skill.
-	mpAcquirement = 500.0
+	mpAcquirement = 250.0
 	#The learning points bonus granted by the Origin skill.
 	learningPoint = 9.0
 	#The mastery points bonus granted by the Origin skill.
@@ -156,7 +156,7 @@
 
 [necromancer]
 	#The MP cost to acquire the Necromancer skill.
-	mpAcquirement = 45000.0
+	mpAcquirement = 22500.0
 	#The maximum number of summoned minions allowed at one time.
 	maxMinions = 5
 	#The Cost in Souls to summon a minion.
@@ -174,7 +174,7 @@
 
 [spatialSamurai]
 	#The MP cost to acquire the Spatial Samurai skill.
-	mpAcquirement = 6000.0
+	mpAcquirement = 3000.0
 	#The maximum health multiplier used to calculate the Cleave extra damage.
 	cleaveMaxHealthMultiplier = 0.15
 	#The magicule cost per point of extra damage for the Cleave effect.

@@ -242,7 +242,7 @@
 	#Is this Skill Enabled?
 	IsEnabled = true
 	#Magicule Acquirement Cost.
-	mpAcquirement = 50000.0
+	mpAcquirement = 25000.0
 	domainAuraDrainPerTick = 5.0
 	domainConcealmentLevel = 3
 	domainConcealmentLevelMastered = 5
@@ -280,7 +280,7 @@
 	soulCollapseCooldownMastered = 260
 
 [VoidEdge]
-	mpAcquirement = 8000.0
+	mpAcquirement = 4000.0
 	cloakAuraDrainPerTick = 2.0
 	cloakConcealmentLevel = 1
 	cloakConcealmentLevelMastered = 3
@@ -297,7 +297,7 @@
 	voidEdgeCooldownMastered = 55
 
 [Iron_Resolve]
-	mpAcquirement = 10000.0
+	mpAcquirement = 5000.0
 	hasteAmplifier = 9
 	aegisMaxReduction = 40.0
 	surgeMagiculeCost = 2000.0
@@ -315,7 +315,7 @@
 
 [Scavenger]
 	#Magicule cost to learn Scavenger.
-	mpAcquirement = 500.0
+	mpAcquirement = 250.0
 	#Luck amplifier for unmastered holders (0=Luck I, 1=Luck II, 2=Luck III). Default: 1 = Luck II.
 	baseLuckAmplifier = 1
 	#Luck amplifier for mastered holders with toggle active (0=Luck I, 1=Luck II, 2=Luck III). Default: 2 = Luck III.

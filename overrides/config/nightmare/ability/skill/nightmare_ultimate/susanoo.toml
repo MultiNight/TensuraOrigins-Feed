@@ -1,5 +1,5 @@
 #Magicule cost required to acquire Susanoo.
-mpAcquirement = 600000.0
+mpAcquirement = 300000.0
 #Enable evolution from Cook to Susanoo.
 enableUltimateEvolution = true
 #HP reduction multiplier for True Chaotic Fate.

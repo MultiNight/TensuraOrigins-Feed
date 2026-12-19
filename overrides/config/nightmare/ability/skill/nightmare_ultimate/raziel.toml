@@ -1,7 +1,7 @@
 #Whether Raziel can be granted when its direct obtainment requirements are met.
 enableUltimateEvolution = false
 #Magicule acquirement cost.
-mpAcquirement = 1050000.0
+mpAcquirement = 525000.0
 #Whether /trnightmare raziel locate is enabled.
 enableLocateCommand = true
 #Whether /trnightmare raziel rename is enabled.

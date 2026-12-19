@@ -1,5 +1,5 @@
 #Magicule cost to acquire Cthulhu (paid via skill obtainment, not evolution conditions).
-mpAcquirement = 3000000.0
+mpAcquirement = 1500000.0
 #Whether Gabriel and Leviathan may evolve into Cthulhu.
 enableUltimateEvolution = true
 #Mob kills required to evolve into Cthulhu.

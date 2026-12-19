@@ -1,5 +1,5 @@
 #The Cost for the Ultimate Skill: Camael, Lord of Courage.
-mpAcquirement = 2600000.0
+mpAcquirement = 1300000.0
 #Whether Camael, Lord of Courage can be obtained naturally.
 enableUltimateEvolution = true
 #Courageous Blade: multiplier on damage from in front of the user.

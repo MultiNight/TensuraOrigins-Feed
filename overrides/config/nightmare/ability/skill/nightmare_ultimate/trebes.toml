@@ -1,5 +1,5 @@
 #The Cost for the Ultimate Skill: Trebes, Immortal Castle.
-mpAcquirement = 600000.0
+mpAcquirement = 300000.0
 #Whether Trebes, Immortal Castle can be obtained naturally.
 enableUltimateEvolution = true
 #Minimum EP to evolve Snatch into Trebes, Immortal Castle.

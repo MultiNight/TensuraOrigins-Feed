@@ -1,5 +1,5 @@
 #The Cost for the Ultimate Skill: Meltdowner, Level 5.
-mpAcquirement = 600000.0
+mpAcquirement = 300000.0
 #Whether Meltdowner, Level 5 can be obtained naturally.
 enableUltimateEvolution = true
 #Minimum EP to evolve Meltdowner into Meltdowner, Level 5.

@@ -1,0 +1,20 @@
+{
+  "input": "tensura:lightning_manipulation",
+  "owners": [
+    "trnightmare:designer",
+    "trnightmare:astarte",
+    "trnightmare:astaroth",
+    "trnightmare:hand_of_creation",
+    "trnightmare:akashic_records"
+  ],
+  "required_skills": [
+    "tensura:lightning_manipulation"
+  ],
+  "mp_cost": 5000,
+  "results": [
+    {
+      "skill": "tensura:lightning_domination",
+      "weight": 1
+    }
+  ]
+}

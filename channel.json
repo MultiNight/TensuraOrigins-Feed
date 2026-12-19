@@ -3,24 +3,24 @@
     "news":  [
                  {
                      "date":  "2026-12-10",
-                     "title":  "Tensura Origins 0.1.0-alpha.103.5",
-                     "body":  "Stable hotfix: chat-spam fixes + join-kick guard. No gameplay changes."
+                     "title":  "Tensura Origins 0.1.0-alpha.104",
+                     "body":  "Launcher-Update-Feed aktiv. Automatische Downloads von CurseForge + Modrinth, Updates in-place — Spielerdateien bleiben erhalten."
                  }
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.103.5",
-                         "name":  "Tensura Origins 0.1.0-alpha.103.5",
+                         "id":  "0.1.0-alpha.104",
+                         "name":  "Tensura Origins 0.1.0-alpha.104",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.103.5/modpack-tensura.json",
-                         "manifestSha256":  "692b995ef00167fbc8a88022e0f0455e01e935bf3e7eb333f5563bfca783f673",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.103.5/overrides",
-                         "changelog":  "Release 0.1.0-alpha.103.3 — siehe CHANGELOG.md im Release-Paket.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104/modpack-tensura.json",
+                         "manifestSha256":  "8684947d07cf45211c1c6e67f2e15e2d653b4fefb286abb8f5d3bce1e24e6484",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104/overrides",
+                         "changelog":  "Release 0.1.0-alpha.104 — siehe CHANGELOG.md im Release-Paket.",
                          "minRamMb":  8192,
-                         "releasedAt":  "2026-12-17"
+                         "releasedAt":  "2026-12-19"
                      }
                  ],
     "servers":  [

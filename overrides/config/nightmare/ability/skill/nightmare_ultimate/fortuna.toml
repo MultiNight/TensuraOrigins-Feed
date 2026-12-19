@@ -1,5 +1,5 @@
 #The Cost for the Ultimate Skill: Fortuna, Lord of Fate.
-mpAcquirement = 400000.0
+mpAcquirement = 200000.0
 #Whether Fortuna, Lord of Fate can be obtained naturally.
 enableUltimateEvolution = true
 #Minimum EP to evolve into Fortuna, Lord of Fate.

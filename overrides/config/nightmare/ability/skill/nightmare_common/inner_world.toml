@@ -1,7 +1,7 @@
 #EP requirement for natural learning.
 epAcquirement = 166667.0
 #Minimum base max magicule required to learn.
-mpAcquirement = 1000.0
+mpAcquirement = 500.0
 #Magicule cost to activate.
 magiculeCost = 0.0
 #Cooldown in seconds after activation.

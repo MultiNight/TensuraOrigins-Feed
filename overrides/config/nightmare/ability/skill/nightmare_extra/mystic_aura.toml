@@ -1,5 +1,5 @@
 #Magicule Acquirement Cost.
-mpAcquirement = 1000.0
+mpAcquirement = 500.0
 #Percentage of Magicules regenerated every 5 seconds.
 mpCost = 500.0
 #Number of Mastered Spells required to obtain.

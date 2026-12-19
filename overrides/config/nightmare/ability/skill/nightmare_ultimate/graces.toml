@@ -8,7 +8,7 @@
 
 [sunshine]
 	#Max MP needed to hold Grace: Sunshine.
-	mpAcquirement = 1000000.0
+	mpAcquirement = 500000.0
 	#Whether Grace: Sunshine can be obtained.
 	enableUltimateEvolution = true
 	#Power multiplier once the Grace is mastered.
@@ -86,7 +86,7 @@
 
 [tornado]
 	#Max MP needed to hold Grace: Tornado.
-	mpAcquirement = 1000000.0
+	mpAcquirement = 500000.0
 	#Whether Grace: Tornado can be obtained.
 	enableUltimateEvolution = true
 	#Power multiplier once the Grace is mastered.
@@ -156,7 +156,7 @@
 
 [ocean]
 	#Max MP needed to hold Grace: Ocean.
-	mpAcquirement = 1000000.0
+	mpAcquirement = 500000.0
 	#Whether Grace: Ocean can be obtained.
 	enableUltimateEvolution = true
 	#Power multiplier once the Grace is mastered.
@@ -216,7 +216,7 @@
 
 [flash]
 	#Max MP needed to hold Grace: Flash.
-	mpAcquirement = 1000000.0
+	mpAcquirement = 500000.0
 	#Whether Grace: Flash can be obtained.
 	enableUltimateEvolution = true
 	#Power multiplier once the Grace is mastered.

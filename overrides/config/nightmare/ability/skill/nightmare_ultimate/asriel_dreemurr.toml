@@ -1,7 +1,7 @@
 #Whether Asriel Dreemurr can be obtained naturally
 enableUltimateEvolution = true
 #The max magicules consumed to evolve Plant into Asriel Dreemurr.
-mpAcquirement = 5000000.0
+mpAcquirement = 2500000.0
 #Majin kills required to evolve Plant into Asriel Dreemurr.
 requiredMajinKills = 250
 #The amount of stars in each volley of Chaos Saber.

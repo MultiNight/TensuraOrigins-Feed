@@ -1,7 +1,7 @@
 #Whether Azrael can be obtained via evolution.
 enableUltimateEvolution = false
 #Magicule acquirement cost.
-mpAcquirement = 950000.0
+mpAcquirement = 475000.0
 #Danger Detection melee/projectile dodge chance bonus.
 dangerDetectionDodge = 30.0
 #Danger Detection critical attack chance bonus.

@@ -1,7 +1,7 @@
 #Enable Azathoth evolution.
 enableEvolution = true
 #Base max magicule required to acquire Azathoth (reduced per owned True Dragon ultimate).
-mpAcquirement = 2.0E7
+mpAcquirement = 1.0E7
 #Max magicule discount per owned True Dragon ultimate (Veldora, Velgrynd, Velzard, Velgaia).
 mpDiscountPerTrueDragon = 5000000.0
 #Minimum total EP (non-consumed) when player owns at least one True Dragon ultimate.

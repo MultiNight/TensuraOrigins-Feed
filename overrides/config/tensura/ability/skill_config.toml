@@ -1,13 +1,13 @@
 #The base Magicule Acquirement Cost for Resistance Skills.
-mpAcquirementResistance = 100.0
+mpAcquirementResistance = 50.0
 #The base Magicule Acquirement Cost for Nullification Skills.
-mpAcquirementNullification = 1000.0
+mpAcquirementNullification = 500.0
 #The base Magicule Acquirement Cost for Intrinsic Skills.
-mpAcquirementIntrinsic = 100.0
+mpAcquirementIntrinsic = 50.0
 #The base Magicule Acquirement Cost for Common Skills.
-mpAcquirementCommon = 100.0
+mpAcquirementCommon = 50.0
 #The base Magicule Acquirement Cost for Extra Skills.
-mpAcquirementExtra = 1000.0
+mpAcquirementExtra = 500.0
 
 [Mastery]
 	#The max amount of mastery point for Intrinsic Skills.

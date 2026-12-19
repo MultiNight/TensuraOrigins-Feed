@@ -1,5 +1,5 @@
 #The Cost for the Ultimate Skill: Railgun, Level 5.
-mpAcquirement = 600000.0
+mpAcquirement = 300000.0
 #Whether Railgun, Level 5 can be obtained naturally.
 enableUltimateEvolution = true
 #Minimum EP to evolve Electromaster into Railgun, Level 5.

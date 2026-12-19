@@ -1,5 +1,5 @@
 #The Cost for the Ultimate Skill: World Map.
-mpAcquirement = 510000.0
+mpAcquirement = 255000.0
 #Whether World Map can be obtained naturally
 enableUltimateEvolution = true
 #Blocks travelled in the Overworld to evolve Traveler into World Map.
