@@ -3,6 +3,11 @@
     "news":  [
                  {
                      "date":  "2026-12-20",
+                     "title":  "alpha.104.1 Logspam-Hotfix",
+                     "body":  "Server-Logspam massiv reduziert, FLAME104-Fix enthalten. Keine Gameplay-Aenderung."
+                 },
+                 {
+                     "date":  "2026-12-20",
                      "title":  "FLAME104 Client-Hotfix",
                      "body":  "Behebt den Skill-Menue-Crash (Not building!) mit Black-Flame-Waffe. Rein clientseitig, keine Gameplay-Aenderung. Launcher aktualisiert automatisch."
                  },
@@ -14,16 +19,16 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104-flamefix",
-                         "name":  "Tensura Origins 0.1.0-alpha.104 (FLAME104 Hotfix)",
+                         "id":  "0.1.0-alpha.104.1",
+                         "name":  "Tensura Origins 0.1.0-alpha.104.1",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104-flamefix/modpack-tensura.json",
-                         "manifestSha256":  "983e1ef951d4efd969c8e72fc109169880059d0e401a26195081f2746ce0a446",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104-flamefix/overrides",
-                         "changelog":  "Client-Hotfix FLAME104: behebt den Crash \u0027IllegalStateException: Not building!\u0027 beim Oeffnen des Skill-Menues mit aktiver Black-Flame-Waffe. Rein clientseitig - sonst identisch mit alpha.104.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.1/modpack-tensura.json",
+                         "manifestSha256":  "dfd2ac80d65d86ef263ca32a2954e9dd429f02c93564e24689a1bea025f0c876",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.1/overrides",
+                         "changelog":  "Logspam-Hotfix: Server-Logs werden um ca. 95 Prozent entraempelt (OQ-018-Veto, Dragon-Watch, Ciel-Gate, Economy-Cycle, Skill-Diag). Enthaelt auch den FLAME104-Clientfix. Keine Gameplay-Aenderung.",
                          "minRamMb":  8192,
                          "releasedAt":  "2026-12-20"
                      }

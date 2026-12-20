@@ -11,7 +11,7 @@
  "manifestType": "minecraftModpack",
  "manifestVersion": 1,
  "name": "NexusForge - Tensura Origins SMP",
- "version": "0.1.0-alpha.104-flamefix",
+ "version": "0.1.0-alpha.104.1",
  "author": "NexusForge",
  "files": [
   {
@@ -1558,9 +1558,9 @@
    "required": true,
    "source": "nexusforge",
    "fileName": "nexusforge-tensura-0.1.0-alpha.104.jar",
-   "fileLength": 5944495,
+   "fileLength": 5945880,
    "url": "files/nexusforge-tensura-0.1.0-alpha.104.jar",
-   "sha256": "ed6402bb55161f8348509896203ac691782fac765cfee3549fc18920b33d47ca"
+   "sha256": "eea3e99b8c97051b46a0c4872dbe198a4f0ba175c87c017226cd6583c189357f"
   }
  ],
  "overrides": "overrides",
