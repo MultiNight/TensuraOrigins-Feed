@@ -2,6 +2,11 @@
     "pack":  "NexusForge Tensura Origins",
     "news":  [
                  {
+                     "date":  "2026-12-20",
+                     "title":  "FLAME104 Client-Hotfix",
+                     "body":  "Behebt den Skill-Menue-Crash (Not building!) mit Black-Flame-Waffe. Rein clientseitig, keine Gameplay-Aenderung. Launcher aktualisiert automatisch."
+                 },
+                 {
                      "date":  "2026-12-10",
                      "title":  "Tensura Origins 0.1.0-alpha.104",
                      "body":  "Launcher-Update-Feed aktiv. Automatische Downloads von CurseForge + Modrinth, Updates in-place — Spielerdateien bleiben erhalten."
@@ -9,18 +14,18 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104",
-                         "name":  "Tensura Origins 0.1.0-alpha.104",
+                         "id":  "0.1.0-alpha.104-flamefix",
+                         "name":  "Tensura Origins 0.1.0-alpha.104 (FLAME104 Hotfix)",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104/modpack-tensura.json",
-                         "manifestSha256":  "8684947d07cf45211c1c6e67f2e15e2d653b4fefb286abb8f5d3bce1e24e6484",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104/overrides",
-                         "changelog":  "Release 0.1.0-alpha.104 — siehe CHANGELOG.md im Release-Paket.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104-flamefix/modpack-tensura.json",
+                         "manifestSha256":  "983e1ef951d4efd969c8e72fc109169880059d0e401a26195081f2746ce0a446",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104-flamefix/overrides",
+                         "changelog":  "Client-Hotfix FLAME104: behebt den Crash \u0027IllegalStateException: Not building!\u0027 beim Oeffnen des Skill-Menues mit aktiver Black-Flame-Waffe. Rein clientseitig - sonst identisch mit alpha.104.",
                          "minRamMb":  8192,
-                         "releasedAt":  "2026-12-19"
+                         "releasedAt":  "2026-12-20"
                      }
                  ],
     "servers":  [
