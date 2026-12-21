@@ -2,6 +2,11 @@
     "pack":  "NexusForge Tensura Origins",
     "news":  [
                  {
+                     "date":  "2026-12-21",
+                     "title":  "alpha.104.5 - Ramiris Locate Command",
+                     "body":  "New command: /nexusforge ramiris locate shows where the Ramiris-100 dungeon entrance tree is, how far away it is and whether the portal is present. Server also updated to alpha.104.5 - restart the launcher to update."
+                 },
+                 {
                      "date":  "2026-12-20",
                      "title":  "alpha.104.4/104.2 - Ramiris Dungeon + Black Flame V14",
                      "body":  "Server update to alpha.104.4: Ramiris-100 dungeon themes, portal and chest system. Client update alpha.104.2: Black Flame now matches the accepted reference - volumetric dark flame shell, violet halo, cyan core. Restart the launcher to update."
@@ -19,18 +24,18 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104.2",
-                         "name":  "Tensura Origins 0.1.0-alpha.104.2",
+                         "id":  "0.1.0-alpha.104.5",
+                         "name":  "Tensura Origins 0.1.0-alpha.104.5",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.2/modpack-tensura.json",
-                         "manifestSha256":  "fdb2e150149b892049506dfe4a4ea13dbe72b56d39c3d043e70e1e5bad14023e",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.2/overrides",
-                         "changelog":  "FLAME104-V14: Black Flame gets the accepted volumetric 3D flame shell - full blade coverage, violet halo, cyan blade core, sparks. Client-side only, no gameplay changes.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.5/modpack-tensura.json",
+                         "manifestSha256":  "503a7ff965a8310cf872ad5264a50471159a40981fd402deeae495f35e43ab12",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.5/overrides",
+                         "changelog":  "alpha.104.5: New command /nexusforge ramiris locate - shows the Ramiris-100 dungeon entrance tree location, distance and portal status. Read-only, no gameplay changes. Server update included.",
                          "minRamMb":  8192,
-                         "releasedAt":  "2026-12-20"
+                         "releasedAt":  "2026-12-21"
                      }
                  ],
     "servers":  [
