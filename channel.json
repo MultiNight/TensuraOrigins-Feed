@@ -3,6 +3,11 @@
     "news":  [
                  {
                      "date":  "2026-12-20",
+                     "title":  "alpha.104.2 - Black Flame V14",
+                     "body":  "Black Flame sieht jetzt aus wie die abgenommene Referenz: volumetrische dunkle Flammenhuelle mit violettem Halo und cyan Kern. Rein clientseitig - Launcher aktualisiert automatisch."
+                 },
+                 {
+                     "date":  "2026-12-20",
                      "title":  "alpha.104.1 Logspam-Hotfix",
                      "body":  "Server-Logspam massiv reduziert, FLAME104-Fix enthalten. Keine Gameplay-Aenderung."
                  },
@@ -19,16 +24,16 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104.1",
-                         "name":  "Tensura Origins 0.1.0-alpha.104.1",
+                         "id":  "0.1.0-alpha.104.2",
+                         "name":  "Tensura Origins 0.1.0-alpha.104.2",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.1/modpack-tensura.json",
-                         "manifestSha256":  "dfd2ac80d65d86ef263ca32a2954e9dd429f02c93564e24689a1bea025f0c876",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.1/overrides",
-                         "changelog":  "Logspam-Hotfix: Server-Logs werden um ca. 95 Prozent entraempelt (OQ-018-Veto, Dragon-Watch, Ciel-Gate, Economy-Cycle, Skill-Diag). Enthaelt auch den FLAME104-Clientfix. Keine Gameplay-Aenderung.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.2/modpack-tensura.json",
+                         "manifestSha256":  "fdb2e150149b892049506dfe4a4ea13dbe72b56d39c3d043e70e1e5bad14023e",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.2/overrides",
+                         "changelog":  "FLAME104-V14: Black Flame bekommt die abgenommene volumetrische 3D-Flammenhuelle - vollstaendige Klingenabdeckung, violetter Halo, cyanfarbener Klingenkern, Funken. Rein clientseitig, keine Gameplay-Aenderung.",
                          "minRamMb":  8192,
                          "releasedAt":  "2026-12-20"
                      }
