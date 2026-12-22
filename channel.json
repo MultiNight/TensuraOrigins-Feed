@@ -2,6 +2,16 @@
     "pack":  "NexusForge Tensura Origins",
     "news":  [
                  {
+                     "date":  "2026-12-22",
+                     "title":  "alpha.104.8 - Ramiris-100 Dungeon",
+                     "body":  "The Ramiris-100 dungeon is now fully live: 11 themed floor zones with 4 room design variants per room type, chest and boss system, checkpoint and claim protection. The entrance tree now spawns near the great labyrinth tree - use /nexusforge ramiris locate to find it. Server updated to alpha.104.8 - restart the launcher to update."
+                 },
+                 {
+                     "date":  "2026-12-22",
+                     "title":  "alpha.104.8 - Ramiris-100 Dungeon",
+                     "body":  "The Ramiris-100 dungeon is now fully live: 11 themed floor zones with 4 room design variants per room type, chest and boss system, checkpoint and claim protection. The entrance tree now spawns near the great labyrinth tree - use /nexusforge ramiris locate to find it. Server updated to alpha.104.8 - restart the launcher to update."
+                 },
+                 {
                      "date":  "2026-12-21",
                      "title":  "alpha.104.6 - Ramiris Entrance Fix",
                      "body":  "The Ramiris-100 dungeon entrance tree could never be placed because the scanner looked at the wrong height. Fixed: the tree and portal now appear near the great labyrinth tree. Use /nexusforge ramiris locate to find it. Server updated to alpha.104.6 - restart the launcher to update."
@@ -29,18 +39,18 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104.6",
-                         "name":  "Tensura Origins 0.1.0-alpha.104.6",
+                         "id":  "0.1.0-alpha.104.8",
+                         "name":  "Tensura Origins 0.1.0-alpha.104.8",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.6/modpack-tensura.json",
-                         "manifestSha256":  "fb566f43185c916b01f0ebd12e790141edad7944b650f74cad022e3021ab2d5a",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.6/overrides",
-                         "changelog":  "alpha.104.6: Ramiris-100 dungeon entrance tree placement fixed - the tree and portal are now placed near the labyrinth tree. No gameplay changes.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.8/modpack-tensura.json",
+                         "manifestSha256":  "a30e47c6f6e0ccf29734102e63c13997190983e3cb99691559bae077e5ff7c9f",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.8/overrides",
+                         "changelog":  "alpha.104.8: Ramiris-100 dungeon complete - 4 room design variants per room type, 11 themed floor zones, chest and boss system, entrance tree placement fix, portal, checkpoints, claims and unbreakable protection.",
                          "minRamMb":  8192,
-                         "releasedAt":  "2026-12-21"
+                         "releasedAt":  "2026-12-22"
                      }
                  ],
     "servers":  [
