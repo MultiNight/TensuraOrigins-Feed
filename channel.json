@@ -7,11 +7,6 @@
                      "body":  "The Ramiris-100 dungeon is now fully live: 11 themed floor zones with 4 room design variants per room type, chest and boss system, checkpoint and claim protection. The entrance tree now spawns near the great labyrinth tree - use /nexusforge ramiris locate to find it. Server updated to alpha.104.8 - restart the launcher to update."
                  },
                  {
-                     "date":  "2026-12-22",
-                     "title":  "alpha.104.8 - Ramiris-100 Dungeon",
-                     "body":  "The Ramiris-100 dungeon is now fully live: 11 themed floor zones with 4 room design variants per room type, chest and boss system, checkpoint and claim protection. The entrance tree now spawns near the great labyrinth tree - use /nexusforge ramiris locate to find it. Server updated to alpha.104.8 - restart the launcher to update."
-                 },
-                 {
                      "date":  "2026-12-21",
                      "title":  "alpha.104.6 - Ramiris Entrance Fix",
                      "body":  "The Ramiris-100 dungeon entrance tree could never be placed because the scanner looked at the wrong height. Fixed: the tree and portal now appear near the great labyrinth tree. Use /nexusforge ramiris locate to find it. Server updated to alpha.104.6 - restart the launcher to update."
