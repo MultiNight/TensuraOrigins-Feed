@@ -3,6 +3,11 @@
     "news":  [
                  {
                      "date":  "2026-12-30",
+                     "title":  "alpha.104.19 - Weapon Coatings + Evolution Tree",
+                     "body":  "Active element and Ki skills now show on your weapon, with and without the Epic Fight battle mode. The evolution menu has a new button that opens the evolution tree of your race. Floating damage numbers appear above your target (settings: Alt+K). Damage is unchanged. 10 more skills from other anime are locked and removed at login if you own them. Server updated to alpha.104.19 - restart the launcher to update."
+                 },
+                 {
+                     "date":  "2026-12-30",
                      "title":  "alpha.104.17 - Epic Fight + Olympus Relics",
                      "body":  "Epic Fight combat mode returns (client AND server must update together): size and appearance stay correct in combat, Tensura weapons deal proper damage. Soul Memory (NUM *) stores boss/player skills. All 20 Olympus relics are usable and visible in JEI - loot from Bastion/End City/Ancient City/Nether Fortress chests. Balanced skill costs, locked items no longer vanish, raids respect claims. Server updated to alpha.104.17 - restart the launcher to update BOTH sides."
                  },
@@ -39,19 +44,19 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104.17",
-                         "name":  "Tensura Origins 0.1.0-alpha.104.17",
+                         "id":  "0.1.0-alpha.104.19",
+                         "name":  "Tensura Origins 0.1.0-alpha.104.19",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.17/modpack-tensura.json",
-                         "manifestSha256":  "11c100e0c1b93ff8a76b2439bb04a73d2c68cea3e26e48e2a1d0240eb8bfbebd",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.17/overrides",
-                         "changelog":  "alpha.104.17: Epic Fight combat mode is back on client and server (size/appearance correct in combat, Tensura weapons deal proper damage), Soul Memory (NUM *) for storing boss/player skills, all 20 Olympus relics unlocked and visible in JEI (@olympus loot: Bastion 25%, End City 10%, Ancient City 8%, Nether Fortress 4%), balanced skill learning costs, locked-item protection (no more item loss on chunk reload/death), raid block protection inside claims. IMPORTANT: client and server must update together.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.19/modpack-tensura.json",
+                         "manifestSha256":  "a074e570ab431a94c7807a0a70390b8b38dec7c1904eca6e8f04f74756f42118",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.19/overrides",
+                         "changelog":  "alpha.104.19: element weapon coatings are visible on your weapon, with and without the Epic Fight battle mode. New evolution tree: use the new button in the evolution menu to see the paths of your race. New floating damage numbers above your target (settings: Alt+K). Damage values are unchanged. 10 more skills and 2 races that do not belong to Tensura are locked: owned skills are removed at login, existing characters keep their race. IMPORTANT: client and server must update together.",
                          "minRamMb":  8192,
                          "releasedAt":  "2026-12-30",
-                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.17/files/overrides.zip"
+                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.19/files/overrides.zip"
                      }
                  ],
     "servers":  [

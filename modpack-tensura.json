@@ -11,7 +11,7 @@
  "manifestType": "minecraftModpack",
  "manifestVersion": 1,
  "name": "NexusForge - Tensura Origins SMP",
- "version": "0.1.0-alpha.104.17",
+ "version": "0.1.0-alpha.104.19",
  "author": "NexusForge",
  "files": [
   {
@@ -1557,10 +1557,10 @@
    "fileID": 0,
    "required": true,
    "source": "nexusforge",
-   "fileName": "nexusforge-tensura-0.1.0-alpha.104.17.jar",
-   "fileLength": 6107769,
-   "url": "files/nexusforge-tensura-0.1.0-alpha.104.17.jar",
-   "sha256": "24b21b28d7d803380ec36a214a21bfcb2fb3e6ce9f6405d3f88761ff3e183952"
+   "fileName": "nexusforge-tensura-0.1.0-alpha.104.19.jar",
+   "fileLength": 6180512,
+   "url": "files/nexusforge-tensura-0.1.0-alpha.104.19.jar",
+   "sha256": "4f6df1e7a37c58e6de5ffd1990bacef82c624e00feb44323ade64c7e9f8ffe04"
   },
   {
    "projectID": 405076,
@@ -1594,10 +1594,33 @@
    "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/ZV8eL55E/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
    "sha1": "9edfc7861277ff661141304dc8216f83eacdd9af",
    "pageUrl": "https://modrinth.com/mod/no-chat-reports/version/NeoForge-1.21.1-v2.9.1"
+  },
+  {
+   "projectID": 1560818,
+   "fileID": 8245633,
+   "required": true,
+   "source": "curseforge",
+   "fileName": "tensura_trepu-1.0.0.2.jar",
+   "fileLength": 67483,
+   "url": "https://edge.forgecdn.net/files/8245/633/tensura_trepu-1.0.0.2.jar",
+   "sha1": "e94b9a81f02c36d58e07a888bf356c14871d0be5",
+   "md5": "5a4002e14a86892952a26f1de6c50e90"
+  },
+  {
+   "projectID": 1421486,
+   "fileID": 9067550,
+   "required": true,
+   "source": "curseforge",
+   "fileName": "tensura_combat_hud-neoforge-1.0.0.jar",
+   "fileLength": 1261511,
+   "url": "https://edge.forgecdn.net/files/9067/550/tensura_combat_hud-neoforge-1.0.0.jar",
+   "sha1": "1e104e0b2371d4a85837941165f0fcc017be42b0",
+   "md5": "19850ac096bccb435e82c1d94513de62"
   }
  ],
  "overrides": "overrides",
- "preservePatterns": ["config/tensura/reincarnation_config.toml", 
+ "preservePatterns": [
+  "config/tensura/reincarnation_config.toml",
   "config/fancymenu/*",
   "config/bettercombat/*",
   "config/controlling/*"

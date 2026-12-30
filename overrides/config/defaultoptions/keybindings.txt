@@ -262,3 +262,4 @@ key_key.epicfight.skill_gui:key.keyboard.keypad.6
 key_key.epicfight.lock_on:key.keyboard.keypad.decimal
 key_key.epicfight.dodge:key.mouse.5
 key_key.epicfight.emote:key.keyboard.unknown
+key_key.tensura_combat_hud.open_config:key.keyboard.k:ALT
