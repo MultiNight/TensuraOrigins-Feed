@@ -1,5 +1,5 @@
 #Magicule cost to acquire True Hero, Lord of Heroes.
-mpAcquirement = 900000.0
+mpAcquirement = 450000.0
 #Minimum EP required for courage evolution tasks.
 evolutionMinEp = 5000000.0
 #Raid wins required for the first courage trial.

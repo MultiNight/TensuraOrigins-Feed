@@ -1,5 +1,5 @@
 #Magicule Acquirement Cost.
-mpAcquirement = 1500000.0
+mpAcquirement = 750000.0
 #Percentage of magicules required to generate Spiritron Points.
 spiritronReqPercent = 60.0
 #Percentage of magicules paid if reduced.

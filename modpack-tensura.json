@@ -11,7 +11,7 @@
  "manifestType": "minecraftModpack",
  "manifestVersion": 1,
  "name": "NexusForge - Tensura Origins SMP",
- "version": "0.1.0-alpha.104.8",
+ "version": "0.1.0-alpha.104.17",
  "author": "NexusForge",
  "files": [
   {
@@ -1557,14 +1557,47 @@
    "fileID": 0,
    "required": true,
    "source": "nexusforge",
-   "fileName": "nexusforge-tensura-0.1.0-alpha.104.jar",
-   "fileLength": 6006665,
-   "url": "files/nexusforge-tensura-0.1.0-alpha.104.jar",
-   "sha256": "e35c489a60d3ea28f93b60c4135df78b04602030e7f4e5d9338760f08a05fea6"
+   "fileName": "nexusforge-tensura-0.1.0-alpha.104.17.jar",
+   "fileLength": 6107769,
+   "url": "files/nexusforge-tensura-0.1.0-alpha.104.17.jar",
+   "sha256": "24b21b28d7d803380ec36a214a21bfcb2fb3e6ce9f6405d3f88761ff3e183952"
+  },
+  {
+   "projectID": 405076,
+   "fileID": 8175609,
+   "required": true,
+   "source": "curseforge",
+   "fileName": "epic-fight-21.17.3.1.jar",
+   "fileLength": 8578288,
+   "url": "https://mediafilez.forgecdn.net/files/8175/609/epic-fight-21.17.3.1-mc1.21.1-neoforge.jar",
+   "sha1": "fb199b7bbea2fc402da28ab586e73f47e32f8fc0",
+   "md5": "b4d1d7e4c195fca39ce3a83690cdb147",
+   "pageUrl": "https://www.curseforge.com/minecraft/mc-mods/epic-fight/files/8175609"
+  },
+  {
+   "projectID": 0,
+   "fileID": 0,
+   "required": true,
+   "source": "nexusforge",
+   "fileName": "compatlink-1.3.0.jar",
+   "fileLength": 91424,
+   "url": "files/compatlink-1.3.0.jar",
+   "sha256": "69824fc98266dec2a8d00ff79f3f0ef62bf5dfcfcf08ef31346e505fd2b6ec52"
+  },
+  {
+   "projectID": 0,
+   "fileID": 0,
+   "required": true,
+   "source": "modrinth",
+   "fileName": "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+   "fileLength": 306668,
+   "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/ZV8eL55E/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+   "sha1": "9edfc7861277ff661141304dc8216f83eacdd9af",
+   "pageUrl": "https://modrinth.com/mod/no-chat-reports/version/NeoForge-1.21.1-v2.9.1"
   }
  ],
  "overrides": "overrides",
- "preservePatterns": [
+ "preservePatterns": ["config/tensura/reincarnation_config.toml", 
   "config/fancymenu/*",
   "config/bettercombat/*",
   "config/controlling/*"

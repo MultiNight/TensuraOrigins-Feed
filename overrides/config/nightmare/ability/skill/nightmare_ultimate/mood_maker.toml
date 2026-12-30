@@ -1,5 +1,5 @@
 #Magicule cost to acquire Mood Maker (evolution from Tuner).
-mpAcquirement = 500000.0
+mpAcquirement = 250000.0
 #Number of times Destiny Change must have been used to unlock evolution.
 destinyChangeUsesRequired = 100
 #Whether Mood Maker evolution is allowed.

@@ -1,5 +1,5 @@
 #Magicule obtainment cost.
-mpAcquirement = 2400000.0
+mpAcquirement = 1200000.0
 #Multidimensional Barrier max-health multiplier when not mastered.
 barrierHealthMultiplier = 4.0
 #Multidimensional Barrier max-health multiplier when mastered.

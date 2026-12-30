@@ -2,6 +2,11 @@
     "pack":  "NexusForge Tensura Origins",
     "news":  [
                  {
+                     "date":  "2026-12-30",
+                     "title":  "alpha.104.17 - Epic Fight + Olympus Relics",
+                     "body":  "Epic Fight combat mode returns (client AND server must update together): size and appearance stay correct in combat, Tensura weapons deal proper damage. Soul Memory (NUM *) stores boss/player skills. All 20 Olympus relics are usable and visible in JEI - loot from Bastion/End City/Ancient City/Nether Fortress chests. Balanced skill costs, locked items no longer vanish, raids respect claims. Server updated to alpha.104.17 - restart the launcher to update BOTH sides."
+                 },
+                 {
                      "date":  "2026-12-22",
                      "title":  "alpha.104.8 - Ramiris-100 Dungeon",
                      "body":  "The Ramiris-100 dungeon is now fully live: 11 themed floor zones with 4 room design variants per room type, chest and boss system, checkpoint and claim protection. The entrance tree now spawns near the great labyrinth tree - use /nexusforge ramiris locate to find it. Server updated to alpha.104.8 - restart the launcher to update."
@@ -34,18 +39,19 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104.8",
-                         "name":  "Tensura Origins 0.1.0-alpha.104.8",
+                         "id":  "0.1.0-alpha.104.17",
+                         "name":  "Tensura Origins 0.1.0-alpha.104.17",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.8/modpack-tensura.json",
-                         "manifestSha256":  "a30e47c6f6e0ccf29734102e63c13997190983e3cb99691559bae077e5ff7c9f",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.8/overrides",
-                         "changelog":  "alpha.104.8: Ramiris-100 dungeon complete - 4 room design variants per room type, 11 themed floor zones, chest and boss system, entrance tree placement fix, portal, checkpoints, claims and unbreakable protection.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.17/modpack-tensura.json",
+                         "manifestSha256":  "11c100e0c1b93ff8a76b2439bb04a73d2c68cea3e26e48e2a1d0240eb8bfbebd",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.17/overrides",
+                         "changelog":  "alpha.104.17: Epic Fight combat mode is back on client and server (size/appearance correct in combat, Tensura weapons deal proper damage), Soul Memory (NUM *) for storing boss/player skills, all 20 Olympus relics unlocked and visible in JEI (@olympus loot: Bastion 25%, End City 10%, Ancient City 8%, Nether Fortress 4%), balanced skill learning costs, locked-item protection (no more item loss on chunk reload/death), raid block protection inside claims. IMPORTANT: client and server must update together.",
                          "minRamMb":  8192,
-                         "releasedAt":  "2026-12-22"
+                         "releasedAt":  "2026-12-30",
+                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.17/files/overrides.zip"
                      }
                  ],
     "servers":  [

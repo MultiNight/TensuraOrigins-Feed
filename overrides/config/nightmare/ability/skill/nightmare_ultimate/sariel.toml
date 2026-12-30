@@ -1,5 +1,5 @@
 #Magicule obtainment cost.
-mpAcquirement = 500000.0
+mpAcquirement = 250000.0
 #Reconstruction cooldown after release (Tensura seconds).
 reconstructionCooldownSeconds = 5
 #Reconstruction magicule drain per second while channeling.

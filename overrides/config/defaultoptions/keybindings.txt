@@ -257,3 +257,8 @@ key_key.minecolonies.toggle_goggles:key.keyboard.unknown
 key_key.tensura_minecolonies.open_roster:key.keyboard.g
 key_key.minecolonytax.open_tax_gui:key.keyboard.unknown
 key_gui.xaero_pac_key_open_menu:key.keyboard.end
+key_key.epicfight.switch_mode:key.keyboard.keypad.7
+key_key.epicfight.skill_gui:key.keyboard.keypad.6
+key_key.epicfight.lock_on:key.keyboard.keypad.decimal
+key_key.epicfight.dodge:key.mouse.5
+key_key.epicfight.emote:key.keyboard.unknown

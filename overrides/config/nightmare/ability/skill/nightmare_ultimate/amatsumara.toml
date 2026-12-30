@@ -1,5 +1,5 @@
 #Magicule acquirement cost.
-mpAcquirement = 600000.0
+mpAcquirement = 300000.0
 #Unique item types engraved through Godly Craftsman required for evolution.
 uniqueEngravedItemRequirement = 100
 #Whether Amatsumara evolution is allowed.

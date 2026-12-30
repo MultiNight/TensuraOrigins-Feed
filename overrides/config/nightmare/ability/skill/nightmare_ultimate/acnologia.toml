@@ -1,5 +1,5 @@
 #The Cost for the Ultimate Skill: Acnologia, Lord of Ancient Times.
-mpAcquirement = 5000000.0
+mpAcquirement = 2500000.0
 #Magic Devouring - MP drain per hit (1.5% of target max MP).
 magicDevouringMpDrain = 1.5
 #Magic Devouring - MP drain per hit when mastered (3% of target max MP).

@@ -1,5 +1,5 @@
 #Magicule cost required to acquire Satanael
-mpAcquirement = 1500000.0
+mpAcquirement = 750000.0
 #Stampede: minimum Rampage level required to prevent death
 stampedeMinLevel = 15
 #Stampede: Rampage levels consumed when death is prevented

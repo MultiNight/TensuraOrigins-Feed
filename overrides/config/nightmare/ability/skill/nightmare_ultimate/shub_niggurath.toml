@@ -1,5 +1,5 @@
 #Magicule obtainment cost.
-mpAcquirement = 1200000.0
+mpAcquirement = 600000.0
 #Shub mastery rewarded when destroying a common skill memory.
 destroyMasteryCommon = 25
 #Shub mastery rewarded when destroying a unique skill memory.

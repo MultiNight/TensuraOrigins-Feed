@@ -647,12 +647,14 @@
         "tensura:falmuth_knight"
       ],
       "bosses": [
-        "tensura:orc_disaster",
-        "tensura:folgen",
-        "tensura:kyoya_tachibana",
-        "tensura:shin_ryusei",
-        "tensura:shogo_taguchi",
-        "tensura:mark_lauren"
+        "mysticism:memoires",
+        "trnightmare:sentient_boss_glenda",
+        "trnightmare:sentient_boss_arios",
+        "trnightmare:sentient_boss_mariabell_rosso",
+        "tensura:hinata_sakaguchi",
+        "trnightmare:sentient_boss_kokuyou",
+        "trnightmare:death_oni",
+        "tensura:orc_disaster"
       ],
       "rewards": [
         {
@@ -943,7 +945,6 @@
         "trnightmare:sentient_boss_gii_crimson",
         "trnightmare:sentient_boss_milim_wrath",
         "trnightmare:sentient_boss_masayuuki",
-        "trying_to_make_an_addon:zegion",
         "trnightmare:sentient_boss_frey"
       ],
       "rewards": [
@@ -1026,8 +1027,6 @@
         "trnightmare:enlightened_ogre"
       ],
       "bosses": [
-        "trnightmare:sentient_boss_velgrynd",
-        "trnightmare:sentient_boss_velzard",
         "trnightmare:ninetail",
         "trnightmare:dragon_lord",
         "trying_to_make_an_addon:zegion"

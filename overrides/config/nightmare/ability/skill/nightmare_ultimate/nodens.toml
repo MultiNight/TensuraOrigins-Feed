@@ -3,7 +3,7 @@ enableUltimateEvolution = true
 #Whether Lucifer must have analyzed Raphael Alteration for standard evolution.
 requireLuciferAlteration = true
 #Base MP cost for standard Lucifer → Nodens evolution.
-baseMpAcquirement = 3400000.0
+baseMpAcquirement = 1700000.0
 #Minimum max EP for standard path.
 minEpStandard = 4.0E7
 #Minimum max EP for alternate path.
@@ -13,7 +13,7 @@ masteredSkillsRequired = 150
 #Lucifer analyzed ultimate submodes required (standard path).
 analyzedUltimateSubmodesRequired = 8
 #Alternate path MP cost (Soul Gluttony + Skill Storage analyzed).
-alternateMpAcquirement = 1.23E7
+alternateMpAcquirement = 6150000.0
 #Max nihility from Nodens nihility bar.
 maxNihility = 100000.0
 #Learning points required for Catastrophic Eclipse mode.

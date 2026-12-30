@@ -1,5 +1,5 @@
 #Magicule acquirement cost for Aldan (registered as trnightmare:merlin).
-mpAcquirement = 1500000.0
+mpAcquirement = 750000.0
 #Whether Aldan evolution is allowed.
 enableUltimateEvolution = true
 #Required mastered spells to evolve Infinity into Aldan.

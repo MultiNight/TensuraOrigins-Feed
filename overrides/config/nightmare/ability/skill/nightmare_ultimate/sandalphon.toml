@@ -1,5 +1,5 @@
 #Magicule cost to acquire Sandalphon, Lord of Judgment.
-mpAcquirement = 500000.0
+mpAcquirement = 250000.0
 #Raid wins required for Judgment acquisition.
 raidWinsRequired = 15
 #Mastered skills required for Judgment acquisition.

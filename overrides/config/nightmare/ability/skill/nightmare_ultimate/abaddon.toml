@@ -1,5 +1,5 @@
 #Magicule cost to acquire Abaddon, King of Destruction.
-mpAcquirement = 750000.0
+mpAcquirement = 375000.0
 #Mob kills required (minecraft:global mob_kills stat).
 mobKillsRequired = 1500
 #Human kills required (Tensura existence human kill counter).

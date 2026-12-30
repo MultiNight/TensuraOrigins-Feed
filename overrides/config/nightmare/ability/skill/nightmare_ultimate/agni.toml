@@ -1,5 +1,5 @@
 #Magicule cost to acquire Agni.
-mpAcquirement = 5000000.0
+mpAcquirement = 2500000.0
 #Blaze powder uses required to evolve Raguel into Agni.
 evolutionBlazePowderEaten = 10
 #Target max EP must be below this fraction of owner max EP to instakill (has ultimate). 0.5 = 50%.

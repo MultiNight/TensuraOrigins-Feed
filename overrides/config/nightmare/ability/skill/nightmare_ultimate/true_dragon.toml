@@ -1,5 +1,5 @@
 #Magicule cost to acquire a True Dragon ultimate (unused — granted via Inner World bond).
-mpAcquirement = 1000000.0
+mpAcquirement = 500000.0
 #Base seconds to hold summon before human-form clone appears.
 baseSummonHoldSeconds = 60
 #Seconds removed from summon hold per 100 skill mastery.

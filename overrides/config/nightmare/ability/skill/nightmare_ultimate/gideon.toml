@@ -1,5 +1,5 @@
 #The Cost for the Ultimate Skill: Gideon, Queen of the Earth.
-mpAcquirement = 600000.0
+mpAcquirement = 300000.0
 #Whether Gideon, Queen of the Earth can be obtained naturally.
 enableUltimateEvolution = true
 #Minimum EP to evolve Creation into Gideon, Queen of the Earth.

@@ -1,5 +1,5 @@
 #Magicule cost to acquire Yaoyorozu, Shrine Maiden of Guidance.
-mpAcquirement = 2000000.0
+mpAcquirement = 1000000.0
 #Whether Yaoyorozu evolution is allowed.
 enableUltimateEvolution = true
 #Learning bonus granted while the skill is toggled on.

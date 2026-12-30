@@ -1,5 +1,5 @@
 #Magicule obtainment cost.
-mpAcquirement = 900000.0
+mpAcquirement = 450000.0
 #Absolute Superiority magic cost modifier (ADD_MULTIPLIED_TOTAL).
 absoluteSuperiorityMagicCostModifier = -0.5
 #Complete Concealment critical attack chance bonus.

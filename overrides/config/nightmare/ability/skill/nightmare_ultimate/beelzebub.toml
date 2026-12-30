@@ -1,5 +1,5 @@
 #Magicule cost to acquire Beelzebub (evolution from Gourmet + Guardian).
-mpAcquirement = 120000.0
+mpAcquirement = 60000.0
 #Total damage taken required for evolution.
 damageTakenRequired = 100000.0
 #Subordinates required for evolution.

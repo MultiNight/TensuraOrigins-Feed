@@ -1,5 +1,5 @@
 #Magicule cost required to acquire Tsukiyomi.
-mpAcquirement = 600000.0
+mpAcquirement = 300000.0
 #Magicule cost of Instant Kill.
 killMagiculeCost = 30000.0
 #Instant Kill damage (unmastered).

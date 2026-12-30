@@ -1,6 +1,6 @@
 [Butcher]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 40000.0
+	mpAcquirement = 80000.0
 	#The magicule cost of the Heighten mode.
 	heightenCost = 1500.0
 	#The magicule cost of the Rupture mode.
@@ -22,7 +22,7 @@
 
 [Captivator]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 30000.0
+	mpAcquirement = 60000.0
 	#Magicule cost of Performance mode.
 	mpPerformanceCost = 250.0
 	#The cooldown of the Performance mode in seconds.
@@ -48,7 +48,7 @@
 
 [Coalescence]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 45000.0
+	mpAcquirement = 90000.0
 	#The magicule cost of the Fixation mode.
 	fixationCost = 1000.0
 	#The range of the Fixation mode in blocks.
@@ -94,7 +94,7 @@
 
 [Constant]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 20000.0
+	mpAcquirement = 40000.0
 	#Magicule cost of the Constant: Health mode.
 	constantHealthCost = 1000.0
 	#Magicule cost of the Constant: Health mode that drains every second (20 ticks).
@@ -138,7 +138,7 @@
 
 [Corroder]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 12500.0
+	mpAcquirement = 25000.0
 	#The level of Corrosion you apply when performing a melee attack when the skill is in slot.
 	meleeCorrosionLevel = 2
 	#The level of Corrosion you apply when performing a melee attack when the skill is mastered and in slot.
@@ -176,7 +176,7 @@
 
 [Crasher]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 22500.0
+	mpAcquirement = 45000.0
 	#The magicule cost of the Destroyer Haki mode, taken every 10 ticks.
 	destroyerHakiCost = 250.0
 	#The radius in blocks of the Destroyer Haki mode.
@@ -210,7 +210,7 @@
 
 [Cultivator]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 40000.0
+	mpAcquirement = 80000.0
 	#The physical attack damage boost when in Slot.
 	attackBoost = 50.0
 	#The physical attack damage boost when in Slot with mastery.
@@ -248,7 +248,7 @@
 
 [Dreamer]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 30000.0
+	mpAcquirement = 60000.0
 	#The percentage of magicules that will be recovered every 5 seconds.
 	magiculeRecovery = 0.5
 	#The percentage of magicules that will be recovered every 5 seconds when the skill is mastered.
@@ -300,7 +300,7 @@
 
 [Engineer]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 25000.0
+	mpAcquirement = 50000.0
 	#The magicule cost of the Build mode when placing a Sentry.
 	buildSentryCost = 500.0
 	#The magicule cost of the Build mode when placing a Sentry, when the skill is mastered.
@@ -358,7 +358,7 @@
 
 [Gardener]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 20000.0
+	mpAcquirement = 40000.0
 	#The magicules taken every 5 seconds for the Crop Mastery passive.
 	cropMasteryCost = 100.0
 	#The chance for a crop to grow to the next stage every 5 seconds when Crop Mastery is triggered.
@@ -416,7 +416,7 @@
 
 [HiddenRuler]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 25000.0
+	mpAcquirement = 50000.0
 	#The Magicule cost of Hidden Ruler's toggled passive.
 	vanishMagiculeCost = 50.0
 	#The Aura cost of Hidden Ruler's toggled passive.
@@ -464,7 +464,7 @@
 
 [Jinchuriki]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 47500.0
+	mpAcquirement = 95000.0
 	#The EP gain increase the user receives while the skill is toggled on.
 	epGainIncrease = 6
 	#The EP gain increase the user receives while the skill is toggled on when the skill is mastered.
@@ -516,7 +516,7 @@
 	#Amount of Dragon Essence needed to be consumed for acquisition.
 	dragonEssenceAmount = 10
 	#Magicule Acquirement Cost.
-	mpAcquirement = 32300.0
+	mpAcquirement = 64600.0
 	#Pressure Effect Duration in Seconds
 	pressureEffectDuration = 30
 	#Pressure Cost Multiplier.
@@ -562,7 +562,7 @@
 
 [Looter]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 25000.0
+	mpAcquirement = 50000.0
 	#Targeting range in blocks for turning a soul into a shadow.
 	range = 5.0
 	#The radius in blocks of the Return mode of Shadow Storage.
@@ -570,7 +570,7 @@
 
 [Malleable]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 25000.0
+	mpAcquirement = 50000.0
 	#The bonus learning points gained towards Earth-type abilities AND Resist-type skills when the skill is toggled on.
 	learningPoint = 4
 	#The bonus mastery points gained towards Earth-type abilities AND Resist-type skills when the skill is toggled on.
@@ -614,7 +614,7 @@
 
 [Melancholy]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 50000.0
+	mpAcquirement = 100000.0
 	#Flat magicule cost when using Melancholy (per press/activation).
 	magiculeCost = 750.0
 	#Default targeting range in blocks for Gust.
@@ -668,7 +668,7 @@
 
 [Phaser]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 36000.0
+	mpAcquirement = 72000.0
 	#The level of presence sense gained when toggling on the skill.
 	presenceSense = 2.0
 	#The Magicule cost of the Eye of Insight passive.
@@ -704,7 +704,7 @@
 
 [Provider]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 42500.0
+	mpAcquirement = 85000.0
 	#The initial magicule cost of Provider's Generosity Halo when it is summoned.
 	generosityHaloCost = 1000.0
 	#The magicule cost of Provider's Generosity Halo every subsequent second it is summoned.
@@ -776,7 +776,7 @@
 
 [Repeater]
 	#Magicule Acquirement Cost
-	mpAcquirement = 37500.0
+	mpAcquirement = 75000.0
 	#How long should Recursion Depth last, in ticks (seconds x 20).
 	recursionDepthTimer = 100
 	#The cooldown of the Recursion Depth mode.
@@ -794,7 +794,7 @@
 	#Amount of Dragon Essence needed to be consumed for acquisition.
 	dragonEssenceAmount = 10
 	#Magicule Acquirement Cost.
-	mpAcquirement = 32150.0
+	mpAcquirement = 64300.0
 	#The amount to boost Flame Damage by.
 	flameBoostAmount = 1.5
 	#MP Cost of Blue Flare.
@@ -838,7 +838,7 @@
 
 [Restricted]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 10000.0
+	mpAcquirement = 20000.0
 	#Damage multiplier of Battlewills.
 	battlewillMultiplier = 5.0
 	#Damage multiplier of Physical Attacks.
@@ -870,13 +870,13 @@
 
 [Saint]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 37500.0
+	mpAcquirement = 75000.0
 	#The Magicule cost of the Compassion passive.
 	compassionCost = 10000.0
 
 [Scholar]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 17500.0
+	mpAcquirement = 35000.0
 	#The bonus number of learning point to gain when toggled.
 	learningPoint = 6.0
 	#The bonus number of mastery point to gain when toggled.
@@ -908,7 +908,7 @@
 
 [Spiritualist]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 40000.0
+	mpAcquirement = 80000.0
 	#Magicule cost of the Summon Scythe mode.
 	summonScytheCost = 500.0
 	#Magicule cost of the Carve mode.
@@ -922,7 +922,7 @@
 
 [Stagnator]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 25000.0
+	mpAcquirement = 50000.0
 	#The magicule cost of the Stagnate Aura mode, taken every 10 ticks.
 	stagnateAuraCost = 250.0
 	#The radius in blocks of the Stagnate Aura mode.
@@ -950,7 +950,7 @@
 
 [Subjugator]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 47500.0
+	mpAcquirement = 95000.0
 	#The step in loyalty points that is accounted for whenever the user is to gain more damage reduction from the passive.
 	unbreakableDefenseStep = 2000
 	#The percentage of damage reduction you gain every time you gain a multiple of the above value. (Please do it in decimal notation and not percentage notation.)
@@ -998,7 +998,7 @@
 
 [TheBalance]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 17500.0
+	mpAcquirement = 35000.0
 	#Flat magicule cost per activation.
 	magiculeCost = 500.0
 	#Targeting range in blocks for TheBalance activation.
@@ -1012,7 +1012,7 @@
 
 [VictoriousHarbinger]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 40000.0
+	mpAcquirement = 80000.0
 	#The magicule cost of the Might mode, taken every 10 ticks.
 	mightCost = 2000.0
 	#The Cooldown of the Might mode
@@ -1034,7 +1034,7 @@
 	#Amount of Lightning Strikes needed to be consumed for acquisition.
 	lightningEssenceAmount = 10
 	#Magicule Acquirement Cost.
-	mpAcquirement = 32200.0
+	mpAcquirement = 64400.0
 	#Amount to boost Lightning Damage by.
 	lightningBoostAmount = 1.5
 	#MP Cost of Bolt Strike Mode.
@@ -1078,7 +1078,7 @@
 
 [Gatekeeper]
 	#Magicule Acquirement Cost.
-	mpAcquirement = 42500.0
+	mpAcquirement = 85000.0
 	#The range in blocks of the Enkidu mode.
 	enkiduRange = 10
 	#The magicule cost of the Enkidu mode.

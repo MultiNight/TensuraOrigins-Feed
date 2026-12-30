@@ -1,5 +1,5 @@
 #Magicule cost to acquire Hastur, Lord of Star Wind.
-mpAcquirement = 550000.0
+mpAcquirement = 275000.0
 #Chant speed bonus while Thought Acceleration mode is toggled (Tensura Thought Accel uses +2 for x3).
 chantSpeedBonus = 2.0
 #Movement speed bonus while Thought Acceleration is toggled.

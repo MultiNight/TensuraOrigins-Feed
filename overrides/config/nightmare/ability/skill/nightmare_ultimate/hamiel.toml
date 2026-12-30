@@ -1,5 +1,5 @@
 #Magicule Acquirement Cost.
-mpAcquirement = 900000.0
+mpAcquirement = 450000.0
 #Magicule Cost multiplier for Infinite Regeneration.
 regenCostMultiplier = 0.33000001311302185
 #Damage Multiplier for offense defense swap.

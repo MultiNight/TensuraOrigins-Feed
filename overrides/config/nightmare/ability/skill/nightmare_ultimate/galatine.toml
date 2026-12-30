@@ -1,5 +1,5 @@
 #Magicule cost to acquire Galatine.
-mpAcquirement = 4500000.0
+mpAcquirement = 2250000.0
 #Whether Sunshine can evolve into Galatine.
 enableUltimateEvolution = true
 #Minimum max EP required to evolve Sunshine into Galatine.

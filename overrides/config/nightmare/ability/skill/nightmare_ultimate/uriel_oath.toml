@@ -1,5 +1,5 @@
 #Magicule cost to acquire Uriel Lord of Oath.
-mpAcquirement = 1500000.0
+mpAcquirement = 750000.0
 #Law degradation bonus while toggled.
 lawPower = 1.0
 #Law degradation bonus while toggled at high EP.

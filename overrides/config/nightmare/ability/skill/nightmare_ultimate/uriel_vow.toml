@@ -1,5 +1,5 @@
 #Magicule cost to acquire Uriel Lord of Vow.
-mpAcquirement = 1750000.0
+mpAcquirement = 875000.0
 #Absolute Guard MP cost per 1 blocked damage.
 guardMpPerDamage = 15.0
 #Attackers with EP >= owner EP * this can bypass Absolute Guard.

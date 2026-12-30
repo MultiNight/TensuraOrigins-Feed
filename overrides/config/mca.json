@@ -274,7 +274,6 @@
   "playerRendererBlacklist": {
     "firstperson": "arms",
     "morph": "arms",
-    "epicfight": "all",
     "firstpersonmod": "arms"
   },
   "taxesMap": {

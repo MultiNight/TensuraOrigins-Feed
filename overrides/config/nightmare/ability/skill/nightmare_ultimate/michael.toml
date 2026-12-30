@@ -1,5 +1,5 @@
 #Magicule obtainment cost.
-mpAcquirement = 900000.0
+mpAcquirement = 450000.0
 #Castle Guard minimum subordinate count required.
 castleGuardRequiredSubordinates = 3
 #Castle Guard active duration (ticks).

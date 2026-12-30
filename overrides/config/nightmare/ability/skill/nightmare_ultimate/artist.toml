@@ -1,5 +1,5 @@
 #Magicule cost to acquire Artist (evolution from Imitator).
-mpAcquirement = 750000.0
+mpAcquirement = 375000.0
 #Catalog entries required to evolve Imitator into Artist.
 evolutionCatalogRequired = 30
 #Whether Artist evolution is allowed.

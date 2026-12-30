@@ -1,5 +1,5 @@
 #Magicule acquirement cost for Solomon, King of the Ars Goetia.
-mpAcquirement = 3500000.0
+mpAcquirement = 1750000.0
 #Whether Lemegeton can evolve into Solomon.
 enableUltimateEvolution = true
 #Mastered spells required to evolve Lemegeton into Solomon.

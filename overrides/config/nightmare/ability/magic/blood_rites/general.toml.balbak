@@ -1,4 +1,0 @@
-#If false, a blood rite fails instead of letting its health cost kill the caster.
-selfDamageCanKill = false
-#Damage multiplier for every blood rite once that rite is mastered.
-masteredDamageMultiplier = 1.25

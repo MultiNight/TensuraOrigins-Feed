@@ -1,5 +1,5 @@
 #Magicule Acquirement Cost.
-mpAcquirement = 300000.0
+mpAcquirement = 150000.0
 #EP percentage targets must be below to use Dominate Death
 dominatePercentage = 90.0
 #Dominate Death Duration in minutes, halved if resisted.

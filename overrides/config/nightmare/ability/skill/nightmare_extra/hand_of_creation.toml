@@ -1,5 +1,5 @@
 #Magicule Acquirement Cost.
-mpAcquirement = 50000.0
+mpAcquirement = 25000.0
 #Percentage of max Magicules restored per second by Energy Engine (unmastered).
 furnaceRestorePercent = 0.05
 #Percentage of max Magicules restored per second by Energy Engine (mastered).

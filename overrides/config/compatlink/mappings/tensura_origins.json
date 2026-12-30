@@ -1,0 +1,2986 @@
+{
+  "format": 1,
+  "backend": "epicfight",
+  "weapons": [
+    {
+      "target": "gearevolution:amphithere_macuahuitl",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:awakened_lichblade",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:blade_of_the_kensei",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:bloodwake",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:bow",
+      "preset": "epicfight:bow"
+    },
+    {
+      "target": "gearevolution:bramblethorn",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:brimstone_claymore",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:caelestis",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:chompolotl",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:copper_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:copper_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:crossbow",
+      "preset": "epicfight:crossbow"
+    },
+    {
+      "target": "gearevolution:decaying_relic",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:diamond_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:diamond_chakram",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:diamond_claymore",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:diamond_cutlass",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:diamond_glaive",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:diamond_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:diamond_greataxe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:diamond_greathammer",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:diamond_halberd",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:diamond_kanabo",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:diamond_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "gearevolution:diamond_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:diamond_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "gearevolution:diamond_longsword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "gearevolution:diamond_naginata",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:diamond_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:diamond_rapier",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:diamond_sai",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:diamond_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:diamond_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:diamond_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:diamond_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:diamond_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:diamond_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "gearevolution:diamond_tanto",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:diamond_tetsubo",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:diamond_twinblade",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:diamond_warglaive",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:diamond_yari",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:dormant_relic",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:dragonbone_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:dragonbone_bow",
+      "preset": "epicfight:bow"
+    },
+    {
+      "target": "gearevolution:dragonbone_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:dragonbone_sword_fire",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:dragonbone_sword_ice",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:dragonbone_sword_lightning",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:dragonsteel_fire_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:dragonsteel_fire_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:dragonsteel_ice_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:dragonsteel_ice_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:dragonsteel_lightning_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:dragonsteel_lightning_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:dread_knight_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:dread_queen_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:dread_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:dreadtide",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:dreadwhisper",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:emberblade",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:emberlash",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:enigma",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:fishing_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:flamewind",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:frostfall",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:ghost_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:gloampiercer",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:gold_chakram",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:gold_claymore",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:gold_cutlass",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:gold_glaive",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:gold_greataxe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:gold_greathammer",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:gold_halberd",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:gold_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "gearevolution:gold_longsword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "gearevolution:gold_rapier",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:gold_sai",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:gold_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:gold_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:gold_twinblade",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:gold_warglaive",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:golden_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:golden_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:golden_kanabo",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:golden_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "gearevolution:golden_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:golden_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "gearevolution:golden_naginata",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:golden_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:golden_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:golden_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:golden_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:golden_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:golden_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:golden_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "gearevolution:golden_tanto",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:golden_tetsubo",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:golden_yari",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:harbinger",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:hearthflame",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:hippocampus_slapper",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:hippogryph_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:hiveheart",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:icewhisper",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:ionbound_stormscale",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:iron_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:iron_chakram",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:iron_claymore",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:iron_cutlass",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:iron_glaive",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:iron_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:iron_greataxe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:iron_greathammer",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:iron_halberd",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:iron_kanabo",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:iron_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "gearevolution:iron_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:iron_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "gearevolution:iron_longsword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "gearevolution:iron_naginata",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:iron_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:iron_rapier",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:iron_sai",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:iron_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:iron_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:iron_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:iron_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:iron_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:iron_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "gearevolution:iron_tanto",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:iron_tetsubo",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:iron_twinblade",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:iron_warglaive",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:iron_yari",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:kanabo_of_otakemaru",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:livyatan",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:long_bow",
+      "preset": "epicfight:bow"
+    },
+    {
+      "target": "gearevolution:long_spider_bow",
+      "preset": "epicfight:bow"
+    },
+    {
+      "target": "gearevolution:magiblade",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:magiscythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:magispear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:mjolnir",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:molten_edge",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:naginata_of_the_nobushi",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:netherite_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:netherite_blade_of_the_kensei",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:netherite_chakram",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:netherite_claymore",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:netherite_cutlass",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:netherite_glaive",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:netherite_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:netherite_greataxe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:netherite_greathammer",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:netherite_halberd",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:netherite_kanabo",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:netherite_kanabo_of_otakemaru",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:netherite_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "gearevolution:netherite_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:netherite_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "gearevolution:netherite_longsword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "gearevolution:netherite_naginata",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:netherite_naginata_of_the_nobushi",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:netherite_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:netherite_odachi_of_the_shugodai",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:netherite_rapier",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:netherite_sai",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:netherite_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:netherite_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:netherite_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:netherite_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:netherite_splitting_axe_of_kintaro",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:netherite_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:netherite_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "gearevolution:netherite_tanto",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:netherite_tanto_of_tamatori_hime",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:netherite_tetsubo",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:netherite_tetsubo_of_the_hatamoto",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:netherite_twinblade",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:netherite_warglaive",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:netherite_yari",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:netherite_yari_of_the_taisho",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:odachi_of_the_shugodai",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:ribboncleaver",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:riftmane",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:righteous_relic",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:runic_chakram",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:runic_claymore",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:runic_cutlass",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:runic_glaive",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:runic_greataxe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:runic_greathammer",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:runic_halberd",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:runic_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "gearevolution:runic_longsword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "gearevolution:runic_rapier",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:runic_sai",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:runic_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:runic_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:runic_twinblade",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:runic_warglaive",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:shadowsting",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:short_bow",
+      "preset": "epicfight:bow"
+    },
+    {
+      "target": "gearevolution:short_spider_bow",
+      "preset": "epicfight:bow"
+    },
+    {
+      "target": "gearevolution:silver_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:silver_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:silver_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "gearevolution:silver_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:silver_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "gearevolution:silver_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:silver_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:silver_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:silver_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:silver_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:silver_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:silver_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "gearevolution:slumbering_lichblade",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:soulkeeper",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:soulpyre",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:soulrender",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:soulstalker",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:soulstealer",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:spider_bow",
+      "preset": "epicfight:bow"
+    },
+    {
+      "target": "gearevolution:splitting_axe_of_kintaro",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:stars_edge",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:stone_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:stone_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:stone_kanabo",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:stone_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "gearevolution:stone_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:stone_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "gearevolution:stone_naginata",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:stone_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:stone_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:stone_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:stone_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:stone_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:stone_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:stone_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "gearevolution:stone_tanto",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:stone_tetsubo",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:stone_yari",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:stormbringer",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:storms_edge",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:stormscale",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:stymphalian_bird_dagger",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:sunfire",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:sword_on_a_stick",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:tainted_relic",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:tanto_of_tamatori_hime",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:tempest",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:tetsubo_of_the_hatamoto",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:the_devourer",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:thunderbrand",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:tide_trident",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:toxic_longsword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "gearevolution:trident",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:twisted_blade",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:waking_lichblade",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:war_bow",
+      "preset": "epicfight:bow"
+    },
+    {
+      "target": "gearevolution:watcher_claymore",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:watching_warglaive",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:whisperwind",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:wickpiercer",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:wooden_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:wooden_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:wooden_kanabo",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:wooden_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "gearevolution:wooden_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:wooden_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "gearevolution:wooden_naginata",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:wooden_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:wooden_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "gearevolution:wooden_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:wooden_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:wooden_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:wooden_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:wooden_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "gearevolution:wooden_tanto",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:wooden_tetsubo",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "gearevolution:wooden_yari",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "gearevolution:wraithfang",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "gearevolution:wraithmaw",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "gearevolution:yari_of_the_taisho",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "mysticism:axiom",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "mysticism:ritual_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "mysticism:waltz",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:adamantite_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "tensura:adamantite_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:adamantite_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "tensura:adamantite_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:adamantite_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "tensura:adamantite_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:adamantite_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:adamantite_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:adamantite_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:adamantite_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:adamantite_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:adamantite_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "tensura:ancient_runic_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:ant_crossbow",
+      "preset": "epicfight:crossbow"
+    },
+    {
+      "target": "tensura:armorsaurus_gauntlet",
+      "preset": "epicfight:fist"
+    },
+    {
+      "target": "tensura:astral_edge",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:beast_horn_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:blade_tiger_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:centipede_dagger",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:dead_end_rainbow",
+      "preset": "epicfight:bow"
+    },
+    {
+      "target": "tensura:dragon_knuckle",
+      "preset": "epicfight:fist"
+    },
+    {
+      "target": "tensura:fenrir_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:high_magisteel_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "tensura:high_magisteel_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:high_magisteel_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "tensura:high_magisteel_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:high_magisteel_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "tensura:high_magisteel_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:high_magisteel_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:high_magisteel_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:high_magisteel_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:high_magisteel_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:high_magisteel_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:high_magisteel_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "tensura:hihiirokane_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "tensura:hihiirokane_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:hihiirokane_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "tensura:hihiirokane_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:hihiirokane_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "tensura:hihiirokane_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:hihiirokane_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:hihiirokane_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:hihiirokane_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:hihiirokane_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:hihiirokane_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:hihiirokane_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "tensura:ice_blade",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:kanabo",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "tensura:long_spider_bow",
+      "preset": "epicfight:bow"
+    },
+    {
+      "target": "tensura:low_magisteel_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "tensura:low_magisteel_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:low_magisteel_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "tensura:low_magisteel_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:low_magisteel_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "tensura:low_magisteel_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:low_magisteel_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:low_magisteel_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:low_magisteel_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:low_magisteel_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:low_magisteel_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:low_magisteel_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "tensura:meat_crusher",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "tensura:mithril_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "tensura:mithril_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:mithril_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "tensura:mithril_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:mithril_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "tensura:mithril_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:mithril_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:mithril_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:mithril_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:mithril_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:mithril_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:mithril_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "tensura:moonlight",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:mythical_runic_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:orichalcum_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "tensura:orichalcum_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:orichalcum_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "tensura:orichalcum_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:orichalcum_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "tensura:orichalcum_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:orichalcum_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:orichalcum_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:orichalcum_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:orichalcum_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:orichalcum_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:orichalcum_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "tensura:pure_magisteel_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "tensura:pure_magisteel_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:pure_magisteel_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "tensura:pure_magisteel_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:pure_magisteel_kunai",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:pure_magisteel_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "tensura:pure_magisteel_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:pure_magisteel_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:pure_magisteel_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:pure_magisteel_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:pure_magisteel_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:pure_magisteel_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:pure_magisteel_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "tensura:renewed_runic_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:ruhk",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:short_spider_bow",
+      "preset": "epicfight:bow"
+    },
+    {
+      "target": "tensura:silver_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "tensura:silver_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:silver_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "tensura:silver_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:silver_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "tensura:silver_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:silver_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:silver_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:silver_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:silver_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:silver_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:silver_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "tensura:spatial_blade",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:spider_bow",
+      "preset": "epicfight:bow"
+    },
+    {
+      "target": "tensura:spider_dagger",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:tempest_scale_knife",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:tempest_scale_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:unicorn_horn_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:void_edge",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:vortex_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:war_spider_bow",
+      "preset": "epicfight:bow"
+    },
+    {
+      "target": "tensura_minecolonies:absolute_annihilator",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura_minecolonies:masterwork_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "tensura_minecolonies:masterwork_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura_minecolonies:masterwork_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "tensura_minecolonies:masterwork_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura_minecolonies:masterwork_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "tensura_minecolonies:masterwork_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura_minecolonies:masterwork_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura_minecolonies:masterwork_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura_minecolonies:masterwork_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura_minecolonies:masterwork_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura_minecolonies:masterwork_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura_minecolonies:masterwork_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "tensura_neb:night_rose",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura_neb:white_tiger_azure_dragon_halberd",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura_olympus:artemis_bow",
+      "preset": "epicfight:bow"
+    },
+    {
+      "target": "tensura_olympus:blade_of_tartarus",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura_olympus:crescents_of_selene",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura_olympus:fang_of_nyx",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura_olympus:fists_of_atlas",
+      "preset": "epicfight:fist"
+    },
+    {
+      "target": "tensura_olympus:harpe_of_kronos",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura_olympus:lance_of_bellerophon",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trnightmare:ark",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:ashbrand_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "trnightmare:bijou_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "trnightmare:cinderveil_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:courechouse",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:crescent_rose",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:crownforge_blade",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:dawn_maker",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:dawnward_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:divine_axe_rhitta",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trnightmare:double_bow_herritt",
+      "preset": "epicfight:bow"
+    },
+    {
+      "target": "trnightmare:dreadmaw_greatblade",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:emberheart_hammer",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trnightmare:ginnungagap",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:hellforged_battleaxe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trnightmare:hellforged_dagger",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trnightmare:hellforged_greatsword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:hellforged_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "trnightmare:hellforged_longsword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "trnightmare:hellforged_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:hellforged_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trnightmare:hellforged_warhammer",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trnightmare:hourkeeper_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:ironbound_battleaxe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trnightmare:ironbound_dagger",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trnightmare:ironbound_greatsword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:ironbound_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "trnightmare:ironbound_longsword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "trnightmare:ironbound_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:ironbound_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trnightmare:ironbound_warhammer",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trnightmare:jackal",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:lostvayne_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:memory",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:momon_crescent_greatsword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:momon_greatsword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:moonsilver_battleaxe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trnightmare:moonsilver_dagger",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trnightmare:moonsilver_greatsword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:moonsilver_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "trnightmare:moonsilver_longsword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "trnightmare:moonsilver_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:moonsilver_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trnightmare:moonsilver_warhammer",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trnightmare:morning_star_aldan",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_akhilleus_kosmos",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_angra_mainyu",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_arondight",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_balmung",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_durandal",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_excalibur_lionheart",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_excalibur_phantasm",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_fragarach",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_gae_bolg",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_gae_buidhe",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_gae_dearg",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_god_blade",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_god_force",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_harpe",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_harpe_medusa",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_jeweled_sword_zelretch",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_lord_camelot",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_merodach",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_muramasa_phantasm",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_namtar",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_rho_aias",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_rule_breaker",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_spear_of_selection",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_tawrich",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_tawrich_zarich",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_true_nine_lives",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_wyrm_gate",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trnightmare:noble_phantasm_zarich",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:quietwood_cane_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:runeforged_battleaxe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trnightmare:runeforged_dagger",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trnightmare:runeforged_greatsword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:runeforged_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "trnightmare:runeforged_longsword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "trnightmare:runeforged_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:runeforged_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trnightmare:runeforged_warhammer",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trnightmare:seraphic_battleaxe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trnightmare:seraphic_dagger",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trnightmare:seraphic_greatsword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:seraphic_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "trnightmare:seraphic_longsword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "trnightmare:seraphic_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:seraphic_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trnightmare:seraphic_warhammer",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trnightmare:skyrider_lance",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trnightmare:the_asura",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:threadshade_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:thunderveil_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "trnightmare:voidsteel_battleaxe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trnightmare:voidsteel_dagger",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trnightmare:voidsteel_greatsword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:voidsteel_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "trnightmare:voidsteel_longsword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "trnightmare:voidsteel_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:voidsteel_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trnightmare:voidsteel_warhammer",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trnightmare:vortex_vanquisher",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:vowbound_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:war_hammer_gideon",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trorigins:dragotite_abyss_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trorigins:dragotite_abyss_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_abyss_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "trorigins:dragotite_abyss_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trorigins:dragotite_abyss_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "trorigins:dragotite_abyss_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_abyss_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_abyss_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trorigins:dragotite_abyss_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trorigins:dragotite_abyss_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trorigins:dragotite_abyss_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trorigins:dragotite_abyss_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "trorigins:dragotite_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trorigins:dragotite_earth_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trorigins:dragotite_earth_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_earth_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "trorigins:dragotite_earth_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trorigins:dragotite_earth_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "trorigins:dragotite_earth_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_earth_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_earth_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trorigins:dragotite_earth_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trorigins:dragotite_earth_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trorigins:dragotite_earth_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trorigins:dragotite_earth_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "trorigins:dragotite_frost_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trorigins:dragotite_frost_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_frost_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "trorigins:dragotite_frost_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trorigins:dragotite_frost_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "trorigins:dragotite_frost_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_frost_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_frost_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trorigins:dragotite_frost_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trorigins:dragotite_frost_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trorigins:dragotite_frost_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trorigins:dragotite_frost_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "trorigins:dragotite_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "trorigins:dragotite_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trorigins:dragotite_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "trorigins:dragotite_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_scorch_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trorigins:dragotite_scorch_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_scorch_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "trorigins:dragotite_scorch_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trorigins:dragotite_scorch_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "trorigins:dragotite_scorch_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_scorch_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_scorch_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trorigins:dragotite_scorch_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trorigins:dragotite_scorch_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trorigins:dragotite_scorch_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trorigins:dragotite_scorch_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "trorigins:dragotite_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trorigins:dragotite_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trorigins:dragotite_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trorigins:dragotite_star_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trorigins:dragotite_star_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_star_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "trorigins:dragotite_star_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trorigins:dragotite_star_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "trorigins:dragotite_star_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_star_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_star_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trorigins:dragotite_star_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trorigins:dragotite_star_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trorigins:dragotite_star_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trorigins:dragotite_star_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "trorigins:dragotite_storm_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "trorigins:dragotite_storm_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_storm_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "trorigins:dragotite_storm_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trorigins:dragotite_storm_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "trorigins:dragotite_storm_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_storm_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trorigins:dragotite_storm_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trorigins:dragotite_storm_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "trorigins:dragotite_storm_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trorigins:dragotite_storm_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trorigins:dragotite_storm_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "trorigins:dragotite_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trorigins:dragotite_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "create:cardboard_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "elitetensura:ancient_runic_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "elitetensura:black_sword_master",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "elitetensura:fenrir_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "elitetensura:golden_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "elitetensura:mythical_runic_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "elitetensura:renewed_runic_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "farmersdelight:diamond_knife",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "farmersdelight:flint_knife",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "farmersdelight:golden_knife",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "farmersdelight:iron_knife",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "farmersdelight:netherite_knife",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "mca:scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "minecolonies:spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "silentgear:axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "silentgear:crude_hammer",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "silentgear:crude_knife",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "silentgear:dagger",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "silentgear:hammer",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "silentgear:katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "silentgear:knife",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "silentgear:mace",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "silentgear:prospector_hammer",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "silentgear:sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "silentgear:spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "silentgear:sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "silentgear:trident",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tenmetalworks:alienium_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "tenmetalworks:alienium_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tenmetalworks:dragotite_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "tenmetalworks:dragotite_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tenmetalworks:silvium_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "tenmetalworks:spiritium_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "tenmetalworks:spiritium_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tenmetalworks:starheart_axe",
+      "preset": "epicfight:axe"
+    },
+    {
+      "target": "tenmetalworks:starheart_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:diamond_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:diamond_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "tensura:diamond_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:diamond_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "tensura:diamond_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:diamond_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:diamond_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:diamond_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:diamond_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:diamond_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "tensura:golden_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:golden_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "tensura:golden_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:golden_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "tensura:golden_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:golden_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:golden_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:golden_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:golden_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:golden_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "tensura:iron_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:iron_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "tensura:iron_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:iron_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "tensura:iron_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:iron_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:iron_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:iron_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:iron_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:iron_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "tensura:netherite_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:netherite_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "tensura:netherite_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:netherite_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "tensura:netherite_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:netherite_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:netherite_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:netherite_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:netherite_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:netherite_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "tensura:severer_blade",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:stone_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:stone_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "tensura:stone_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:stone_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "tensura:stone_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:stone_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:stone_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:stone_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:stone_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:stone_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "tensura:wooden_great_sword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:wooden_katana",
+      "preset": "epicfight:uchigatana"
+    },
+    {
+      "target": "tensura:wooden_kodachi",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:wooden_long_sword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "tensura:wooden_odachi",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:wooden_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "tensura:wooden_short_sword",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:wooden_sickle",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:wooden_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "tensura:wooden_tachi",
+      "preset": "epicfight:tachi"
+    },
+    {
+      "target": "trnightmare:atropos_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:baal_sword",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:blood_greatsword",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:blood_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:blood_spear",
+      "preset": "epicfight:spear"
+    },
+    {
+      "target": "trnightmare:chaos_saber",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:frozen_longsword",
+      "preset": "epicfight:longsword"
+    },
+    {
+      "target": "trnightmare:frozen_scythe",
+      "preset": "epicfight:greatsword"
+    },
+    {
+      "target": "trnightmare:sermon_blade_adamantite",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:sermon_blade_high_magisteel",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:sermon_blade_low_magisteel",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:sermon_blade_mithril",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:sermon_blade_orichalcum",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:sermon_blade_pure_magisteel",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "elitetensura:golden_staff",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "mctradepost:companion_staff",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:high_magic_staff",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:kunai",
+      "preset": "epicfight:dagger"
+    },
+    {
+      "target": "tensura:low_magic_staff",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:medium_magic_staff",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "tensura:slime_staff",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:fern_staff",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:frieren_staff",
+      "preset": "epicfight:sword"
+    },
+    {
+      "target": "trnightmare:megumin_staff",
+      "preset": "epicfight:sword"
+    }
+  ]
+}
