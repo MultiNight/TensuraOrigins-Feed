@@ -3,6 +3,11 @@
     "news":  [
                  {
                      "date":  "2026-12-31",
+                     "title":  "alpha.104.23 - Everyone Comes Home",
+                     "body":  "Rimuru, Shion, Shuna, Souei, Hakurou and many more now live in Tempest. King Gazel, Treyni, Clayman, Mjurran, Youm and Kagali have moved to their homes too. Veldora is a free friend who protects Tempest instead of following you around. Server updated to alpha.104.23 - restart the launcher to update."
+                 },
+                 {
+                     "date":  "2026-12-31",
                      "title":  "alpha.104.22 - Rimuru\u0027s Companions",
                      "body":  "Rigurd, Gobta and Ranga get their own look, and Ranga is a proper wolf with a star mark and a horn. Relations between nations are corrected: only true friends become allies of Tempest, while Falmuth, the Eastern Empire and Lubelius are hostile. Emperor Ludora now rules the Eastern Empire. Server updated to alpha.104.22 - restart the launcher to update."
                  },
@@ -54,19 +59,19 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104.22",
-                         "name":  "Tensura Origins 0.1.0-alpha.104.22",
+                         "id":  "0.1.0-alpha.104.23",
+                         "name":  "Tensura Origins 0.1.0-alpha.104.23",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.22/modpack-tensura.json",
-                         "manifestSha256":  "033331f71e0b2b47c4d7a8c4237f6f499c451b14741158297618780e95b1a1b4",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.22/overrides",
-                         "changelog":  "alpha.104.22: Rigurd, Gobta and Ranga have their own look in Rimuru\u0027s story. Diplomacy between nations is fixed: trade no longer turns everyone into allies, and Falmuth, the Eastern Empire and Lubelius are hostile towards Tempest. The Eastern Empire is ruled by Emperor Ludora. IMPORTANT: client and server must update together.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.23/modpack-tensura.json",
+                         "manifestSha256":  "a6808bf6073183d169b1058bf24e9e7eed88c5b40702c6d58c42f5282b2a6b65",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.23/overrides",
+                         "changelog":  "alpha.104.23: Story characters now live where they belong: Rimuru and his companions in Tempest, King Gazel in Dwargon, Treyni at the great tree, Clayman and Mjurran in Jistav, Youm in Falmuth, Kagali in Ingrassia. Veldora protects Tempest and no longer follows the player who freed him. Characters and traders inside nations can be right-clicked. IMPORTANT: client and server must update together.",
                          "minRamMb":  8192,
                          "releasedAt":  "2026-12-31",
-                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.22/files/overrides.zip"
+                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.23/files/overrides.zip"
                      }
                  ],
     "servers":  [
