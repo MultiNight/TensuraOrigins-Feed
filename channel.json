@@ -3,6 +3,11 @@
     "news":  [
                  {
                      "date":  "2026-12-31",
+                     "title":  "alpha.104.24 - New Faces",
+                     "body":  "Souei, Shion, Shuna, Hakurou, Kurobe, Gabiru, Treyni, Clayman and more have a completely new look. Story characters also stay in their city now. Server updated to alpha.104.24 - restart the launcher to update."
+                 },
+                 {
+                     "date":  "2026-12-31",
                      "title":  "alpha.104.23 - Everyone Comes Home",
                      "body":  "Rimuru, Shion, Shuna, Souei, Hakurou and many more now live in Tempest. King Gazel, Treyni, Clayman, Mjurran, Youm and Kagali have moved to their homes too. Veldora is a free friend who protects Tempest instead of following you around. Server updated to alpha.104.23 - restart the launcher to update."
                  },
@@ -59,19 +64,19 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104.23",
-                         "name":  "Tensura Origins 0.1.0-alpha.104.23",
+                         "id":  "0.1.0-alpha.104.24",
+                         "name":  "Tensura Origins 0.1.0-alpha.104.24",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.23/modpack-tensura.json",
-                         "manifestSha256":  "a6808bf6073183d169b1058bf24e9e7eed88c5b40702c6d58c42f5282b2a6b65",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.23/overrides",
-                         "changelog":  "alpha.104.23: Story characters now live where they belong: Rimuru and his companions in Tempest, King Gazel in Dwargon, Treyni at the great tree, Clayman and Mjurran in Jistav, Youm in Falmuth, Kagali in Ingrassia. Veldora protects Tempest and no longer follows the player who freed him. Characters and traders inside nations can be right-clicked. IMPORTANT: client and server must update together.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.24/modpack-tensura.json",
+                         "manifestSha256":  "dc33dc43749e7d96c98b9d295443452be413679ad5cb5c8671c4680d34caf1ce",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.24/overrides",
+                         "changelog":  "alpha.104.24: Fifteen story characters have been redrawn with real faces, hair, horns, clothes and weapons, among them Souei, Shion, Shuna, Hakurou, Gabiru and Clayman. Body proportions are fixed. Characters now stay near their home city instead of being teleported back all the time. IMPORTANT: client and server must update together.",
                          "minRamMb":  8192,
                          "releasedAt":  "2026-12-31",
-                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.23/files/overrides.zip"
+                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.24/files/overrides.zip"
                      }
                  ],
     "servers":  [
