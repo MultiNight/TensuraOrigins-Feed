@@ -3,6 +3,11 @@
     "news":  [
                  {
                      "date":  "2026-12-31",
+                     "title":  "alpha.104.22 - Rimuru\u0027s Companions",
+                     "body":  "Rigurd, Gobta and Ranga get their own look, and Ranga is a proper wolf with a star mark and a horn. Relations between nations are corrected: only true friends become allies of Tempest, while Falmuth, the Eastern Empire and Lubelius are hostile. Emperor Ludora now rules the Eastern Empire. Server updated to alpha.104.22 - restart the launcher to update."
+                 },
+                 {
+                     "date":  "2026-12-31",
                      "title":  "alpha.104.21 - The Story Continues + Ancient Artifacts",
                      "body":  "Rimuru finally leaves the cave: the Goblin Village, the Lizardman Village, El Dorado and Blumund are added to the world, and Tempest is founded as the story goes on. The story waits while nobody is online. 7 rare Ancient Artifacts can now drop from bosses and treasure chests and grow stronger with your kills. Server updated to alpha.104.21 - restart the launcher to update."
                  },
@@ -49,19 +54,19 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104.21",
-                         "name":  "Tensura Origins 0.1.0-alpha.104.21",
+                         "id":  "0.1.0-alpha.104.22",
+                         "name":  "Tensura Origins 0.1.0-alpha.104.22",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.21/modpack-tensura.json",
-                         "manifestSha256":  "17ab559d6edc281887220e4273e8a42246d8133434589ed025933e16f2826638",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.21/overrides",
-                         "changelog":  "alpha.104.21: the story of Rimuru continues. Missing places are built (Goblin Village, Lizardman Village, El Dorado, Blumund) and Tempest is founded as the story goes on. The story only moves while at least one player is online. New places are never built on claimed land or where players have spent time. New: 7 rare Ancient Artifacts from bosses and treasure chests. IMPORTANT: client and server must update together.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.22/modpack-tensura.json",
+                         "manifestSha256":  "033331f71e0b2b47c4d7a8c4237f6f499c451b14741158297618780e95b1a1b4",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.22/overrides",
+                         "changelog":  "alpha.104.22: Rigurd, Gobta and Ranga have their own look in Rimuru\u0027s story. Diplomacy between nations is fixed: trade no longer turns everyone into allies, and Falmuth, the Eastern Empire and Lubelius are hostile towards Tempest. The Eastern Empire is ruled by Emperor Ludora. IMPORTANT: client and server must update together.",
                          "minRamMb":  8192,
                          "releasedAt":  "2026-12-31",
-                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.21/files/overrides.zip"
+                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.22/files/overrides.zip"
                      }
                  ],
     "servers":  [
