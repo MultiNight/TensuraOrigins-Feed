@@ -1,0 +1,18 @@
+#Common (both sides) configuration
+[common]
+	#Enable server combat outcome reporting.
+	enableMod = true
+	#Logs player attack attempts and outcomes on the server.
+	debugAttackTracking = false
+	#Logs AttackEntityEvent attempts and how they map to later outcomes.
+	debugAttackAttemptMapping = false
+	#Logs player hit damage source details and inferred DamageCategory.
+	debugHitDamageClassification = false
+	#Log settled damage with actual registry identity and framework element metadata.
+	debugDeepTensuraDamageDump = false
+	#If true, the server sends combat feedback packets to clients.
+	enableServerCombatFeedbackPackets = true
+	#Rate limit for combat feedback packets per player per tick (server-side send).
+	# Default: 30
+	# Range: 1 ~ 200
+	maxDamageNumbersPerPlayerPerTick = 30

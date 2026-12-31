@@ -2,6 +2,11 @@
     "pack":  "NexusForge Tensura Origins",
     "news":  [
                  {
+                     "date":  "2026-12-31",
+                     "title":  "alpha.104.21 - The Story Continues + Ancient Artifacts",
+                     "body":  "Rimuru finally leaves the cave: the Goblin Village, the Lizardman Village, El Dorado and Blumund are added to the world, and Tempest is founded as the story goes on. The story waits while nobody is online. 7 rare Ancient Artifacts can now drop from bosses and treasure chests and grow stronger with your kills. Server updated to alpha.104.21 - restart the launcher to update."
+                 },
+                 {
                      "date":  "2026-12-30",
                      "title":  "alpha.104.19 - Weapon Coatings + Evolution Tree",
                      "body":  "Active element and Ki skills now show on your weapon, with and without the Epic Fight battle mode. The evolution menu has a new button that opens the evolution tree of your race. Floating damage numbers appear above your target (settings: Alt+K). Damage is unchanged. 10 more skills from other anime are locked and removed at login if you own them. Server updated to alpha.104.19 - restart the launcher to update."
@@ -44,19 +49,19 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104.19",
-                         "name":  "Tensura Origins 0.1.0-alpha.104.19",
+                         "id":  "0.1.0-alpha.104.21",
+                         "name":  "Tensura Origins 0.1.0-alpha.104.21",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.19/modpack-tensura.json",
-                         "manifestSha256":  "a074e570ab431a94c7807a0a70390b8b38dec7c1904eca6e8f04f74756f42118",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.19/overrides",
-                         "changelog":  "alpha.104.19: element weapon coatings are visible on your weapon, with and without the Epic Fight battle mode. New evolution tree: use the new button in the evolution menu to see the paths of your race. New floating damage numbers above your target (settings: Alt+K). Damage values are unchanged. 10 more skills and 2 races that do not belong to Tensura are locked: owned skills are removed at login, existing characters keep their race. IMPORTANT: client and server must update together.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.21/modpack-tensura.json",
+                         "manifestSha256":  "17ab559d6edc281887220e4273e8a42246d8133434589ed025933e16f2826638",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.21/overrides",
+                         "changelog":  "alpha.104.21: the story of Rimuru continues. Missing places are built (Goblin Village, Lizardman Village, El Dorado, Blumund) and Tempest is founded as the story goes on. The story only moves while at least one player is online. New places are never built on claimed land or where players have spent time. New: 7 rare Ancient Artifacts from bosses and treasure chests. IMPORTANT: client and server must update together.",
                          "minRamMb":  8192,
-                         "releasedAt":  "2026-12-30",
-                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.19/files/overrides.zip"
+                         "releasedAt":  "2026-12-31",
+                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.21/files/overrides.zip"
                      }
                  ],
     "servers":  [

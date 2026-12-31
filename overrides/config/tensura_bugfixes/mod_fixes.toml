@@ -2,7 +2,7 @@
 # OFF = Ziel-Mod nicht installiert. ON = installiert, Fixes aktiv.
 # Braucht Server-Restart bei Änderung.
 [mods]
-	ancient_artifacts = false
+	ancient_artifacts = true
 	apotheosis = false
 	apothic_enchanting = false
 	archaion = false

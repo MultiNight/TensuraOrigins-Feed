@@ -1,0 +1,54 @@
+#Client-only configuration
+[client]
+	#Enable client combat visuals.
+	enableHud = true
+	#Floating damage number scale, as a percentage.
+	# Default: 100
+	# Range: 25 ~ 200
+	hudScalePercent = 100
+
+	#Combat feedback (purely visual).
+	[client.combatFeedback]
+		enableCombatFeedback = true
+		enableDamageNumbers = true
+		enableNoEffectActionBar = true
+		# Default: 30
+		# Range: 1 ~ 200
+		maxFloatingNumbersPerTick = 30
+		# Default: 10
+		# Range: 0 ~ 200
+		noEffectMessageCooldownTicks = 10
+
+	#Enable/disable feedback per damage category.
+	[client.damageCategoryEnabled]
+		physical = true
+		projectile = true
+		magic = true
+		fire = true
+		explosion = true
+		tensura = true
+		unknown = true
+
+	#Default colors (RGB hex without 0x prefix) for each damage category.
+	[client.damageCategoryColors]
+		# Default: 14737632
+		# Range: 0 ~ 16777215
+		physical = 14737632
+		# Default: 8038399
+		# Range: 0 ~ 16777215
+		projectile = 8038399
+		# Default: 11827967
+		# Range: 0 ~ 16777215
+		magic = 11827967
+		# Default: 16738816
+		# Range: 0 ~ 16777215
+		fire = 16738816
+		# Default: 16765517
+		# Range: 0 ~ 16777215
+		explosion = 16765517
+		# Default: 58879
+		# Range: 0 ~ 16777215
+		tensura = 58879
+		# Default: 10395294
+		# Range: 0 ~ 16777215
+		unknown = 10395294

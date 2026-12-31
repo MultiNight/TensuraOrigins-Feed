@@ -11,7 +11,7 @@
  "manifestType": "minecraftModpack",
  "manifestVersion": 1,
  "name": "NexusForge - Tensura Origins SMP",
- "version": "0.1.0-alpha.104.19",
+ "version": "0.1.0-alpha.104.21",
  "author": "NexusForge",
  "files": [
   {
@@ -1557,10 +1557,10 @@
    "fileID": 0,
    "required": true,
    "source": "nexusforge",
-   "fileName": "nexusforge-tensura-0.1.0-alpha.104.19.jar",
-   "fileLength": 6180512,
-   "url": "files/nexusforge-tensura-0.1.0-alpha.104.19.jar",
-   "sha256": "4f6df1e7a37c58e6de5ffd1990bacef82c624e00feb44323ade64c7e9f8ffe04"
+   "fileName": "nexusforge-tensura-0.1.0-alpha.104.21.jar",
+   "fileLength": 6199490,
+   "url": "files/nexusforge-tensura-0.1.0-alpha.104.21.jar",
+   "sha256": "d695cd5e5d2ac775428c63cfffcfd91ab40d3288782fcae0bef67063a6919e23"
   },
   {
    "projectID": 405076,
@@ -1616,6 +1616,17 @@
    "url": "https://edge.forgecdn.net/files/9067/550/tensura_combat_hud-neoforge-1.0.0.jar",
    "sha1": "1e104e0b2371d4a85837941165f0fcc017be42b0",
    "md5": "19850ac096bccb435e82c1d94513de62"
+  },
+  {
+   "projectID": 1603667,
+   "fileID": 8585634,
+   "required": true,
+   "source": "curseforge",
+   "fileName": "AncientArtifacts-neoforge-1.0.3.jar",
+   "fileLength": 225109,
+   "url": "https://edge.forgecdn.net/files/8585/634/AncientArtifacts-neoforge-1.0.3.jar",
+   "sha1": "ddb14a598ecb4cf1baf47cc3f1007f5147741f4b",
+   "md5": "d748387a0f07ede1edb0f31e81700487"
   }
  ],
  "overrides": "overrides",

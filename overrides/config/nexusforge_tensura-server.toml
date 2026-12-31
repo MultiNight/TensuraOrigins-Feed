@@ -1291,3 +1291,41 @@
 	# Default: 64.0
 	# Range: 1.0 ~ 512.0
 	ownerActivityRadius = 64.0
+
+[artifacts]
+	#Percent chance per eligible participant of a tensura-family boss kill.
+	# Default: 3.0
+	# Range: 0.0 ~ 100.0
+	tensuraBoss = 3.0
+	#Rare drops for the optional Ancient Artifacts addon (no effect without it).
+	enabled = true
+	#Percent chance per eligible participant of a world boss kill.
+	# Default: 6.0
+	# Range: 0.0 ~ 100.0
+	worldBoss = 6.0
+	#Percent chance per eligible participant of a ramiris labyrinth boss kill (many per run).
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	ramirisFloorBoss = 0.5
+	#Percent chance per ordinary dungeon chest (chest lists: see the skillbook section).
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	dungeonChest = 0.5
+	#Percent chance per rare treasure/vault chest.
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	rareTreasureChest = 2.0
+	#Percent chance per end-game/boss-structure chest.
+	# Default: 4.0
+	# Range: 0.0 ~ 100.0
+	endgameChest = 4.0
+	#Percent chance per claimed ramiris floor cache.
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	ramirisCache = 0.5
+	#Percent chance per claimed floor 100 hoard.
+	# Default: 5.0
+	# Range: 0.0 ~ 100.0
+	ramirisHoard = 5.0
+	#Item weights as item=weight, comma separated.
+	weights = "ancient_artifacts:titanstride_greaves=10,ancient_artifacts:magicule_conduit_belt=10,ancient_artifacts:war_pendant=4,ancient_artifacts:crimson_mizuhiki=4,ancient_artifacts:amulet_of_the_sylphs=4,ancient_artifacts:lion_emblem=1,ancient_artifacts:shadowbind_bracelet=1"
