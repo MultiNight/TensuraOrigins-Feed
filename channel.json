@@ -3,6 +3,11 @@
     "news":  [
                  {
                      "date":  "2026-12-31",
+                     "title":  "alpha.104.26 - Tempest stands together",
+                     "body":  "Benimaru has moved to Tempest. The story characters are much stronger, know their unique skills and defend the city against raiders on their own. Your area abilities no longer hurt them. Server updated to alpha.104.26 - restart the launcher to update."
+                 },
+                 {
+                     "date":  "2026-12-31",
                      "title":  "alpha.104.25 - Defend the City",
                      "body":  "You can fight raid monsters in Tempest and other cities again. Shion, Hakurou, Gabiru and many other NPCs now fight with Epic Fight moves. Story characters such as Shion, Treyni, Mjurran, Kagali and Gabiru look closer to the anime. Server updated to alpha.104.25 - restart the launcher to update."
                  },
@@ -69,19 +74,19 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104.25",
-                         "name":  "Tensura Origins 0.1.0-alpha.104.25",
+                         "id":  "0.1.0-alpha.104.26",
+                         "name":  "Tensura Origins 0.1.0-alpha.104.26",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.25/modpack-tensura.json",
-                         "manifestSha256":  "d00b45da89c3332a67e9fafc9c674fa2564f14d29435f8dcad686912f94bb565",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.25/overrides",
-                         "changelog":  "alpha.104.25: Raid monsters in Tempest and other cities can be damaged again, in normal and in Epic Fight mode. Bows and throwable potions work there while a hostile monster is near. NPCs with a human shape fight with Epic Fight moves, their damage is unchanged. Sixteen story characters look closer to the anime. IMPORTANT: client and server must update together.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.26/modpack-tensura.json",
+                         "manifestSha256":  "96963e768eeb6c37f3641effff9d2b662ccb49b49276bb142fb709a9ab4b48cb",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.26/overrides",
+                         "changelog":  "alpha.104.26: Benimaru lives in Tempest. Rimuru, Benimaru, Shion, Souei, Hakurou, Ranga and the other story characters are much stronger and know their unique skills. The fighters of Tempest attack raiders on their own, and the guards are tougher. Area abilities such as Haki no longer hurt story characters nearby. IMPORTANT: client and server must update together.",
                          "minRamMb":  8192,
                          "releasedAt":  "2026-12-31",
-                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.25/files/overrides.zip"
+                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.26/files/overrides.zip"
                      }
                  ],
     "servers":  [
