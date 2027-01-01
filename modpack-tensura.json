@@ -11,7 +11,7 @@
  "manifestType": "minecraftModpack",
  "manifestVersion": 1,
  "name": "NexusForge - Tensura Origins SMP",
- "version": "0.1.0-alpha.104.27",
+ "version": "0.1.0-alpha.104.29",
  "author": "NexusForge",
  "files": [
   {
@@ -1557,10 +1557,10 @@
    "fileID": 0,
    "required": true,
    "source": "nexusforge",
-   "fileName": "nexusforge-tensura-0.1.0-alpha.104.27.jar",
-   "fileLength": 6424649,
-   "url": "files/nexusforge-tensura-0.1.0-alpha.104.27.jar",
-   "sha256": "511e3931e9197659940a4a422b932463b270343964bc84f306d685a14ada275a"
+   "fileName": "nexusforge-tensura-0.1.0-alpha.104.29.jar",
+   "fileLength": 6471607,
+   "url": "files/nexusforge-tensura-0.1.0-alpha.104.29.jar",
+   "sha256": "82a1a2d0b561b020dd474ddd87c1d00dade67a139ef3b4fa10b3060c867e0895"
   },
   {
    "projectID": 405076,

@@ -3,6 +3,11 @@
     "news":  [
                  {
                      "date":  "2027-01-01",
+                     "title":  "alpha.104.29 - Inside the labyrinth",
+                     "body":  "Every section of Ramiris\u0027 labyrinth now has its own walls, light and rooms. Start a new run to see it. The story of the Demon Lord is ready and will begin with a later switch on the server. Server updated to alpha.104.29 - restart the launcher to update."
+                 },
+                 {
+                     "date":  "2027-01-01",
                      "title":  "alpha.104.27 - Ramiris\u0027 labyrinth reborn",
                      "body":  "Every part of the labyrinth has its own look now. Look out for random mini-bosses on the way down. Veldora waits on floor 100. Server updated to alpha.104.27 - restart the launcher to update."
                  },
@@ -79,19 +84,19 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104.27",
-                         "name":  "Tensura Origins 0.1.0-alpha.104.27",
+                         "id":  "0.1.0-alpha.104.29",
+                         "name":  "Tensura Origins 0.1.0-alpha.104.29",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.27/modpack-tensura.json",
-                         "manifestSha256":  "2f71255e0b1c3653cb4f1a17b25ec3ef2e54b801e046443aff23a7a4b4746ed5",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.27/overrides",
-                         "changelog":  "alpha.104.27: The labyrinth of Ramiris has a new look with ten themes instead of black stone. Random mini-bosses guard three floors in every section up to floor 90, with a small cache behind them. Fixed bosses wait every ten floors, and Veldora on floor 100 only. Clicking the faces of story characters works again, and the server no longer hangs while stopping. IMPORTANT: client and server must update together.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.29/modpack-tensura.json",
+                         "manifestSha256":  "d494123cd571b725d35822d5db8708053e5ee851f8a82df16cebff41755f6a62",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.29/overrides",
+                         "changelog":  "alpha.104.29: The labyrinth of Ramiris gets real architecture. Every section now has its own walls, light and rooms, from jungle caverns to the ritual halls of the dragons. The second half of the story about Rimuru becoming a Demon Lord is built in, but still switched off on the server. IMPORTANT: client and server must update together.",
                          "minRamMb":  8192,
                          "releasedAt":  "2027-01-01",
-                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.27/files/overrides.zip"
+                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.29/files/overrides.zip"
                      }
                  ],
     "servers":  [
