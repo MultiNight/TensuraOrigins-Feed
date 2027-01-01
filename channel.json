@@ -2,6 +2,11 @@
     "pack":  "NexusForge Tensura Origins",
     "news":  [
                  {
+                     "date":  "2027-01-01",
+                     "title":  "alpha.104.27 - Ramiris\u0027 labyrinth reborn",
+                     "body":  "Every part of the labyrinth has its own look now. Look out for random mini-bosses on the way down. Veldora waits on floor 100. Server updated to alpha.104.27 - restart the launcher to update."
+                 },
+                 {
                      "date":  "2026-12-31",
                      "title":  "alpha.104.26 - Tempest stands together",
                      "body":  "Benimaru has moved to Tempest. The story characters are much stronger, know their unique skills and defend the city against raiders on their own. Your area abilities no longer hurt them. Server updated to alpha.104.26 - restart the launcher to update."
@@ -74,19 +79,19 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104.26",
-                         "name":  "Tensura Origins 0.1.0-alpha.104.26",
+                         "id":  "0.1.0-alpha.104.27",
+                         "name":  "Tensura Origins 0.1.0-alpha.104.27",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.26/modpack-tensura.json",
-                         "manifestSha256":  "96963e768eeb6c37f3641effff9d2b662ccb49b49276bb142fb709a9ab4b48cb",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.26/overrides",
-                         "changelog":  "alpha.104.26: Benimaru lives in Tempest. Rimuru, Benimaru, Shion, Souei, Hakurou, Ranga and the other story characters are much stronger and know their unique skills. The fighters of Tempest attack raiders on their own, and the guards are tougher. Area abilities such as Haki no longer hurt story characters nearby. IMPORTANT: client and server must update together.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.27/modpack-tensura.json",
+                         "manifestSha256":  "2f71255e0b1c3653cb4f1a17b25ec3ef2e54b801e046443aff23a7a4b4746ed5",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.27/overrides",
+                         "changelog":  "alpha.104.27: The labyrinth of Ramiris has a new look with ten themes instead of black stone. Random mini-bosses guard three floors in every section up to floor 90, with a small cache behind them. Fixed bosses wait every ten floors, and Veldora on floor 100 only. Clicking the faces of story characters works again, and the server no longer hangs while stopping. IMPORTANT: client and server must update together.",
                          "minRamMb":  8192,
-                         "releasedAt":  "2026-12-31",
-                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.26/files/overrides.zip"
+                         "releasedAt":  "2027-01-01",
+                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.27/files/overrides.zip"
                      }
                  ],
     "servers":  [
