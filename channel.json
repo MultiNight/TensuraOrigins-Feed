@@ -3,6 +3,11 @@
     "news":  [
                  {
                      "date":  "2027-01-02",
+                     "title":  "alpha.104.33 - Talk to Tempest",
+                     "body":  "Right-click the people of Tempest with an empty hand and choose what to say. Tasks, trade and defending the city raise your reputation there, and a good name means better prices."
+                 },
+                 {
+                     "date":  "2027-01-02",
                      "title":  "alpha.104.32 - Rimuru becomes a Demon Lord",
                      "body":  "The story of Tempest begins, in six chapters for the whole server. Watch the chat: it tells you what happens and where you can help. Everyone who helped can speak with Rimuru at the feast for a reward."
                  },
@@ -94,19 +99,19 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104.32",
-                         "name":  "Tensura Origins 0.1.0-alpha.104.32",
+                         "id":  "0.1.0-alpha.104.33",
+                         "name":  "Tensura Origins 0.1.0-alpha.104.33",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.32/modpack-tensura.json",
-                         "manifestSha256":  "3b134f9750fcf492eb3d658094c42ef7369c13745330a64d123fac9fe4e1a6c0",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.32/overrides",
-                         "changelog":  "alpha.104.32: The story \"Rimuru becomes a Demon Lord\" begins. Six chapters for the whole server: Falmuth\u0027s scouts, the battle for Tempest, the barrier posts, the harvest festival and the feast. It starts after one hour with players online and waits while nobody is there. Everyone who helps receives a reward from Rimuru. Fixed: visitors of Tempest can hurt raid monsters there again, and attackers that get stuck return to the fight.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.33/modpack-tensura.json",
+                         "manifestSha256":  "39bef91b38c7a0169e61846077a2194d04110f6d47bb863ff905c8d958c8cfba",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.33/overrides",
+                         "changelog":  "alpha.104.33: Talk to the people of Tempest. 17 of them answer when you right-click them with an empty hand. Your reputation in Tempest changes prices and pay, and Rigurd and Rigur have tasks for you. Fixed: buying goods and selling them right back made a profit, and finished guild tasks could pay more than once.",
                          "minRamMb":  8192,
                          "releasedAt":  "2027-01-02",
-                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.32/files/overrides.zip"
+                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.33/files/overrides.zip"
                      }
                  ],
     "servers":  [
