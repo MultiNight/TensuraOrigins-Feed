@@ -2,6 +2,11 @@
     "pack":  "NexusForge Tensura Origins",
     "news":  [
                  {
+                     "date":  "2027-01-02",
+                     "title":  "alpha.104.31 - Four seasons and the halls of the guardians",
+                     "body":  "Spring, summer, autumn and winter reach the overworld, with snow on the roofs of Tempest. In the labyrinth: guardian halls, a town on floor 95, four Dragon Lords and four guardians with their own looks. Start a new run to see them. Joining is more reliable and the game needs far less memory."
+                 },
+                 {
                      "date":  "2027-01-01",
                      "title":  "alpha.104.29 - Inside the labyrinth",
                      "body":  "Every section of Ramiris\u0027 labyrinth now has its own walls, light and rooms. Start a new run to see it. The story of the Demon Lord is ready and will begin with a later switch on the server. Server updated to alpha.104.29 - restart the launcher to update."
@@ -84,19 +89,19 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104.29",
-                         "name":  "Tensura Origins 0.1.0-alpha.104.29",
+                         "id":  "0.1.0-alpha.104.31",
+                         "name":  "Tensura Origins 0.1.0-alpha.104.31",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.29/modpack-tensura.json",
-                         "manifestSha256":  "d494123cd571b725d35822d5db8708053e5ee851f8a82df16cebff41755f6a62",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.29/overrides",
-                         "changelog":  "alpha.104.29: The labyrinth of Ramiris gets real architecture. Every section now has its own walls, light and rooms, from jungle caverns to the ritual halls of the dragons. The second half of the story about Rimuru becoming a Demon Lord is built in, but still switched off on the server. IMPORTANT: client and server must update together.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.31/modpack-tensura.json",
+                         "manifestSha256":  "6abef6e2bf3c0b9fffb8e2e0ff48a058673acde9b8ec0239727e76e3b9439bff",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.31/overrides",
+                         "changelog":  "alpha.104.31: The world now has spring, summer, autumn and winter. Snow is only shown and never placed as blocks, and crops grow all year. Every tenth floor of the labyrinth now ends in its own guardian hall, floor 95 is a safe town, and the four Dragon Lords wait on floors 96 to 99. Gozurl, Mezurl, Apito and Kumara have their own looks. Joining no longer times out while the game loads, and the game needs far less memory.",
                          "minRamMb":  8192,
-                         "releasedAt":  "2027-01-01",
-                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.29/files/overrides.zip"
+                         "releasedAt":  "2027-01-02",
+                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.31/files/overrides.zip"
                      }
                  ],
     "servers":  [

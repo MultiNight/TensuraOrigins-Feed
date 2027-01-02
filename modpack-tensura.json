@@ -11,7 +11,7 @@
  "manifestType": "minecraftModpack",
  "manifestVersion": 1,
  "name": "NexusForge - Tensura Origins SMP",
- "version": "0.1.0-alpha.104.29",
+ "version": "0.1.0-alpha.104.31",
  "author": "NexusForge",
  "files": [
   {
@@ -1557,10 +1557,10 @@
    "fileID": 0,
    "required": true,
    "source": "nexusforge",
-   "fileName": "nexusforge-tensura-0.1.0-alpha.104.29.jar",
-   "fileLength": 6471607,
-   "url": "files/nexusforge-tensura-0.1.0-alpha.104.29.jar",
-   "sha256": "82a1a2d0b561b020dd474ddd87c1d00dade67a139ef3b4fa10b3060c867e0895"
+   "fileName": "nexusforge-tensura-0.1.0-alpha.104.31.jar",
+   "fileLength": 6565221,
+   "url": "files/nexusforge-tensura-0.1.0-alpha.104.31.jar",
+   "sha256": "dc002a47776f67df335ccad071e0fdcd96568cbe7a6f68fa646bb3d99142acfb"
   },
   {
    "projectID": 405076,
@@ -1627,6 +1627,17 @@
    "url": "https://edge.forgecdn.net/files/8585/634/AncientArtifacts-neoforge-1.0.3.jar",
    "sha1": "ddb14a598ecb4cf1baf47cc3f1007f5147741f4b",
    "md5": "d748387a0f07ede1edb0f31e81700487"
+  },
+  {
+   "projectID": 1118306,
+   "fileID": 10399774,
+   "required": true,
+   "source": "curseforge",
+   "fileName": "EclipticSeasons-1.21.1-neoforge-0.15.6.2.jar",
+   "fileLength": 10330143,
+   "url": "https://mediafilez.forgecdn.net/files/10399/774/EclipticSeasons-1.21.1-neoforge-0.15.6.2.jar",
+   "sha1": "e079b762ec96a2e610962492990d0e81e6759ff4",
+   "md5": "530b940545e5761f3f695e72d70b100a"
   }
  ],
  "overrides": "overrides",

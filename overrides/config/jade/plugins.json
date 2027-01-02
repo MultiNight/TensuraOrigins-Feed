@@ -1,4 +1,12 @@
 {
+  "eclipticseasons": {
+    "greenhouse_core": true,
+    "animal": true,
+    "cauldron": true,
+    "crop": true,
+    "snowy_status": true,
+    "crop.shift_hint": true
+  },
   "minecraft": {
     "item_storage.show_name_amount": 5,
     "furnace": true,
@@ -91,9 +99,6 @@
   },
   "waystones": {
     "waystone": true
-  },
-  "gravestone": {
-    "grave": true
   },
   "balm": {
     "jade": true

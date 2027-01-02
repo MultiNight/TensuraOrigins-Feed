@@ -1,0 +1,8 @@
+{
+  "biomes": [
+    "biomeswevegone:baobab_savanna",
+    "minecraft:windswept_savanna"
+  ],
+  "start": "beginning_of_winter",
+  "end": "greater_cold"
+}
