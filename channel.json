@@ -3,6 +3,11 @@
     "news":  [
                  {
                      "date":  "2027-01-02",
+                     "title":  "alpha.104.32 - Rimuru becomes a Demon Lord",
+                     "body":  "The story of Tempest begins, in six chapters for the whole server. Watch the chat: it tells you what happens and where you can help. Everyone who helped can speak with Rimuru at the feast for a reward."
+                 },
+                 {
+                     "date":  "2027-01-02",
                      "title":  "alpha.104.31 - Four seasons and the halls of the guardians",
                      "body":  "Spring, summer, autumn and winter reach the overworld, with snow on the roofs of Tempest. In the labyrinth: guardian halls, a town on floor 95, four Dragon Lords and four guardians with their own looks. Start a new run to see them. Joining is more reliable and the game needs far less memory."
                  },
@@ -89,19 +94,19 @@
              ],
     "versions":  [
                      {
-                         "id":  "0.1.0-alpha.104.31",
-                         "name":  "Tensura Origins 0.1.0-alpha.104.31",
+                         "id":  "0.1.0-alpha.104.32",
+                         "name":  "Tensura Origins 0.1.0-alpha.104.32",
                          "channel":  "alpha",
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.267",
                          "instance":  "tensura-origins",
-                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.31/modpack-tensura.json",
-                         "manifestSha256":  "6abef6e2bf3c0b9fffb8e2e0ff48a058673acde9b8ec0239727e76e3b9439bff",
-                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.31/overrides",
-                         "changelog":  "alpha.104.31: The world now has spring, summer, autumn and winter. Snow is only shown and never placed as blocks, and crops grow all year. Every tenth floor of the labyrinth now ends in its own guardian hall, floor 95 is a safe town, and the four Dragon Lords wait on floors 96 to 99. Gozurl, Mezurl, Apito and Kumara have their own looks. Joining no longer times out while the game loads, and the game needs far less memory.",
+                         "manifestUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.32/modpack-tensura.json",
+                         "manifestSha256":  "3b134f9750fcf492eb3d658094c42ef7369c13745330a64d123fac9fe4e1a6c0",
+                         "overridesDir":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.32/overrides",
+                         "changelog":  "alpha.104.32: The story \"Rimuru becomes a Demon Lord\" begins. Six chapters for the whole server: Falmuth\u0027s scouts, the battle for Tempest, the barrier posts, the harvest festival and the feast. It starts after one hour with players online and waits while nobody is there. Everyone who helps receives a reward from Rimuru. Fixed: visitors of Tempest can hurt raid monsters there again, and attackers that get stuck return to the fight.",
                          "minRamMb":  8192,
                          "releasedAt":  "2027-01-02",
-                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.31/files/overrides.zip"
+                         "overridesUrl":  "https://raw.githubusercontent.com/MultiNight/TensuraOrigins-Feed/pack-0.1.0-alpha.104.32/files/overrides.zip"
                      }
                  ],
     "servers":  [
